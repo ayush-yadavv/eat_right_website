@@ -33,6 +33,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/about`,
+      lastModified: getFileDate('src/app/about/page.tsx'),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/pricing`,
       lastModified: getFileDate('src/app/pricing/page.tsx'),
       changeFrequency: 'monthly' as const,

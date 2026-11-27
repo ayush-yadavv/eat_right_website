@@ -373,7 +373,7 @@ export default function Home() {
                   iOS &amp; Launch Alerts
                 </h3>
                 <p className="text-text-muted text-sm leading-relaxed mb-6">
-                  Waiting for our upcoming iOS release, or want major announcements and feature updates sent straight to your inbox?
+                  Waiting for an iOS version, or want major announcements and feature updates sent straight to your inbox?
                 </p>
 
                 <WaitlistForm />

@@ -37,7 +37,7 @@ export function WaitlistForm() {
 
       form.reset()
       setStatus('success')
-      setMessage(body.message ?? 'Thank you! We will keep you posted on new releases and our upcoming iOS launch.')
+      setMessage(body.message ?? 'Thank you! We will keep you posted on new releases and any iOS news.')
     } catch (error) {
       setStatus('error')
       setMessage(error instanceof Error ? error.message : 'We could not process your request. Please try again.')

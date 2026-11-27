@@ -152,7 +152,7 @@ You maintain the absolute right to cancel your Subscription or Free Trial at any
 1. **How to Cancel Based on Purchase Channel**:
    * **Google Play Store (Android)**: Open the Google Play Store app > tap your profile icon (top right) > `Payments & subscriptions > Subscriptions > Annura AI > Cancel Subscription`. You may also access this directly within the App by navigating to `Settings > Subscription > Manage Subscription`.
    * **Apple App Store (iOS)**: Open your device `Settings > tap your Apple ID / Name > Subscriptions > Annura AI > Cancel Subscription`.
-   * **Web & Direct Purchases**: If subscribed via our website, log in to your account at [https://annura.ay7.me](https://annura.ay7.me), navigate to `Account Settings > Manage Membership`, and toggle auto-renewal to Off, or email support at [support@annura.ai](mailto:support@annura.ai).
+   * **Web & Direct Purchases**: If subscribed via our website, log in to your account at [https://annura.ay7.me](https://annura.ay7.me), navigate to `Account Settings > Manage Membership`, and toggle auto-renewal to Off, or email support at [play.ay11@gmail.com](mailto:play.ay11@gmail.com).
 2. **IMPORTANT: App Deletion Does NOT Constitute Cancellation**:
    > [!WARNING]
    > **UNINSTALLING, DELETING, OR REMOVING THE ANNURA AI APPLICATION FROM YOUR DEVICE DOES NOT CANCEL YOUR SUBSCRIPTION OR STOP AUTOMATIC RECURRING BILLING.** You must explicitly cancel your subscription through your app store account settings or web membership portal as described above.
@@ -166,13 +166,13 @@ You maintain the absolute right to cancel your Subscription or Free Trial at any
 Because Annura AI is delivered through native mobile marketplaces, refund administration is governed by the platform through which your purchase was executed:
 1. **Google Play Store Purchases (Android)**:
    * **First 48 Hours (Automated Self-Service)**: Under Google Play Developer Policies, transactions made within forty-eight (48) hours of purchase can be refunded directly and automatically by Google via [play.google.com/store/account/orderhistory](https://play.google.com/store/account/orderhistory).
-   * **Days 3 to 14 (Annual Subscriptions - Fair Play Window)**: If an unintended trial rollover occurs on an annual subscription, you may contact our customer support team at [support@annura.ai](mailto:support@annura.ai) (or [play.ay11@gmail.com](mailto:play.ay11@gmail.com)) with your Google Play Order ID (`GPA.XXXX-XXXX-XXXX-XXXXX`) within fourteen (14) calendar days of the charge date. We will issue a 100% full refund directly through the Google Play Developer Console provided you satisfy our **Fair Play Usage Clause**: you must have logged fewer than five (5) AI photo scans after the charge date (confirming an accidental rollover rather than active consumption).
+   * **Days 3 to 14 (Annual Subscriptions - Fair Play Window)**: If an unintended trial rollover occurs on an annual subscription, you may contact our customer support team at [play.ay11@gmail.com](mailto:play.ay11@gmail.com) with your Google Play Order ID (`GPA.XXXX-XXXX-XXXX-XXXXX`) within fourteen (14) calendar days of the charge date. We will issue a 100% full refund directly through the Google Play Developer Console provided you satisfy our **Fair Play Usage Clause**: you must have logged fewer than five (5) AI photo scans after the charge date (confirming an accidental rollover rather than active consumption).
    * **Subsequent Renewals & Beyond 14 Days**: Renewal charges older than fourteen (14) days are non-refundable. Canceling prevents future renewals while preserving your access through the current paid term.
    * **Monthly Subscriptions**: Monthly plans deliver immediate, short-term utility upon charge and carry no trial; monthly subscriptions are non-refundable once the monthly billing cycle commences.
 2. **Apple App Store Purchases (iOS)**:
    * Apple strictly enforces exclusive jurisdiction over all StoreKit financial transactions. Apple prohibits third-party developers from issuing direct refunds for App Store purchases. iOS users must submit refund requests directly to Apple via [reportaproblem.apple.com](https://reportaproblem.apple.com).
 3. **Direct Website Purchases (Stripe / Razorpay)**:
-   * Direct annual subscriptions purchased through our website carry a fourteen (14) day money-back guarantee, subject to the same Fair Play Usage Clause (<5 AI scans logged). Refund requests must be emailed to [support@annura.ai](mailto:support@annura.ai). Approved refunds are credited to the original payment rail within 5 to 10 business days.
+   * Direct annual subscriptions purchased through our website carry a fourteen (14) day money-back guarantee, subject to the same Fair Play Usage Clause (<5 AI scans logged). Refund requests must be emailed to [play.ay11@gmail.com](mailto:play.ay11@gmail.com). Approved refunds are credited to the original payment rail within 5 to 10 business days.
 4. **Statutory Cooling-Off Rights (EU / UK / International)**:
    * If you are a consumer residing in the European Union, European Economic Area, or United Kingdom, you possess the statutory right to withdraw from this digital contract within fourteen (14) calendar days without stating a reason. Where local statutory consumer protection laws mandate a refund, Company strictly honors all applicable statutory rights.
 
@@ -280,7 +280,6 @@ The provisions of this Section 13 apply solely to users who are residents of the
 ### 13.1 California
 Under California Civil Code Section 1789.3, California users of the Platform are entitled to the following consumer rights notice:
 * **Service Provider:** Annura AI
-* **Address:** 123 Health Way, San Francisco, CA 94105, United States
 * **Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
 * **Consumer Complaint Unit:** You may report complaints or request assistance by contacting the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 N. Market Blvd., Suite N 112, Sacramento, CA 95834, or by telephone at (800) 952-5210 or (916) 445-1254.
 
@@ -333,7 +332,7 @@ If you have questions, feedback, or concerns regarding these Terms, please conta
 * **Entity:** Annura AI
 * **Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
 * **Website:** [https://annura.ay7.me](https://annura.ay7.me)
-* **Address:** 123 Health Way, San Francisco, CA 94105, United States
+* **Address:** Contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com) or [https://annura.ay7.me](https://annura.ay7.me)
 
 ---
 
@@ -351,7 +350,7 @@ Except as provided in Section 14.2 and below, you and Company agree that all dis
 
 ### 15.2 Mandatory Informal Dispute Resolution
 Before initiating arbitration, the claimant party must first send a written notice ("Informal Notice") to the other party describing the dispute in detail, the factual basis of the claim, and the specific relief requested.
-* **Company's Notice Address:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) or Annura AI Legal, 123 Health Way, San Francisco, CA 94105, United States.
+* **Company's Notice Address:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) — electronic notice is the accepted method of service for this purpose.
 * Within forty-five (45) days of receiving an Informal Notice, the parties will participate in an informal meet-and-confer via phone or video conference in good faith to resolve the dispute.
 * If the dispute is not resolved within sixty (60) days after receipt of the Informal Notice, either party may commence formal arbitration proceedings. Completing this informal dispute resolution process is an express condition precedent to filing an arbitration demand.
 
@@ -398,7 +397,6 @@ To ensure efficient dispute resolution, if one hundred (100) or more substantial
 ### 15.10 Thirty-Day Right to Opt Out
 You have the right to opt out of the provisions of this Section 15 (Arbitration and Class Action Waiver) within **thirty (30) days** of the date you first accept these Terms (or within thirty (30) days of any material update to this Section 15). To opt out, you must send a written notice stating your clear intent to opt out, including your legal name, physical address, and account email address, to:
 * **By Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) with the subject line *"Arbitration Opt-Out"*
-* **By Mail:** Annura AI, Attn: Legal Arbitration Opt-Out, 123 Health Way, San Francisco, CA 94105, United States
 
 Opting out of this arbitration agreement does not affect any other section or provision of these Terms.
 

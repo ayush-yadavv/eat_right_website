@@ -13,7 +13,7 @@ Annura AI is a modern nutrition and dietary tracking application designed to eli
 - **AI Vision Food Analysis**: Analyzes food photographs and voice inputs to estimate calories, macro-nutrients (protein, carbs, fats), and micro-nutrients.
 - **On-Device Health Sync**: Integrates with Google Health Connect with 100% on-device local processing for steps, weight, hydration, and activity tracking.
 - **Privacy First & Data Sovereignty**: Dual account deletion channels (immediate in-app self-service purge and public web request portal). No health data sale or third-party ad brokers.
-- **Pricing & Availability**: Currently offered free of charge during the initial release and waitlist beta phase.
+- **Pricing & Availability**: A paid app with a 7-day free trial. Every new account gets full Pro access free for 7 days (4 photo scans/day, 20 total); after that it requires a paid subscription, priced on Google Play in the user's local currency. No permanent free tier. Not subscribing leaves the account read-only, with free data export on request.
 
 ---
 
@@ -226,11 +226,17 @@ In accordance with developer safety guidelines, Annura AI provides built-in repo
 
 ## 6. Pricing, Beta Access, and Digital Purchases
 
-### 6.1 Current Free / Beta Access
-Annura AI is currently offered free of charge during its open testing and pre-registration phase. We do not currently charge recurring subscription fees or mandatory payments to access core nutritional logging and tracking features.
+### 6.1 Free Trial & Paid Subscription
+Annura AI is a paid app with a **seven (7) day free trial**. Every new account receives full Pro access at no cost for 7 days — capped at **4 photo scans per day** and **20 photo scans total** across the trial. Barcode scanning and manual logging do not count against that allowance.
+
+After the trial ends, continued access requires a paid subscription (Annura Pro or Annura Core). The trial converts automatically into a paid recurring subscription unless cancelled at least 24 hours before it concludes. Exact prices are set per region and shown on Google Play in the user's local currency before purchase; they are not published on this website.
+
+There is **no permanent free tier**. Annura AI is ad-free and funded entirely by subscriptions.
+
+If a user does not subscribe, the account becomes read-only: history, photos and trends stay visible, and a full data export (PDF report plus machine-readable JSON archive, emailed within 48 hours of request) remains available at no cost. New logging, scanning and chat are disabled.
 
 ### 6.2 Future Premium Features & Billing
-We reserve the right to introduce optional premium features, subscription tiers, or paid enhancements in future updates. If paid features or subscriptions are introduced:
+We reserve the right to introduce additional premium features, subscription tiers, or paid enhancements in future updates. If new paid features are introduced:
 1. Clear pricing, renewal frequencies, and billing terms will be disclosed prior to purchase;
 2. All digital purchases on mobile platforms will be processed through authorized store billing systems (such as Google Play In-App Billing); and
 3. Your explicit confirmation and authorization will be required before any fee is assessed.
@@ -324,7 +330,6 @@ The provisions of this Section 13 apply solely to users who are residents of the
 ### 13.1 California
 Under California Civil Code Section 1789.3, California users of the Platform are entitled to the following consumer rights notice:
 * **Service Provider:** Annura AI
-* **Address:** 123 Health Way, San Francisco, CA 94105, United States
 * **Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
 * **Consumer Complaint Unit:** You may report complaints or request assistance by contacting the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 N. Market Blvd., Suite N 112, Sacramento, CA 95834, or by telephone at (800) 952-5210 or (916) 445-1254.
 
@@ -377,7 +382,7 @@ If you have questions, feedback, or concerns regarding these Terms, please conta
 * **Entity:** Annura AI
 * **Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
 * **Website:** [https://annura.ay7.me](https://annura.ay7.me)
-* **Address:** 123 Health Way, San Francisco, CA 94105, United States
+* **Address:** Contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com) or [https://annura.ay7.me](https://annura.ay7.me)
 
 ---
 
@@ -395,7 +400,7 @@ Except as provided in Section 14.2 and below, you and Company agree that all dis
 
 ### 15.2 Mandatory Informal Dispute Resolution
 Before initiating arbitration, the claimant party must first send a written notice ("Informal Notice") to the other party describing the dispute in detail, the factual basis of the claim, and the specific relief requested.
-* **Company's Notice Address:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) or Annura AI Legal, 123 Health Way, San Francisco, CA 94105, United States.
+* **Company's Notice Address:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) — electronic notice is the accepted method of service for this purpose.
 * Within forty-five (45) days of receiving an Informal Notice, the parties will participate in an informal meet-and-confer via phone or video conference in good faith to resolve the dispute.
 * If the dispute is not resolved within sixty (60) days after receipt of the Informal Notice, either party may commence formal arbitration proceedings. Completing this informal dispute resolution process is an express condition precedent to filing an arbitration demand.
 
@@ -442,7 +447,6 @@ To ensure efficient dispute resolution, if one hundred (100) or more substantial
 ### 15.10 Thirty-Day Right to Opt Out
 You have the right to opt out of the provisions of this Section 15 (Arbitration and Class Action Waiver) within **thirty (30) days** of the date you first accept these Terms (or within thirty (30) days of any material update to this Section 15). To opt out, you must send a written notice stating your clear intent to opt out, including your legal name, physical address, and account email address, to:
 * **By Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) with the subject line *"Arbitration Opt-Out"*
-* **By Mail:** Annura AI, Attn: Legal Arbitration Opt-Out, 123 Health Way, San Francisco, CA 94105, United States
 
 Opting out of this arbitration agreement does not affect any other section or provision of these Terms.
 

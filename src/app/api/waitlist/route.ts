@@ -92,7 +92,7 @@ export async function POST(request: Request) {
             We are excited to share that we have officially entered <strong>Pre-Registration and Open Testing</strong> on the Google Play Store.<br><br>
             If you are an Android user, you can pre-register or join the open testing track right away on Google Play:<br>
             <a href="${siteConfig.links.playStore}" style="display: inline-block; background-color: #15803d; color: #ffffff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 16px 0;">Pre-Register on Google Play &rarr;</a><br><br>
-            If you're waiting for our upcoming iOS release or future feature rollouts, we will ensure you are the first to be notified.<br><br>
+            If you're waiting for an iOS version or future feature rollouts, we will make sure you are the first to know when there is news.<br><br>
             Stay mindful,<br>
             <strong>The ${siteConfig.name} Team</strong>
           </p>
@@ -115,7 +115,7 @@ export async function POST(request: Request) {
       to: email,
       subject: `Welcome to ${siteConfig.name}: Pre-Registration & Open Testing Live! 🎉`,
       html: userHtmlContent,
-      text: `Hi ${safeName || 'there'},\n\nThank you for your interest in ${siteConfig.name}! We have officially entered Pre-Registration and Open Testing on Google Play.\n\nYou can pre-register or join open testing directly: ${siteConfig.links.playStore}\n\nWe will also keep you notified as soon as our iOS version launches!\n\nStay mindful,\nThe ${siteConfig.name} Team`,
+      text: `Hi ${safeName || 'there'},\n\nThank you for your interest in ${siteConfig.name}! We have officially entered Pre-Registration and Open Testing on Google Play.\n\nYou can pre-register or join open testing directly: ${siteConfig.links.playStore}\n\nWe will also let you know when there is any iOS news.\n\nStay mindful,\nThe ${siteConfig.name} Team`,
     })
   ])
 

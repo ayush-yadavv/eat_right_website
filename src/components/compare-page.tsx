@@ -65,6 +65,13 @@ export function buildCompareMetadata(p: Pick<ComparePageProps, 'slug' | 'title' 
       description: p.description,
       url: `${siteConfig.url}/${p.slug}`,
       type: 'article',
+      images: [{ url: siteConfig.ogImage }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: p.title,
+      description: p.description,
+      images: [siteConfig.ogImage],
     },
   };
 }

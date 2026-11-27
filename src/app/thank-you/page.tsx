@@ -12,9 +12,6 @@ export const metadata: Metadata = {
     index: false,
     follow: false,
   },
-  alternates: {
-    canonical: `${siteConfig.url}/thank-you`,
-  },
 }
 
 export default function ThankYouPage() {

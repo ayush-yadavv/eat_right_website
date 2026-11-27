@@ -256,7 +256,7 @@ The provisions in this Section 13 apply solely to individuals located in the Eur
 ### 13.1 Data Controller & Contact
 **Annura AI** is the data controller responsible for the processing of your personal data covered by this Privacy Policy.
 * **Data Protection Inquiries:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
-* **Mailing Address:** Annura AI Compliance, 123 Health Way, San Francisco, CA 94105, United States
+* **Mailing Address:** Annura AI Compliance — contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
 
 ### 13.2 Statutory Legal Bases for Processing
 Under GDPR Article 6 and Article 9, we process your personal data exclusively under the following legal bases:
@@ -307,4 +307,4 @@ If you have questions, comments, or concerns regarding this Privacy Policy or ou
 * **Organization:** Annura AI
 * **Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
 * **Website:** [https://annura.ay7.me](https://annura.ay7.me)
-* **Mailing Address:** Annura AI, Attn: Privacy Compliance Team, 123 Health Way, San Francisco, CA 94105, United States
+* **Mailing Address:** Annura AI, Attn: Privacy Compliance Team — contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com)

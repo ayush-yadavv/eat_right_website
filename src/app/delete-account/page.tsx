@@ -79,7 +79,7 @@ export default function DeleteAccountPage() {
                 Option 1: In-App Deletion (Immediate Self-Service)
               </h2>
               <p className="text-sm text-text-muted mt-1">
-                If you currently have the {siteConfig.name} mobile app installed on your iOS or Android device:
+                If you currently have the {siteConfig.name} mobile app installed on your Android device:
               </p>
             </div>
           </div>
@@ -165,7 +165,7 @@ export default function DeleteAccountPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary">•</span>
-                  <span>Cached Health Connect / Apple Health sync records.</span>
+                  <span>Cached Health Connect sync records.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary">•</span>

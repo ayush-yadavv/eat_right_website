@@ -6,8 +6,11 @@ export const siteConfig = {
   url: 'https://annura.ay7.me',
   ogImage: 'https://annura.ay7.me/og-image.webp',
   contact: {
+    // One address for everything: refunds, arbitration notice, privacy, and
+    // support all route here. A second `supportEmail` field existed briefly and
+    // was always identical to this one, so it was removed rather than kept as a
+    // field that could silently drift out of sync.
     email: 'play.ay11@gmail.com',
-    supportEmail: 'yadav.ayushx1@gmail.com',
   },
   links: {
     playStore: 'https://play.google.com/store/apps/details?id=com.annura.ai',
@@ -24,7 +27,7 @@ export const brandHighlights = [
   { label: "Empathetic AI Nutritionist", tag: "24/7 Coaching" },
   { label: "Mindful Daily Health Score", tag: "Holistic Habits" },
   { label: "100% Ad-Free Private Vault", tag: "Zero Data Selling" },
-  { label: "Google Health & Apple Health", tag: "Wearable Sync" },
+  { label: "Google Health Connect", tag: "Wearable Sync" },
 ]
 
 export const faqs = [
@@ -34,7 +37,7 @@ export const faqs = [
   },
   {
     question: "Is the app available on iOS?",
-    answer: "Currently, Annura AI is available on Android via Google Play Pre-Registration and Open Testing. We are working hard on an iOS version for the future. You can sign up with your email below to be notified as soon as it launches."
+    answer: "Not yet. Annura AI is Android-only today, available through Google Play Pre-Registration and Open Testing. An iOS version is planned but has no release date yet — add your email below and we will tell you when there is one."
   },
   {
     question: "Is my health data private?",
@@ -59,7 +62,7 @@ export const pillars = [
   {
     id: "pure-ingredients",
     title: "Uncompromising Purity",
-    description: "Protect your inner harmony. Gain the clarity to effortlessly avoid what drains you, empowering you to choose foods that elevate your life force.",
+    description: "Know what is in the packet, not just what is on the label. Barcode scans surface the additives and processing level behind the marketing, so you can decide what to put back on the shelf.",
     layout: "col-span-1 row-span-1",
     type: "text-only"
   },
@@ -129,6 +132,7 @@ export const navLinks = [
 ]
 
 export const footerLinks = [
+  { label: "About", href: "/about" },
   { label: "Pricing", href: "/pricing" },
   { label: "Privacy", href: "/legal/privacy-policy" },
   { label: "Terms of Use", href: "/legal/terms-of-use" },

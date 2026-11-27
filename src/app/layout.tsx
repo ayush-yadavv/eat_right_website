@@ -119,6 +119,7 @@ export default function RootLayout({
         jobTitle: 'Founder & Software Engineer',
         url: 'https://ay7.me',
         sameAs: ['https://github.com/eatright'],
+        mainEntityOfPage: { '@id': `${siteConfig.url}/about#page` },
       },
     ],
   }
