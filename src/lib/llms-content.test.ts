@@ -233,3 +233,32 @@ describe('terms of use', () => {
     expect(body).toMatch(/play\.ay11@gmail\.com/)
   })
 })
+
+describe('Google APIs co-branding compliance', () => {
+  it('uses accurate Google Health Connect naming and plain-text Google API disclosures', async () => {
+    const { siteConfig, googleApiNotice, faqs } = await import('@/data/site')
+    expect(siteConfig.description).toContain('Google Health Connect')
+    expect(siteConfig.description).not.toMatch(/Google Health(?! Connect)/)
+
+    expect(googleApiNotice).toMatch(/not affiliated with or endorsed by Google/i)
+    expect(googleApiNotice).toContain('Gemini API')
+    expect(googleApiNotice).toContain('trademarks of Google LLC')
+
+    const apiFaq = faqs.find((f) => /Google APIs/i.test(f.question))?.answer ?? ''
+    expect(apiFaq).toMatch(/not affiliated with or endorsed by Google/i)
+    expect(apiFaq).toContain('Gemini API')
+  })
+
+  it('does not render standalone Google Play prism icon components in website pages', () => {
+    expect(fs.existsSync(path.join(process.cwd(), 'src', 'components', 'google-play-icon.tsx'))).toBe(false)
+  })
+
+  it('ships the official unaltered Google Play badge assets', () => {
+    expect(
+      fs.existsSync(path.join(publicDir, 'images', 'badges', 'pre-register-on-google-play.png'))
+    ).toBe(true)
+    expect(
+      fs.existsSync(path.join(publicDir, 'images', 'badges', 'get-it-on-google-play.svg'))
+    ).toBe(true)
+  })
+})

@@ -56,9 +56,9 @@ If you utilize referral or invite features to share Annura AI with colleagues or
 * **Campaign Measurement (Aggregate Only):** When you arrive through a campaign link, the campaign parameters (for example the source, medium, and campaign name) are stored on your own device and reported to our analytics provider as anonymous event parameters. Reporting is aggregate (broken down by campaign, channel, and platform) and is never linked to your account, device, or an individual ad click. We do not collect advertising identifiers, click identifiers, or cross-device identifiers for this purpose, and no campaign data is sold or shared with advertising networks.
 
 ### 2.2 Generative Artificial Intelligence (AI) Models
-Annura AI integrates state-of-the-art generative artificial intelligence models (including Google Gemini models through Google GenAI APIs) to deliver intelligent nutrition assistance, meal photo breakdowns, and personalized dietary advice:
-* **Ephemeral Vision Analysis:** Food images captured for meal logging are analyzed ephemerally in-memory by Google Gemini vision models to estimate caloric density and macro splits. Images are not archived or permanently stored in cloud storage.
-* **Enterprise Privacy Safeguards:** Data processed through Google GenAI APIs is governed by enterprise confidentiality commitments. Your queries, meal photographs, and personal health metrics are **never used to train, fine-tune, or improve public foundation AI models**.
+Annura AI integrates generative artificial intelligence models (including Gemini models through the Gemini API) to deliver intelligent nutrition assistance, meal photo breakdowns, and personalized dietary advice:
+* **Ephemeral Vision Analysis:** Food images captured for meal logging are analyzed ephemerally in-memory by Gemini vision models to estimate caloric density and macro splits. Images are not archived or permanently stored in cloud storage.
+* **Enterprise Privacy Safeguards:** Data processed through the Gemini API is governed by enterprise confidentiality commitments. Your queries, meal photographs, and personal health metrics are **never used to train, fine-tune, or improve public foundation AI models**.
 * **Safety & Prompt Injection Protections:** Prompts and responses pass through automated safety guardrails to filter harmful, unsafe, or non-dietary content. Users may report erroneous or inappropriate AI responses using our in-app reporting tools.
 * **No Image Generation & Zero Tolerance for AI NCII:** Annura AI is strictly a nutrition and wellness analysis platform. The app provides no image-generation or visual synthesis features and strictly prohibits and never uses Google APIs or any connected AI model to create, edit, or process AI-generated non-consensual intimate imagery (AI NCII) or sexually explicit content.
 
@@ -106,9 +106,9 @@ We do **not** sell your personal information or health metrics for monetary cons
 We do not sell your personal data. We disclose personal information only to trusted third parties in the limited circumstances described below:
 
 ### 4.1 Service Providers
-We partner with specialized third-party infrastructure providers that process data on our behalf subject to strict contractual confidentiality and security commitments:
+We rely on specialized third-party infrastructure providers that process data on our behalf subject to strict contractual confidentiality and security commitments:
 * **Cloud Database & Authentication:** Firebase (Google Cloud Platform) for secure account authentication, cloud database storage (Cloud Firestore), and push messaging (Firebase Cloud Messaging).
-* **Generative AI Processing:** Google GenAI APIs (Google Gemini) for real-time, ephemeral in-memory meal photo recognition and conversational dietary suggestions.
+* **Generative AI Processing:** Gemini API (Google) for real-time, ephemeral in-memory meal photo recognition and conversational dietary suggestions.
 * **Crash Reporting & Diagnostic Telemetry:** Firebase Crashlytics and Firebase Performance Monitoring for anonymized diagnostic telemetry.
 * **Website Telemetry:** Vercel Inc. for cookieless, aggregated web traffic analytics on `annura.ay7.me`.
 * **Website Analytics (Consent-Based):** Google Analytics for aggregate website traffic and campaign reporting, loaded only after you accept analytics in the site banner and configured with advertising features and data sharing disabled.
@@ -132,7 +132,7 @@ We retain personal information only for the minimum period necessary to fulfill 
 ### 5.1 Specific Retention Schedules by Data Category
 * **Account Identity & Profile Credentials:** Retained for the duration of your active account. Permanently deleted from production databases upon account deletion.
 * **Meal Logs & Nutritional Records:** Retained in Cloud Firestore while your account is active to provide longitudinal dietary tracking. Users can delete individual meal entries at any time directly in the app.
-* **Food Scan Photos (Zero Cloud Storage):** Processed ephemerally in-memory by Google Gemini AI. Image files are not retained or archived in our cloud infrastructure.
+* **Food Scan Photos (Zero Cloud Storage):** Processed ephemerally in-memory via the Gemini API. Image files are not retained or archived in our cloud infrastructure.
 * **Google Health Connect Data (Zero Cloud Retention):** Retained 0 seconds in our cloud infrastructure. All metrics are processed 100% locally on your device.
 * **AI Chat Histories:** Stored with your user account in Cloud Firestore while your account remains active and purged immediately upon account termination.
 * **Push Notification Device Tokens:** Retained while your device remains registered; deleted upon user sign-out, device deregistration, or app uninstallation.
@@ -223,9 +223,9 @@ We collect Sensitive Personal Information (specifically, health metrics, dietary
 | **Identifiers** | Cal. Civ. Code § 1798.140(v)(1)(A) | Account registration, authentication, push notifications, customer support | Cloud database & hosting providers (Firebase), email/notification delivery |
 | **Personal Records** | Cal. Civ. Code § 1798.80(e) | Account administration, support, user profile management | Cloud database providers (Firebase) |
 | **Protected Classifications** | Cal. Civ. Code § 1798.140(v)(1)(C) | Calculating basal metabolic rate, caloric estimates, macronutrient targets | Cloud database providers (Firebase) |
-| **Commercial / Dietary Data** | Cal. Civ. Code § 1798.140(v)(1)(D) | Logging food entries, tracking fasting schedules, personalized meal plans | Cloud database providers (Firebase), Generative AI processing (Google Gemini) |
+| **Commercial / Dietary Data** | Cal. Civ. Code § 1798.140(v)(1)(D) | Logging food entries, tracking fasting schedules, personalized meal plans | Cloud database providers (Firebase), Generative AI processing (Gemini API) |
 | **Internet / Network Activity** | Cal. Civ. Code § 1798.140(v)(1)(F) | Crash diagnosis, bug fixing, aggregated site telemetry | Crash diagnostics (Firebase Crashlytics), cookieless web telemetry (Vercel) |
-| **Sensory Data (Food Photos)** | Cal. Civ. Code § 1798.140(v)(1)(H) | Ephemeral in-memory image analysis for nutritional estimation | Generative AI processing (Google Gemini GenAI APIs) |
+| **Sensory Data (Food Photos)** | Cal. Civ. Code § 1798.140(v)(1)(H) | Ephemeral in-memory image analysis for nutritional estimation | Generative AI processing (Gemini API) |
 | **Sensitive Personal Information** | Cal. Civ. Code § 1798.140(v)(1)(L) | Dietary restrictions, food allergies, user-entered body weight, nutritional tracking | Cloud database providers (Firebase) |
 
 ### 12.2 California Consumer Rights

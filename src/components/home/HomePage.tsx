@@ -6,12 +6,12 @@ import Link from 'next/link';
 import { WaitlistForm } from '@/components/waitlist-form';
 import { AnnuraButton } from '@/components/annura-button';
 import { AnnuraAuraCard } from '@/components/annura-aura-card';
+import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig, brandHighlights, faqs, features, navLinks, footerLinks, workflowSteps, googleApiNotice } from '@/data/site';
 import { openConsentBanner } from '@/lib/consent';
 import { Link000 } from '@/components/skiper40';
 import { ThemeToggleButton3 } from '@/components/skiper4';
-import { Sparkles, CheckCircle2, Smartphone, Bell } from 'lucide-react';
-import { GooglePlayIcon } from '@/components/google-play-icon';
+import { Sparkles, CheckCircle2, Smartphone, Bell, ArrowRight } from 'lucide-react';
 
 import { motion, useScroll, useTransform } from 'framer-motion';
 import ReactLenis from 'lenis/react';
@@ -86,9 +86,9 @@ export default function Home() {
             className="size-9 p-2 rounded-full border border-border/80 bg-surface/80 hover:bg-surface text-text-main shadow-xs"
           />
           <AnnuraButton asChild variant="default" className="h-10 px-5 text-xs tracking-wide">
-            <a href={siteConfig.links.playStore} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
-              <GooglePlayIcon className="size-4 shrink-0" />
+            <a href={siteConfig.links.playStore} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5">
               <span>Pre-Register</span>
+              <ArrowRight className="size-3.5 shrink-0" />
             </a>
           </AnnuraButton>
         </div>
@@ -115,13 +115,8 @@ export default function Home() {
           <motion.p variants={heroVariants} className="text-lg md:text-xl text-text-muted max-w-xl leading-relaxed mb-10 text-pretty">
             More than a tracker, {siteConfig.name} is a mindful companion for your holistic health. We bridge ancient wisdom with gentle intelligence to help you align what you eat with how you feel.
           </motion.p>
-          <motion.div variants={heroVariants} className="flex flex-col sm:flex-row gap-4">
-            <AnnuraButton asChild className="h-14 px-8 text-sm shadow-aura-sage">
-              <a href={siteConfig.links.playStore} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2.5">
-                <GooglePlayIcon className="size-[22px] shrink-0" />
-                <span>Pre-Register on Google Play</span>
-              </a>
-            </AnnuraButton>
+          <motion.div variants={heroVariants} className="flex flex-col sm:flex-row items-start sm:items-center gap-3">
+            <GooglePlayBadge variant="pre-register" />
             <AnnuraButton asChild variant="secondary" className="h-14 px-8 text-sm">
               <Link href="#get-app">Open Testing &amp; Details</Link>
             </AnnuraButton>
@@ -341,13 +336,8 @@ export default function Home() {
                 </ul>
               </div>
 
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-6 border-t border-border/60">
-                <AnnuraButton asChild className="h-13 px-8 text-sm shadow-aura-sage flex-1">
-                  <a href={siteConfig.links.playStore} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2.5">
-                    <GooglePlayIcon className="size-[22px] shrink-0" />
-                    <span>Pre-Register on Google Play</span>
-                  </a>
-                </AnnuraButton>
+              <div className="flex flex-col sm:flex-row items-center gap-3 pt-6 border-t border-border/60">
+                <GooglePlayBadge variant="pre-register" />
                 {siteConfig.links.openTestingOptIn && (
                   <a
                     href={siteConfig.links.openTestingOptIn}

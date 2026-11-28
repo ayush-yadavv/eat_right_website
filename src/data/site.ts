@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: 'Annura AI',
   tagLine: 'Every bite, understood.',
-  description: 'Annura AI is a mindful nutrition companion and calorie tracker. Snap meal photos for instant AI macros, sync fasting routines, and connect Google Health.',
+  description: 'Annura AI is a mindful nutrition companion and calorie tracker. Snap meal photos for instant AI macros, sync fasting routines, and connect Google Health Connect.',
   logo: '/images/logo/annura-icon.svg',
   url: 'https://annura.ay7.me',
   ogImage: 'https://annura.ay7.me/og-image.webp',
@@ -49,12 +49,12 @@ export const faqs = [
   },
   {
     question: "How does Annura AI use Google APIs, and does it generate images?",
-    answer: "Annura AI uses Google Sign-In for account authentication, Google Health Connect for optional on-device nutrition and activity sync, and Google Gemini APIs strictly to analyze user-submitted meal photos and text descriptions for nutrition estimates and dietary guidance. Annura AI has zero image-generation capabilities and strictly prohibits and never uses Google APIs for AI-generated non-consensual intimate imagery (AI NCII) or any synthetic imagery of people."
+    answer: "Annura AI uses Google Sign-In for account authentication, integrates with Google Health Connect for optional on-device nutrition and activity sync, and uses the Gemini API strictly to analyze user-submitted meal photos and text descriptions for nutrition estimates and dietary guidance. Annura AI is an independent application not affiliated with or endorsed by Google, has zero image-generation capabilities, and strictly prohibits and never uses Google APIs for AI-generated non-consensual intimate imagery (AI NCII) or any synthetic imagery of people."
   }
 ]
 
 export const googleApiNotice =
-  'App Purpose & Google APIs Compliance: Annura AI (com.annura.ai) is an Android personal nutrition, meal-logging, barcode-scanning, and intermittent-fasting app. Google Sign-In, optional on-device Google Health Connect sync, and Google Gemini APIs are used strictly for account authentication and food/nutrition analysis. Annura AI provides zero image-generation capabilities and strictly prohibits and never uses Google APIs for AI-generated non-consensual intimate imagery (AI NCII).'
+  'App Purpose & Google APIs Disclosure: Annura AI (com.annura.ai) is an independent Android personal nutrition, meal-logging, barcode-scanning, and intermittent-fasting app, not affiliated with or endorsed by Google. It uses Google Sign-In for account authentication, integrates with optional on-device Google Health Connect sync, and uses the Gemini API strictly for food and nutrition analysis. Annura AI provides zero image-generation capabilities and strictly prohibits and never uses Google APIs for AI-generated non-consensual intimate imagery (AI NCII). Google, Google Play, Google Health Connect, and Gemini are trademarks of Google LLC.'
 
 export const pillars = [
   {

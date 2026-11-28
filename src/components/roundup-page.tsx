@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Info, Check, Minus } from 'lucide-react';
+import { ArrowLeft, Info, Check, Minus } from 'lucide-react';
+import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
 import { Link000 } from '@/components/skiper40';
 
@@ -213,15 +214,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
               Every new account gets 7 days of full access, free. After that it&apos;s a paid subscription, ad-free and funded
               entirely by subscribers. The exact price is shown on Google Play in your local currency.
             </p>
-            <a
-              href={siteConfig.links.playStore}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-pill bg-primary text-white text-sm font-semibold hover:opacity-90 transition-opacity"
-            >
-              Get it on Google Play
-              <ArrowRight className="w-4 h-4" />
-            </a>
+            <GooglePlayBadge variant="get-it-on" />
           </section>
 
           <footer className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-text-muted">

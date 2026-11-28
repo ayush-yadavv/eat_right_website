@@ -3,8 +3,8 @@
 import { useState, useEffect, useSyncExternalStore } from 'react'
 import { Gift, Copy, Check, ExternalLink, QrCode } from 'lucide-react'
 import { AnnuraButton } from '@/components/annura-button'
+import { GooglePlayBadge } from '@/components/google-play-badge'
 import { Link001 } from '@/components/skiper40'
-import { GooglePlayIcon } from '@/components/google-play-icon'
 
 interface ReferralClientProps {
   code: string
@@ -136,20 +136,10 @@ export function ReferralClient({
                 </a>
               </AnnuraButton>
 
-              <AnnuraButton asChild variant="secondary" className="w-full sm:w-auto h-12 px-6">
-                <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
-                  <GooglePlayIcon className="size-[18px] shrink-0" />
-                  <span>Get on Google Play</span>
-                </a>
-              </AnnuraButton>
+              <GooglePlayBadge variant="get-it-on" href={playStoreUrl} />
             </>
           ) : (
-            <AnnuraButton asChild className="w-full sm:w-auto h-12 px-8">
-              <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2.5">
-                <GooglePlayIcon className="size-[22px] shrink-0" />
-                <span>Get on Google Play</span>
-              </a>
-            </AnnuraButton>
+            <GooglePlayBadge variant="get-it-on" href={playStoreUrl} />
           )}
 
           <Link001 href="/" className="text-primary font-medium text-sm">

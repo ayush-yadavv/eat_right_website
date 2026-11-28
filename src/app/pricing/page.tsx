@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Check, Minus, Info, X, ShieldCheck } from 'lucide-react';
+import { ArrowLeft, Check, Minus, Info, X, ShieldCheck } from 'lucide-react';
+import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
 import { Link000 } from '@/components/skiper40';
 
@@ -396,15 +397,7 @@ export default function PricingPage() {
             <p className="text-sm text-text-muted mb-5">
               7 days of full Pro access, free. The exact price for your region is shown on Google Play before you subscribe.
             </p>
-            <a
-              href={siteConfig.links.playStore}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-pill bg-primary text-white text-sm font-semibold hover:opacity-90 transition-opacity"
-            >
-              Get it on Google Play
-              <ArrowRight className="w-4 h-4" />
-            </a>
+            <GooglePlayBadge variant="get-it-on" />
           </section>
 
           <footer className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-text-muted">
