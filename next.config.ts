@@ -117,6 +117,11 @@ const nextConfig: NextConfig = {
         destination: '/legal/terms-of-use',
         permanent: true,
       },
+      {
+        source: '/help',
+        destination: '/#faq',
+        permanent: true,
+      },
     ];
   },
 }

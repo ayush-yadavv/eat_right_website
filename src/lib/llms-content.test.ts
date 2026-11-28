@@ -261,4 +261,10 @@ describe('Google APIs co-branding compliance', () => {
       fs.existsSync(path.join(publicDir, 'images', 'badges', 'get-it-on-google-play.svg'))
     ).toBe(true)
   })
+
+  it('redirects /help to the homepage FAQ for Customer Center support links', () => {
+    const nextConfigSource = fs.readFileSync(path.join(process.cwd(), 'next.config.ts'), 'utf8')
+    expect(nextConfigSource).toMatch(/source:\s*['"]\/help['"]/)
+    expect(nextConfigSource).toMatch(/destination:\s*['"]\/#faq['"]/)
+  })
 })
