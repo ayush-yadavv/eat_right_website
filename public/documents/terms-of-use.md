@@ -116,7 +116,7 @@ Generative AI models may occasionally generate inaccurate, incomplete, or fabric
 ### 5.3 Prohibited Misuse & Safety Guardrails
 You are strictly prohibited from attempting to:
 1. Jailbreak, bypass, defeat, or manipulate safety filters, system prompts, or guardrails governing our AI systems;
-2. Submit prompt injections designed to induce the AI models to output harmful, defamatory, sexually explicit, abusive, or illegal content;
+2. Submit prompt injections, text, or images designed to induce the AI models to output harmful, defamatory, sexually explicit, abusive, or illegal content, or attempt to use the Platform or integrated Google APIs for AI-generated non-consensual intimate imagery (AI NCII), deepfakes, or any synthetic imagery of real people (Annura AI provides zero image-generation capabilities);
 3. Use AI outputs from the Platform for automated clinical decision-making or critical health diagnoses; or
 4. Extract, reverse-engineer, or distill model weights, system prompts, or proprietary dataset structures.
 
@@ -128,7 +128,7 @@ In accordance with developer safety guidelines, Annura AI provides built-in repo
 ## 6. Subscriptions, In-App Purchases, Billing & Refund Policy
 
 ### 6.1 Scope of Paid Subscriptions & Membership Tiers
-Certain premium features of the Platform—including multimodal artificial intelligence food photograph analysis, circadian intermittent fasting tracking, the 24/7 contextual AI companion, AI leftover pantry recipe generation, and household family sharing—require an active, paid digital subscription ("**Subscription**") or participation in an introductory evaluation period ("**Free Trial**"). 
+Certain premium features of the Platform (including multimodal artificial intelligence food photograph analysis, circadian intermittent fasting tracking, the 24/7 contextual AI companion, AI leftover pantry recipe generation, and household family sharing) require an active, paid digital subscription ("**Subscription**") or participation in an introductory evaluation period ("**Free Trial**"). 
 1. **Tier Descriptions**: We offer different subscription tiers (such as **Annura Mindful Core**, **Annura Mindful Pro**, and **Annura Duo / Family**). The specific features, daily artificial intelligence camera allowances, chat limits, and pricing applicable to each tier are presented on our in-app paywall screens and website prior to enrollment.
 2. **Authorized Platforms & Payment Gateways**: Subscriptions and in-app digital purchases may be processed through:
    * **Mobile Application Marketplaces**: Google Play In-App Billing (Google LLC) on Android, or Apple In-App Purchase / StoreKit (Apple Inc.) on iOS; or
@@ -350,7 +350,7 @@ Except as provided in Section 14.2 and below, you and Company agree that all dis
 
 ### 15.2 Mandatory Informal Dispute Resolution
 Before initiating arbitration, the claimant party must first send a written notice ("Informal Notice") to the other party describing the dispute in detail, the factual basis of the claim, and the specific relief requested.
-* **Company's Notice Address:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) — electronic notice is the accepted method of service for this purpose.
+* **Company's Notice Address:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) (electronic notice is the accepted method of service for this purpose).
 * Within forty-five (45) days of receiving an Informal Notice, the parties will participate in an informal meet-and-confer via phone or video conference in good faith to resolve the dispute.
 * If the dispute is not resolved within sixty (60) days after receipt of the Informal Notice, either party may commence formal arbitration proceedings. Completing this informal dispute resolution process is an express condition precedent to filing an arbitration demand.
 

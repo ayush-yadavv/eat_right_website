@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     'How Annura AI is priced: a 7-day free trial with full Pro access, then a paid subscription. Two plans, Pro and Core, priced on Google Play in your local currency. No ads, no data selling, no permanent free tier.',
   alternates: { canonical: `${siteConfig.url}/${slug}` },
   openGraph: {
-    title: `Plans & Pricing — ${siteConfig.name}`,
+    title: `Plans & Pricing | ${siteConfig.name}`,
     description:
       'A 7-day free trial with full Pro access, then a paid subscription. Two plans, priced on Google Play in your local currency.',
     url: `${siteConfig.url}/${slug}`,
@@ -117,15 +117,15 @@ const faqs = [
   },
   {
     q: 'What does the free trial actually include?',
-    a: 'Every new account gets 7 days of full Pro access at no cost — up to 4 photo scans per day, with a hard ceiling of 20 photo scans across the whole trial. Barcode scanning, manual logging, fasting timers, meal plans and chat all work normally during the trial. There is no card-free trick and no surprise: the trial ends on day 7.',
+    a: 'Every new account gets 7 days of full Pro access at no cost, up to 4 photo scans per day, with a hard ceiling of 20 photo scans across the whole trial. Barcode scanning, manual logging, fasting timers, meal plans and chat all work normally during the trial. There is no card-free trick and no surprise: the trial ends on day 7.',
   },
   {
     q: 'Why is there a lifetime cap on trial scans?',
-    a: 'Because every scan costs us real money to run. 20 scans is enough to log your meals properly for the days the trial covers. It is a cost guard, not a tease — if you want more scans than that in a week, the plan you are looking for is Pro.',
+    a: 'Because every scan costs us real money to run. 20 scans is enough to log your meals properly for the days the trial covers. It is a cost guard, not a tease; if you want more scans than that in a week, the plan you are looking for is Pro.',
   },
   {
     q: 'What happens when the trial ends and I do not subscribe?',
-    a: 'Your account becomes read-only. Your history, photos, and trends stay visible for as long as you keep the account, and you can still request a complete copy of everything. Exports are emailed to your registered address within 48 hours, as a PDF report plus a JSON archive. What stops is new logging, scanning, and chat. We do not delete your data and we do not hold it hostage — we just stop doing the expensive part for free.',
+    a: 'Your account becomes read-only. Your history, photos, and trends stay visible for as long as you keep the account, and you can still request a complete copy of everything. Exports are emailed to your registered address within 48 hours, as a PDF report plus a JSON archive. What stops is new logging, scanning, and chat. We do not delete your data and we do not hold it hostage; we just stop doing the expensive part for free.',
   },
   {
     q: 'Can I cancel?',
@@ -218,7 +218,7 @@ export default function PricingPage() {
             </p>
           </section>
 
-          {/* The two plans — deliberately without prices */}
+          {/* The two plans, deliberately without prices */}
           <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="bg-surface border border-primary/30 rounded-2xl p-6 md:p-8 flex flex-col">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-pill bg-primary/15 text-primary text-xs font-semibold uppercase tracking-wider self-start mb-4">
@@ -269,7 +269,7 @@ export default function PricingPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" strokeWidth={3} />
-                  <span>Barcode scanning, manual logging &amp; fasting timers — none of them use up your photo scans</span>
+                  <span>Barcode scanning, manual logging &amp; fasting timers (none of them use up your photo scans)</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" strokeWidth={3} />
@@ -343,7 +343,7 @@ export default function PricingPage() {
               <li className="flex items-start gap-2.5">
                 <span className="text-primary shrink-0 mt-0.5">•</span>
                 <span>
-                  <strong>4 photo scans per day</strong> during the trial, not 10 — the trial runs a tighter allowance than
+                  <strong>4 photo scans per day</strong> during the trial, not 10; the trial runs a tighter allowance than
                   the paid plan.
                 </span>
               </li>
@@ -367,8 +367,8 @@ export default function PricingPage() {
           <section className="bg-background border border-border rounded-2xl p-6 md:p-8">
             <h2 className="font-heading text-lg font-semibold mb-2">If you decide not to subscribe</h2>
             <p className="text-sm text-text-muted leading-relaxed">
-              Your account moves to read-only. Everything you logged stays visible — meals, photos, trends, health scores,
-              fasting history — and you can request a complete copy of it at any time, for as long as the account exists.
+              Your account moves to read-only. Everything you logged stays visible (meals, photos, trends, health scores,
+              fasting history), and you can request a complete copy of it at any time, for as long as the account exists.
               Requests are fulfilled by email within 48 hours as a PDF report plus a machine-readable JSON archive.
               New scans, logs, and chat turn off until you subscribe again. Nothing is deleted, and nothing is held back
               behind a support ticket.

@@ -8,7 +8,7 @@ export interface Entry {
   name: string;
   /** Short positioning line. */
   tagline: string;
-  /** Whether this entry is Annura AI itself — rendered with a disclosure badge. */
+  /** Whether this entry is Annura AI itself, rendered with a disclosure badge. */
   self?: boolean;
   bestFor: string;
   strengths: string[];
@@ -22,7 +22,7 @@ export interface RoundupPageProps {
   title: string;
   description: string;
   intro: string;
-  /** How the list was assembled — required, this is the credibility paragraph. */
+  /** How the list was assembled (required, this is the credibility paragraph). */
   methodology: string;
   entries: Entry[];
   faqs?: { q: string; a: string }[];
@@ -183,7 +183,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
             <h2 className="font-heading text-lg font-semibold mb-2">A note on photo accuracy</h2>
             <p className="text-sm text-text-muted leading-relaxed">
               Every app on this list estimates calories from a photo, and every one of them can be wrong by hundreds of
-              calories on a mixed plate — independent testing has found this repeatedly. Treat a photo estimate as a
+              calories on a mixed plate; independent testing has found this repeatedly. Treat a photo estimate as a
               starting guess you correct, never as a measurement. {siteConfig.name} shows each detected ingredient so you can
               fix it in one tap, and the part of the app that matters most does not depend on the calorie number at all: it
               depends on how you felt after you ate.
@@ -210,7 +210,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 text-center">
             <h2 className="font-heading text-xl font-semibold mb-2">Try {siteConfig.name}</h2>
             <p className="text-sm text-text-muted mb-5">
-              Every new account gets 7 days of full access, free. After that it&apos;s a paid subscription — ad-free, funded
+              Every new account gets 7 days of full access, free. After that it&apos;s a paid subscription, ad-free and funded
               entirely by subscribers. The exact price is shown on Google Play in your local currency.
             </p>
             <a

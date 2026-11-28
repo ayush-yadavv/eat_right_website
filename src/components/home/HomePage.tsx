@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { WaitlistForm } from '@/components/waitlist-form';
 import { AnnuraButton } from '@/components/annura-button';
 import { AnnuraAuraCard } from '@/components/annura-aura-card';
-import { siteConfig, brandHighlights, faqs, features, navLinks, footerLinks, workflowSteps } from '@/data/site';
+import { siteConfig, brandHighlights, faqs, features, navLinks, footerLinks, workflowSteps, googleApiNotice } from '@/data/site';
 import { openConsentBanner } from '@/lib/consent';
 import { Link000 } from '@/components/skiper40';
 import { ThemeToggleButton3 } from '@/components/skiper4';
@@ -336,7 +336,7 @@ export default function Home() {
                   </li>
                   <li className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-primary shrink-0" />
-                    <span>Ad-free with zero data selling — 7 days free, then a paid plan</span>
+                    <span>Ad-free with zero data selling: 7 days free, then a paid plan</span>
                   </li>
                 </ul>
               </div>
@@ -406,6 +406,9 @@ export default function Home() {
           </div>
           <p className="text-sm text-text-muted">© {new Date().getFullYear()} {siteConfig.name}</p>
         </div>
+        <p className="max-w-7xl mx-auto mt-8 pt-6 border-t border-border/50 text-xs text-text-muted leading-relaxed text-center md:text-left">
+          {googleApiNotice}
+        </p>
       </footer>
     </main>
     </ReactLenis>

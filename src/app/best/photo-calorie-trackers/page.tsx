@@ -19,7 +19,7 @@ const entries: Entry[] = [
       'Every detected ingredient is visible and correctable in one tap',
       'Post-meal symptom capture, then trigger-ingredient correlation across weeks',
       'Recipes and meal plans adapt to avoid identified triggers',
-      'Ad-free and subscriber-funded — no data selling',
+      'Ad-free and subscriber-funded, with no data selling',
       'Fasting timer, additive flags, and AI chat included',
     ],
     weaknesses: [
@@ -29,7 +29,7 @@ const entries: Entry[] = [
       'Mixed plates with unusual regional dishes often need portion corrections',
     ],
     verdict:
-      'The most complete answer to “the photo was useful, now what?” — and the wrong choice if you only want a number and refuse to pay for one.',
+      'The most complete answer to “the photo was useful, now what?” and the wrong choice if you only want a number and refuse to pay for one.',
   },
   {
     name: 'Cal AI',
@@ -42,7 +42,7 @@ const entries: Entry[] = [
       'Ad-free',
     ],
     weaknesses: [
-      'No correction depth — the estimate is largely take-it-or-leave-it',
+      'No correction depth; the estimate is largely take-it-or-leave-it',
       'Product ends at the number',
       'No symptom tracking, fasting, or meal planning',
       'Paid, with no real free tier',
@@ -97,7 +97,7 @@ const entries: Entry[] = [
       'Trusted by dietitians',
     ],
     weaknesses: [
-      'Photo logging is minimal — manual entry dominates',
+      'Photo logging is minimal; manual entry dominates',
       'Dense interface with a real learning curve',
       'No conversational AI or symptom tracking',
       'Slowest of the group for everyday meal logging',
@@ -119,11 +119,11 @@ export default function Page() {
       faqs={[
         {
           q: 'How accurate are photo calorie trackers really?',
-          a: 'Less accurate than their marketing implies. Independent testing has repeatedly found photo-based estimates can be off by hundreds of calories on a mixed plate, because portion size and cooking fat are hard to judge from an image. The better question is not “which is most accurate” but “which lets me correct the estimate fastest” — an app that shows each detected ingredient is more trustworthy than one that shows a confident total.',
+          a: 'Less accurate than their marketing implies. Independent testing has repeatedly found photo-based estimates can be off by hundreds of calories on a mixed plate, because portion size and cooking fat are hard to judge from an image. The better question is not “which is most accurate” but “which lets me correct the estimate fastest”: an app that shows each detected ingredient is more trustworthy than one that shows a confident total.',
         },
         {
           q: 'Is a photo tracker better than manual logging?',
-          a: 'For mixed, home-cooked meals, usually yes — manual entry forces you to guess portions anyway, and it takes several minutes longer. For packaged food with a barcode, scanning is faster and more precise than a photo. Most people end up using both, depending on the meal.',
+          a: 'For mixed, home-cooked meals, usually yes; manual entry forces you to guess portions anyway, and it takes several minutes longer. For packaged food with a barcode, scanning is faster and more precise than a photo. Most people end up using both, depending on the meal.',
         },
         {
           q: 'Which of these apps has a free tier?',

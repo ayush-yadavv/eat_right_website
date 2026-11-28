@@ -53,13 +53,14 @@ If you utilize referral or invite features to share Annura AI with colleagues or
 ### 2.1 Cookies and Cookieless Architecture
 * **Website:** Our informational website does not utilize advertising pixels or cross-site tracking scripts. Aggregate page performance is measured with cookieless Vercel Web Analytics, and Google Analytics is only loaded if you accept analytics in the site's privacy banner. You can change that choice at any time via "Cookie settings".
 * **Mobile App:** The mobile application does not employ web tracking cookies or commercial ad trackers.
-* **Campaign Measurement (Aggregate Only):** When you arrive through a campaign link, the campaign parameters (for example the source, medium, and campaign name) are stored on your own device and reported to our analytics provider as anonymous event parameters. Reporting is aggregate — broken down by campaign, channel, and platform — and is never linked to your account, device, or an individual ad click. We do not collect advertising identifiers, click identifiers, or cross-device identifiers for this purpose, and no campaign data is sold or shared with advertising networks.
+* **Campaign Measurement (Aggregate Only):** When you arrive through a campaign link, the campaign parameters (for example the source, medium, and campaign name) are stored on your own device and reported to our analytics provider as anonymous event parameters. Reporting is aggregate (broken down by campaign, channel, and platform) and is never linked to your account, device, or an individual ad click. We do not collect advertising identifiers, click identifiers, or cross-device identifiers for this purpose, and no campaign data is sold or shared with advertising networks.
 
 ### 2.2 Generative Artificial Intelligence (AI) Models
 Annura AI integrates state-of-the-art generative artificial intelligence models (including Google Gemini models through Google GenAI APIs) to deliver intelligent nutrition assistance, meal photo breakdowns, and personalized dietary advice:
 * **Ephemeral Vision Analysis:** Food images captured for meal logging are analyzed ephemerally in-memory by Google Gemini vision models to estimate caloric density and macro splits. Images are not archived or permanently stored in cloud storage.
 * **Enterprise Privacy Safeguards:** Data processed through Google GenAI APIs is governed by enterprise confidentiality commitments. Your queries, meal photographs, and personal health metrics are **never used to train, fine-tune, or improve public foundation AI models**.
 * **Safety & Prompt Injection Protections:** Prompts and responses pass through automated safety guardrails to filter harmful, unsafe, or non-dietary content. Users may report erroneous or inappropriate AI responses using our in-app reporting tools.
+* **No Image Generation & Zero Tolerance for AI NCII:** Annura AI is strictly a nutrition and wellness analysis platform. The app provides no image-generation or visual synthesis features and strictly prohibits and never uses Google APIs or any connected AI model to create, edit, or process AI-generated non-consensual intimate imagery (AI NCII) or sexually explicit content.
 
 ### 2.3 Google Health Connect Compliance
 Our integration with Google Health Connect adheres strictly to the [Google Play Health Connect Developer Policy](https://support.google.com/googleplay/android-developer/answer/13010189), including the **Limited Use** requirements:
@@ -256,7 +257,7 @@ The provisions in this Section 13 apply solely to individuals located in the Eur
 ### 13.1 Data Controller & Contact
 **Annura AI** is the data controller responsible for the processing of your personal data covered by this Privacy Policy.
 * **Data Protection Inquiries:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
-* **Mailing Address:** Annura AI Compliance — contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
+* **Mailing Address:** Annura AI Compliance, contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
 
 ### 13.2 Statutory Legal Bases for Processing
 Under GDPR Article 6 and Article 9, we process your personal data exclusively under the following legal bases:
@@ -307,4 +308,4 @@ If you have questions, comments, or concerns regarding this Privacy Policy or ou
 * **Organization:** Annura AI
 * **Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
 * **Website:** [https://annura.ay7.me](https://annura.ay7.me)
-* **Mailing Address:** Annura AI, Attn: Privacy Compliance Team — contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
+* **Mailing Address:** Annura AI, Attn: Privacy Compliance Team, contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com)

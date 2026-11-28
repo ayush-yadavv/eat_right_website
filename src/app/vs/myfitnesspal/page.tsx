@@ -16,7 +16,7 @@ export default function Page() {
       title={title}
       description={description}
       intro="MyFitnessPal built the food database that most of this industry still depends on. Annura AI starts from a different premise: that logging a meal should take one photo, not a search and three portion guesses. This page is a straight comparison of how the two apps actually behave day to day, including the parts where MyFitnessPal is still ahead."
-      headlineDifference="MyFitnessPal asks you to translate your plate into a database entry. Annura AI asks for a photo, shows you what it detected, and then closes the loop — it correlates the meal with how you felt afterwards and flags the ingredient that may have caused it. That loop is the product. Calories are just the entry point."
+      headlineDifference="MyFitnessPal asks you to translate your plate into a database entry. Annura AI asks for a photo, shows you what it detected, and then closes the loop: it correlates the meal with how you felt afterwards and flags the ingredient that may have caused it. That loop is the product. Calories are just the entry point."
       rows={[
         {
           label: 'Meal logging',
@@ -25,7 +25,7 @@ export default function Page() {
           note: 'MyFitnessPal offers a photo feature on paid tiers, but the primary flow is still search-and-portion.',
         },
         { label: 'Time to log a mixed plate', annura: { v: 'text', t: '~30 seconds' }, rival: { v: 'text', t: '2–4 minutes' } },
-        { label: 'Barcode scanning', annura: { v: 'yes' }, rival: { v: 'partial' }, note: 'Regions and tiers differ — check what your account includes.' },
+        { label: 'Barcode scanning', annura: { v: 'yes' }, rival: { v: 'partial' }, note: 'Regions and tiers differ, so check what your account includes.' },
         { label: 'Ad-free experience', annura: { v: 'yes' }, rival: { v: 'no' }, note: 'Annura AI is funded entirely by subscriptions and has never served an ad.' },
         { label: 'Post-meal symptom tracking', annura: { v: 'yes' }, rival: { v: 'no' }, note: 'Annura AI correlates what you ate with how you felt, then avoids the likely trigger in future plans.' },
         { label: 'Trigger-ingredient correlation', annura: { v: 'yes' }, rival: { v: 'no' } },
@@ -34,12 +34,12 @@ export default function Page() {
         { label: 'AI nutrition chat', annura: { v: 'yes' }, rival: { v: 'no' } },
         { label: 'Food database size', annura: { v: 'text', t: 'Open Food Facts + vision' }, rival: { v: 'text', t: 'Largest in the category' } },
         { label: 'Free tier', annura: { v: 'no' }, rival: { v: 'yes' }, note: 'Annura AI is 7 days free, then paid. There is no permanent free tier.' },
-        { label: 'Sells or shares health data', annura: { v: 'no' }, rival: { v: 'partial' }, note: 'Check each app’s current privacy policy — these terms change.' },
+        { label: 'Sells or shares health data', annura: { v: 'no' }, rival: { v: 'partial' }, note: 'Check each app’s current privacy policy, as these terms change.' },
       ]}
       whereTheyWin={[
         'Database depth. If you eat a lot of regional branded products, MyFitnessPal will almost certainly already have them, and Annura’s vision model may need you to correct a portion.',
         'Community and social features. MyFitnessPal has friends, challenges, and years of forum history that a newer app simply does not.',
-        'A working free tier. If you genuinely cannot pay for a subscription, MyFitnessPal is usable for free and Annura AI is not — after your trial, Annura’s account goes read-only.',
+        'A working free tier. If you genuinely cannot pay for a subscription, MyFitnessPal is usable for free and Annura AI is not; after your trial, Annura’s account goes read-only.',
         'Track record. MyFitnessPal has been audited, written about, and stress-tested by millions of users. Annura AI is new.',
       ]}
       faqs={[
@@ -53,7 +53,7 @@ export default function Page() {
         },
         {
           q: 'What happens to my data if I stop paying?',
-          a: 'Your account becomes read-only. Your history stays visible, and you can request a complete copy of your data at any time — it is emailed to you within 48 hours — but new logging requires an active subscription.',
+          a: 'Your account becomes read-only. Your history stays visible, and you can request a complete copy of your data at any time (it is emailed to you within 48 hours), but new logging requires an active subscription.',
         },
         {
           q: 'Does Annura AI work on iOS?',

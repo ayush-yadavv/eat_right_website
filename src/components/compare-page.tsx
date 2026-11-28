@@ -15,7 +15,7 @@ export interface CompareRow {
 }
 
 export interface ComparePageProps {
-  /** URL slug, e.g. "vs/myfitnesspal" — used for canonical + breadcrumb. */
+  /** URL slug, e.g. "vs/myfitnesspal", used for canonical and breadcrumb. */
   slug: string;
   competitor: string;
   title: string;
@@ -140,7 +140,7 @@ export default function ComparePage(props: ComparePageProps) {
             <p className="text-text-main leading-relaxed">{headlineDifference}</p>
           </section>
 
-          {/* Honest concession — this is what makes the rest credible */}
+          {/* Honest concession: this is what makes the rest credible */}
           {whereTheyWin && whereTheyWin.length > 0 && (
             <section className="bg-surface border border-border rounded-2xl p-6 md:p-8">
               <h2 className="font-heading text-xl font-semibold mb-4">Where {competitor} is genuinely better</h2>
@@ -153,7 +153,7 @@ export default function ComparePage(props: ComparePageProps) {
                 ))}
               </ul>
               <p className="text-xs text-text-muted mt-4 pt-4 border-t border-border/60">
-                Being straight about this is the point — a comparison that claims a clean sweep is not worth reading.
+                Being straight about this is the point; a comparison that claims a clean sweep is not worth reading.
               </p>
             </section>
           )}
@@ -190,7 +190,7 @@ export default function ComparePage(props: ComparePageProps) {
             </div>
           </section>
 
-          {/* Accuracy caveat — applies to us too, always */}
+          {/* Accuracy caveat, applies to us too, always */}
           <section className="bg-background border border-border rounded-2xl p-6 md:p-8">
             <h2 className="font-heading text-lg font-semibold mb-2">A note on photo accuracy</h2>
             <p className="text-sm text-text-muted leading-relaxed">
@@ -218,11 +218,11 @@ export default function ComparePage(props: ComparePageProps) {
             </section>
           )}
 
-          {/* CTA — no price, per site policy */}
+          {/* CTA with no price, per site policy */}
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 text-center">
             <h2 className="font-heading text-xl font-semibold mb-2">Try {siteConfig.name}</h2>
             <p className="text-sm text-text-muted mb-5">
-              Every new account gets 7 days of full access, free. After that it&apos;s a paid subscription — ad-free, funded
+              Every new account gets 7 days of full access, free. After that it&apos;s a paid subscription, ad-free and funded
               entirely by subscribers. The exact price is shown on Google Play in your local currency.
             </p>
             <a

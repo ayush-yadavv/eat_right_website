@@ -37,7 +37,7 @@ export const faqs = [
   },
   {
     question: "Is the app available on iOS?",
-    answer: "Not yet. Annura AI is Android-only today, available through Google Play Pre-Registration and Open Testing. An iOS version is planned but has no release date yet — add your email below and we will tell you when there is one."
+    answer: "Not yet. Annura AI is Android-only today, available through Google Play Pre-Registration and Open Testing. An iOS version is planned but has no release date yet; add your email below and we will tell you when there is one."
   },
   {
     question: "Is my health data private?",
@@ -45,9 +45,16 @@ export const faqs = [
   },
   {
     question: "How much does Annura AI cost?",
-    answer: "Annura AI is a paid app with a 7-day free trial. Every new account gets full Pro access free for 7 days — after that it renews as a paid subscription unless you cancel. There's also a lighter Core plan, and both are priced on Google Play, where you'll see the exact amount in your local currency before you subscribe. We're ad-free and funded entirely by subscriptions, which is why there's no permanent free tier. If you choose not to subscribe, your account becomes read-only: your history stays visible, and you can still request a full copy of your data. Exports are emailed to your registered address within 48 hours, as a PDF report plus a machine-readable JSON archive."
+    answer: "Annura AI is a paid app with a 7-day free trial. Every new account gets full Pro access free for 7 days; after that it renews as a paid subscription unless you cancel. There's also a lighter Core plan, and both are priced on Google Play, where you'll see the exact amount in your local currency before you subscribe. We're ad-free and funded entirely by subscriptions, which is why there's no permanent free tier. If you choose not to subscribe, your account becomes read-only: your history stays visible, and you can still request a full copy of your data. Exports are emailed to your registered address within 48 hours, as a PDF report plus a machine-readable JSON archive."
+  },
+  {
+    question: "How does Annura AI use Google APIs, and does it generate images?",
+    answer: "Annura AI uses Google Sign-In for account authentication, Google Health Connect for optional on-device nutrition and activity sync, and Google Gemini APIs strictly to analyze user-submitted meal photos and text descriptions for nutrition estimates and dietary guidance. Annura AI has zero image-generation capabilities and strictly prohibits and never uses Google APIs for AI-generated non-consensual intimate imagery (AI NCII) or any synthetic imagery of people."
   }
 ]
+
+export const googleApiNotice =
+  'App Purpose & Google APIs Compliance: Annura AI (com.annura.ai) is an Android personal nutrition, meal-logging, barcode-scanning, and intermittent-fasting app. Google Sign-In, optional on-device Google Health Connect sync, and Google Gemini APIs are used strictly for account authentication and food/nutrition analysis. Annura AI provides zero image-generation capabilities and strictly prohibits and never uses Google APIs for AI-generated non-consensual intimate imagery (AI NCII).'
 
 export const pillars = [
   {

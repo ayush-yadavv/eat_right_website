@@ -227,7 +227,7 @@ In accordance with developer safety guidelines, Annura AI provides built-in repo
 ## 6. Pricing, Beta Access, and Digital Purchases
 
 ### 6.1 Free Trial & Paid Subscription
-Annura AI is a paid app with a **seven (7) day free trial**. Every new account receives full Pro access at no cost for 7 days — capped at **4 photo scans per day** and **20 photo scans total** across the trial. Barcode scanning and manual logging do not count against that allowance.
+Annura AI is a paid app with a **seven (7) day free trial**. Every new account receives full Pro access at no cost for 7 days, capped at **4 photo scans per day** and **20 photo scans total** across the trial. Barcode scanning and manual logging do not count against that allowance.
 
 After the trial ends, continued access requires a paid subscription (Annura Pro or Annura Core). The trial converts automatically into a paid recurring subscription unless cancelled at least 24 hours before it concludes. Exact prices are set per region and shown on Google Play in the user's local currency before purchase; they are not published on this website.
 
@@ -400,7 +400,7 @@ Except as provided in Section 14.2 and below, you and Company agree that all dis
 
 ### 15.2 Mandatory Informal Dispute Resolution
 Before initiating arbitration, the claimant party must first send a written notice ("Informal Notice") to the other party describing the dispute in detail, the factual basis of the claim, and the specific relief requested.
-* **Company's Notice Address:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) — electronic notice is the accepted method of service for this purpose.
+* **Company's Notice Address:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com) (electronic notice is the accepted method of service for this purpose).
 * Within forty-five (45) days of receiving an Informal Notice, the parties will participate in an informal meet-and-confer via phone or video conference in good faith to resolve the dispute.
 * If the dispute is not resolved within sixty (60) days after receipt of the Informal Notice, either party may commence formal arbitration proceedings. Completing this informal dispute resolution process is an express condition precedent to filing an arbitration demand.
 

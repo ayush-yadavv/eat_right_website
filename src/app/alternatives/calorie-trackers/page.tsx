@@ -23,13 +23,13 @@ const entries: Entry[] = [
       'Intermittent fasting, additive flags, and AI chat in the same app',
     ],
     weaknesses: [
-      'Paid — 7 days free, then a subscription. No permanent free tier.',
+      'Paid: 7 days free, then a subscription. No permanent free tier.',
       'Android only at launch',
       'New app: smaller database and no community features yet',
       'Vision estimates still need correction on unusual or regional dishes',
     ],
     verdict:
-      'The only app here built around the meal-to-symptom loop rather than the meal-to-number loop. If calorie counting is all you want, it is more app than you need — and more money than a free tier costs.',
+      'The only app here built around the meal-to-symptom loop rather than the meal-to-number loop. If calorie counting is all you want, it is more app than you need, and more money than a free tier costs.',
   },
   {
     name: 'MyFitnessPal',
@@ -38,7 +38,7 @@ const entries: Entry[] = [
     strengths: [
       'Largest branded and regional food database in the category',
       'Friends, challenges, and a long-running community',
-      'Free tier is real — you can track indefinitely without paying',
+      'Free tier is real: you can track indefinitely without paying',
       'Years of public documentation and third-party guides',
     ],
     weaknesses: [
@@ -80,7 +80,7 @@ const entries: Entry[] = [
     ],
     weaknesses: [
       'Interface is dense and intimidating for newcomers',
-      'Manual entry heavy — very little photo assistance',
+      'Manual entry heavy, with very little photo assistance',
       'No conversational AI, no symptom tracking',
       'Steep learning curve before it becomes useful',
     ],
@@ -132,13 +132,13 @@ export default function Page() {
       slug={slug}
       title={title}
       description={description}
-      intro="Every calorie tracker asks you to do the same thing — record what you ate — and then diverges completely on what it does with that record. Some give you a number, some give you a trend line, some give you nothing but a shelf rating. This page compares six of them on the parts that decide whether you are still using the app in three months: how long logging takes, how much you are advertised to, and whether anything happens after the meal is saved."
-      methodology="We compared the apps on published feature sets, current pricing pages, and hands-on use of each app on Android where available. Pricing and feature gates change frequently — especially regional differences in barcode scanning — so verify anything that decides your purchase on the vendor's own page before subscribing. Annura AI is our own product; that disclosure is repeated on its entry rather than buried here."
+      intro="Every calorie tracker asks you to do the same thing (record what you ate) and then diverges completely on what it does with that record. Some give you a number, some give you a trend line, some give you nothing but a shelf rating. This page compares six of them on the parts that decide whether you are still using the app in three months: how long logging takes, how much you are advertised to, and whether anything happens after the meal is saved."
+      methodology="We compared the apps on published feature sets, current pricing pages, and hands-on use of each app on Android where available. Pricing and feature gates change frequently (especially regional differences in barcode scanning), so verify anything that decides your purchase on the vendor's own page before subscribing. Annura AI is our own product; that disclosure is repeated on its entry rather than buried here."
       entries={entries}
       faqs={[
         {
           q: 'What is the best free calorie tracker?',
-          a: 'MyFitnessPal has the most complete free tier of the apps on this list, in exchange for ads. Annura AI does not have a free tier — it is 7 days free, then paid — and we would rather say that clearly than have you discover it at the paywall.',
+          a: 'MyFitnessPal has the most complete free tier of the apps on this list, in exchange for ads. Annura AI does not have a free tier (it is 7 days free, then paid), and we would rather say that clearly than have you discover it at the paywall.',
         },
         {
           q: 'Do photo calorie trackers actually work?',
@@ -146,11 +146,11 @@ export default function Page() {
         },
         {
           q: 'Which app is best if I have a food intolerance?',
-          a: 'You need an app that records symptoms alongside meals, not just calories. Most trackers on this list have no symptom field at all. Annura AI was built specifically for that correlation, but it is not a diagnostic tool — for a suspected allergy or coeliac disease, see a doctor rather than an app.',
+          a: 'You need an app that records symptoms alongside meals, not just calories. Most trackers on this list have no symptom field at all. Annura AI was built specifically for that correlation, but it is not a diagnostic tool; for a suspected allergy or coeliac disease, see a doctor rather than an app.',
         },
         {
           q: 'Can I use two of these apps together?',
-          a: 'Yes, and for some people it makes sense — Yuka for grocery decisions plus a tracker for daily intake is a common pairing. The cost is duplicated effort, and duplicated effort is the main reason people stop logging.',
+          a: 'Yes, and for some people it makes sense: Yuka for grocery decisions plus a tracker for daily intake is a common pairing. The cost is duplicated effort, and duplicated effort is the main reason people stop logging.',
         },
       ]}
     />

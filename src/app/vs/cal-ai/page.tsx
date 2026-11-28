@@ -15,7 +15,7 @@ export default function Page() {
       competitor="Cal AI"
       title={title}
       description={description}
-      intro="Cal AI and Annura AI agree on the starting point: a photo beats a search box. They disagree on the ending point. Cal AI is built to give you a calorie number as fast as possible. Annura AI is built to tell you which ingredient in your lunch is the reason you feel bad at 3pm — and to stop putting it in your meal plan."
+      intro="Cal AI and Annura AI agree on the starting point: a photo beats a search box. They disagree on the ending point. Cal AI is built to give you a calorie number as fast as possible. Annura AI is built to tell you which ingredient in your lunch is the reason you feel bad at 3pm, and to stop putting it in your meal plan."
       headlineDifference="Cal AI answers “how many calories was that?” Annura AI answers “what in that meal should I avoid next time?” The photo is the input to a correlation engine, not the output of the product."
       rows={[
         { label: 'Photo-based logging', annura: { v: 'yes' }, rival: { v: 'yes' } },
@@ -44,7 +44,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Are Cal AI and Annura AI both photo calorie trackers?',
-          a: 'Yes — both estimate nutrition from a meal photo. The difference is scope. Cal AI ends at the estimate; Annura AI continues into symptom tracking, trigger-ingredient correlation, and recipe or plan avoidance.',
+          a: 'Yes: both estimate nutrition from a meal photo. The difference is scope. Cal AI ends at the estimate; Annura AI continues into symptom tracking, trigger-ingredient correlation, and recipe or plan avoidance.',
         },
         {
           q: 'Which is more accurate at estimating calories from a photo?',
@@ -52,11 +52,11 @@ export default function Page() {
         },
         {
           q: 'Does Annura AI have a free trial?',
-          a: 'Yes — 7 days of full access on a new account. After the trial it is a paid subscription, priced in your local currency on Google Play. There is no permanent free tier.',
+          a: 'Yes, 7 days of full access on a new account. After the trial it is a paid subscription, priced in your local currency on Google Play. There is no permanent free tier.',
         },
         {
           q: 'Can I use Annura AI if I have a food intolerance?',
-          a: 'That is the case the app was designed around. You log the meal, record how you felt afterwards, and over several weeks the app surfaces which ingredients keep lining up with the bad days. It is not a medical diagnosis and it does not replace an allergist — see a doctor for a suspected allergy.',
+          a: 'That is the case the app was designed around. You log the meal, record how you felt afterwards, and over several weeks the app surfaces which ingredients keep lining up with the bad days. It is not a medical diagnosis and it does not replace an allergist; see a doctor for a suspected allergy.',
         },
       ]}
     />

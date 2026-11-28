@@ -128,7 +128,7 @@ export default function AboutPage() {
             <p className="text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
               Most trackers stop at the calorie total. {siteConfig.name} keeps going: it records how
               you felt after each meal, then runs the statistics on your own history to find the
-              ingredients that keep turning up on your bad days — and the ones that never do.
+              ingredients that keep turning up on your bad days, and the ones that never do.
             </p>
           </section>
 
@@ -280,7 +280,7 @@ export default function AboutPage() {
                   <strong>It is not a substitute for a clinician.</strong>{' '}
                   <span className="text-text-muted">
                     It is built by a software engineer, not a dietitian or a doctor. For anything
-                    that needs a professional, see one — the full disclaimer is in the Terms.
+                    that needs a professional, see one (the full disclaimer is in the Terms).
                   </span>
                 </span>
               </li>
@@ -294,7 +294,7 @@ export default function AboutPage() {
             <div className="space-y-4 text-text-main text-sm sm:text-base leading-relaxed">
               <p>
                 {siteConfig.name} is funded entirely by subscriptions and takes no money from food
-                brands. That is not a marketing line — it is the reason the results can be trusted.
+                brands. That is not a marketing line; it is the reason the results can be trusted.
                 An app paid by advertisers has a reason to be gentle about processed food.
               </p>
               <p>

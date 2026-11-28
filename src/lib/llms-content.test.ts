@@ -11,7 +11,7 @@ import { describe, expect, it } from 'vitest'
  * file exists specifically to feed AI answer engines, a stale promise here is
  * quoted back to prospective buyers verbatim.
  *
- * These are content assertions, not formatting assertions — they check the
+ * These are content assertions, not formatting assertions; they check the
  * claims we are not allowed to make, not the layout.
  */
 
@@ -49,7 +49,7 @@ const BANNED_PLACEHOLDERS = [
 
 /**
  * Capabilities the app does not have. The site advertised "Apple Health" sync
- * while the Android build was the only build — no HealthKit capability in the
+ * while the Android build was the only build, with no HealthKit capability in the
  * Xcode project, no NSHealth* usage descriptions, no iOS app. Apple Health is
  * an Apple brand, so naming it without a working integration is a copy-truth
  * and trademark problem, not a wording preference.
@@ -61,7 +61,7 @@ const BANNED_CAPABILITY_CLAIMS = ['Apple Health', 'HealthKit', 'Apple Watch']
 
 /**
  * Support addresses that cannot receive mail. `annura.ai` has no DNS record,
- * so `support@annura.ai` bounced — it was named as the refund and cancellation
+ * so `support@annura.ai` bounced; it was named as the refund and cancellation
  * channel in the Terms. Any address published here must be one a user can
  * actually reach.
  */
