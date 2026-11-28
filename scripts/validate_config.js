@@ -102,16 +102,21 @@ function validateConfig(buildTime = false, buildEnv = null) {
         { name: 'NEXT_PUBLIC_APP_STORE_PROVIDER_TOKEN', required: false },
     ];
 
+    const isRemoteCI = Boolean(process.env.VERCEL || process.env.CI);
     let envVars = {};
 
     if (buildTime) {
-        // Build-time: Load from .env file
+        // Build-time: Prefer .env.<env> when present (Docker/local); on Vercel/CI fall back to process.env
         const envFile = path.join(process.cwd(), `.env.${effectiveEnv}`);
-        if (!fs.existsSync(envFile)) {
+        if (fs.existsSync(envFile)) {
+            envVars = { ...parseEnvFile(envFile), ...process.env };
+        } else if (isRemoteCI) {
+            warnings.push(`INFO: .env.${effectiveEnv} not found; validating process.env in CI/Vercel environment.`);
+            envVars = process.env;
+        } else {
             errors.push(`Missing .env file: ${envFile}`);
             return { success: false, errors, warnings };
         }
-        envVars = parseEnvFile(envFile);
     } else {
         // Runtime: Load from process.env (Next.js loads .env automatically)
         envVars = process.env;
@@ -121,7 +126,11 @@ function validateConfig(buildTime = false, buildEnv = null) {
     for (const { name, required } of criticalVars) {
         const value = envVars[name];
         const errs = validateEnvVar(name, value, required);
-        errors.push(...errs);
+        if (buildTime && isRemoteCI && (!value || value === '')) {
+            warnings.push(...errs.map(e => `WARNING (Vercel/CI): ${e} (waitlist route will return 503 until set)`));
+        } else {
+            errors.push(...errs);
+        }
     }
 
     // Validate optional variables (warnings only)
@@ -159,7 +168,7 @@ function main() {
     console.log(`APP_ENV: ${env}`);
     console.log('');
 
-    const { success, errors, warnings } = validateConfig(buildTime, buildEnv);
+    const { errors, warnings } = validateConfig(buildTime, buildEnv);
 
     if (warnings.length > 0) {
         for (const warning of warnings) {
