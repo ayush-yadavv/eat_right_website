@@ -219,14 +219,14 @@ export default function PricingPage() {
             </p>
           </section>
 
-          {/* The two plans, deliberately without prices */}
+          {/* The two plans, deliberately without prices. Tier names/quotas mirror eat_right_backend/app/core/entitlement_config.py */}
           <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="bg-surface border border-primary/30 rounded-2xl p-6 md:p-8 flex flex-col">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-pill bg-primary/15 text-primary text-xs font-semibold uppercase tracking-wider self-start mb-4">
                 <ShieldCheck className="w-3.5 h-3.5" />
                 <span>Start here</span>
               </div>
-              <h2 className="font-heading text-2xl font-bold mb-2">Annura Pro</h2>
+              <h2 className="font-heading text-2xl font-bold mb-2">Mindful Pro</h2>
               <p className="text-sm text-text-muted leading-relaxed mb-5">
                 The full experience: 10 photo scans a day, which comfortably covers three meals plus snacks with room to
                 re-scan a plate you corrected.
@@ -258,7 +258,7 @@ export default function PricingPage() {
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-pill bg-text-muted/10 text-text-muted text-xs font-semibold uppercase tracking-wider self-start mb-4">
                 <span>Lighter plan</span>
               </div>
-              <h2 className="font-heading text-2xl font-bold mb-2">Annura Core</h2>
+              <h2 className="font-heading text-2xl font-bold mb-2">Mindful Core</h2>
               <p className="text-sm text-text-muted leading-relaxed mb-5">
                 For people who mostly want the fasting timer, the additive scanner, and a manual food diary, with one
                 photo scan a day as a bonus rather than the main event.
@@ -291,7 +291,7 @@ export default function PricingPage() {
           <section className="bg-surface border border-border rounded-2xl overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
-                <caption className="sr-only">Feature comparison across Annura Pro, Annura Core, and read-only accounts</caption>
+                <caption className="sr-only">Feature comparison across Mindful Pro, Mindful Core, and read-only accounts</caption>
                 <thead>
                   <tr className="border-b border-border bg-background/60">
                     <th scope="col" className="text-left p-4 font-heading font-semibold">
