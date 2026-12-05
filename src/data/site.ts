@@ -1,10 +1,17 @@
+const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+const environment = process.env.APP_ENV?.trim().toLowerCase();
+const defaultSiteUrl = environment === 'stage' || environment === 'staging'
+  ? 'https://annura-stage.ay7.me'
+  : 'https://annura.ay7.me';
+const siteUrl = (configuredSiteUrl || defaultSiteUrl).replace(/\/+$/, '');
+
 export const siteConfig = {
   name: 'Annura AI',
   tagLine: 'Every bite, understood.',
   description: 'Annura AI is a mindful nutrition companion and calorie tracker. Snap meal photos for instant AI macros, sync fasting routines, and connect Google Health Connect.',
   logo: '/images/logo/annura-icon.svg',
-  url: 'https://annura.ay7.me',
-  ogImage: 'https://annura.ay7.me/og-image.webp',
+  url: siteUrl,
+  ogImage: `${siteUrl}/og-image.webp`,
   contact: {
     // One address for everything: refunds, arbitration notice, privacy, and
     // support all route here. A second `supportEmail` field existed briefly and
