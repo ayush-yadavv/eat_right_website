@@ -5,8 +5,8 @@ import path from 'path';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { siteConfig } from '@/data/site';
-import { ArrowLeft, ShieldCheck, FileText, Trash2 } from 'lucide-react';
-import { Link000 } from '@/components/skiper40';
+import { ShieldCheck, FileText, Trash2 } from 'lucide-react';
+import { SiteHeader } from '@/components/site-header';
 import { notFound } from 'next/navigation';
 
 interface LegalDocInfo {
@@ -116,17 +116,8 @@ export default async function LegalPage({
           __html: JSON.stringify(breadcrumbSchema),
         }}
       />
-      <main className="min-h-screen bg-background text-text-main py-12 px-4 sm:px-6 lg:px-8">
-      {/* Header Navigation */}
-      <header className="max-w-4xl mx-auto flex items-center justify-between mb-8 border-b border-border pb-6">
-        <Link href="/" className="font-heading font-bold text-xl tracking-tight" aria-label={`${siteConfig.name} Home`}>
-          {siteConfig.name.substring(0, 3)}<span className="text-primary">{siteConfig.name.substring(3)}</span>
-        </Link>
-        <Link000 href="/" className="inline-flex items-center gap-2 text-sm font-medium text-text-muted hover:text-primary transition-colors">
-          <ArrowLeft className="w-4 h-4 rtl:-scale-x-100" />
-          Back to home
-        </Link000>
-      </header>
+      <main className="min-h-[100dvh] bg-background text-text-main pt-28 pb-20 md:pt-36 md:pb-28 px-4 sm:px-6 lg:px-8">
+      <SiteHeader />
 
       <div className="max-w-4xl mx-auto space-y-8">
         {/* Document Navigation Tabs */}

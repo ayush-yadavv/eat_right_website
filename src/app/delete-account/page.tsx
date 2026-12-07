@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, Trash2, Smartphone, Mail, ShieldAlert, CheckCircle2, Clock, Info } from 'lucide-react';
+import { Trash2, Smartphone, Mail, ShieldAlert, CheckCircle2, Clock, Info } from 'lucide-react';
+import { SiteHeader } from '@/components/site-header';
 import { siteConfig } from '@/data/site';
-import { Link000 } from '@/components/skiper40';
 import { DeleteAccountRequestActions } from '@/components/delete-account-request';
 
 export const metadata: Metadata = {
@@ -41,17 +41,8 @@ export default function DeleteAccountPage() {
           __html: JSON.stringify(breadcrumbSchema),
         }}
       />
-      <main className="min-h-screen bg-background text-text-main py-12 px-4 sm:px-6 lg:px-8">
-      {/* Navigation Header */}
-      <header className="max-w-4xl mx-auto flex items-center justify-between mb-12 border-b border-border pb-6">
-        <Link href="/" className="font-heading font-bold text-xl tracking-tight" aria-label={`${siteConfig.name} Home`}>
-          {siteConfig.name.substring(0, 3)}<span className="text-primary">{siteConfig.name.substring(3)}</span>
-        </Link>
-        <Link000 href="/" className="inline-flex items-center gap-2 text-sm font-medium text-text-muted hover:text-primary transition-colors">
-          <ArrowLeft className="w-4 h-4 rtl:-scale-x-100" />
-          Back to home
-        </Link000>
-      </header>
+      <main className="min-h-[100dvh] bg-background text-text-main pt-28 pb-20 md:pt-36 md:pb-28 px-4 sm:px-6 lg:px-8">
+      <SiteHeader />
 
       <div className="max-w-4xl mx-auto space-y-8">
         {/* Page Hero Title & Subtitle */}
@@ -60,10 +51,10 @@ export default function DeleteAccountPage() {
             <Trash2 className="w-3.5 h-3.5" />
             <span>Account & Data Privacy Control</span>
           </div>
-          <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-text-main">
+          <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-text-main">
             Request Account & Data Deletion
           </h1>
-          <p className="text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
+          <p className="text-base md:text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
             At <strong>{siteConfig.name}</strong>, we strictly respect your privacy and data sovereignty. You have the right to permanently delete your account and request complete erasure of all associated personal data at any time.
           </p>
         </section>
@@ -75,7 +66,7 @@ export default function DeleteAccountPage() {
               <Smartphone className="w-6 h-6" />
             </div>
             <div>
-              <h2 className="font-heading text-xl font-semibold text-text-main">
+              <h2 className="font-heading text-2xl font-normal text-text-main">
                 Option 1: In-App Deletion (Immediate Self-Service)
               </h2>
               <p className="text-sm text-text-muted mt-1">
@@ -111,7 +102,7 @@ export default function DeleteAccountPage() {
               <Mail className="w-6 h-6" />
             </div>
             <div>
-              <h2 className="font-heading text-xl font-semibold text-text-main">
+              <h2 className="font-heading text-2xl font-normal text-text-main">
                 Option 2: Web Account Deletion Request
               </h2>
               <p className="text-sm text-text-muted mt-1">
@@ -125,7 +116,7 @@ export default function DeleteAccountPage() {
               <Info className="w-4 h-4 text-primary shrink-0" />
               <span>Please send your request from or include the email address linked to your {siteConfig.name} account.</span>
             </div>
-            <div className="p-3.5 bg-surface rounded-lg border border-border font-mono text-sm text-primary flex items-center justify-between overflow-x-auto">
+            <div className="p-3.5 bg-surface rounded-lg border border-border font-sans text-sm text-primary flex items-center justify-between overflow-x-auto">
               <span>{siteConfig.contact.email}</span>
               <span className="text-xs text-text-muted font-sans font-normal ml-2">Subject: &quot;Account Deletion Request: {siteConfig.name}&quot;</span>
             </div>
@@ -143,14 +134,14 @@ export default function DeleteAccountPage() {
         <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 shadow-sm transition-all">
           <div className="flex items-center gap-3 mb-6">
             <ShieldAlert className="w-5 h-5 text-warning-text" />
-            <h2 className="font-heading text-xl font-semibold text-text-main">
+            <h2 className="font-heading text-2xl font-normal text-text-main">
               Data Retention & Erasure Policy
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="p-5 rounded-xl bg-primary/10 border border-primary/20">
-              <h3 className="font-heading text-sm font-bold text-primary uppercase tracking-wider mb-3 flex items-center gap-2">
+              <h3 className="font-sans text-sm font-bold text-primary uppercase tracking-wider mb-3 flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4" />
                 Data Permanently Purged
               </h3>
@@ -175,7 +166,7 @@ export default function DeleteAccountPage() {
             </div>
 
             <div className="p-5 rounded-xl bg-background border border-border">
-              <h3 className="font-heading text-sm font-bold text-text-muted uppercase tracking-wider mb-3 flex items-center gap-2">
+              <h3 className="font-sans text-sm font-bold text-text-muted uppercase tracking-wider mb-3 flex items-center gap-2">
                 <Info className="w-4 h-4" />
                 Anonymized Telemetry
               </h3>

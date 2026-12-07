@@ -2,7 +2,7 @@
 
 **Version 1.0 (Last Revised:** October 12, 2026)
 
-Welcome to **Annura AI**. These Terms of Use ("**Terms**") govern your download, installation, access to, and use of the Annura AI platform, including the mobile application (the "**App**", available on Google Play under package ID `com.annura.ai`), the website located at [https://annura.ay7.me](https://annura.ay7.me) (the "**Site**"), and all associated software, features, tools, nutritional algorithms, artificial intelligence models, cloud infrastructure, and services (collectively, the "**Platform**" or "**Services**"), owned and operated by **Annura AI** ("**Company**," "**us**," "**our**," or "**we**"). Certain features or offerings across the Platform may be subject to additional guidelines, rules, or policies posted on the Platform, which are incorporated by reference into these Terms.
+Welcome to **Annura AI**. These Terms of Use ("**Terms**") govern your download, installation, access to, and use of the Annura AI platform, including the mobile application (the "**App**", available on Google Play under package ID `com.annura.ai`), the website located at [https://annura.life](https://annura.life) (the "**Site**"), and all associated software, features, tools, nutritional algorithms, artificial intelligence models, cloud infrastructure, and services (collectively, the "**Platform**" or "**Services**"), owned and operated by **Annura AI** ("**Company**," "**us**," "**our**," or "**we**"). Certain features or offerings across the Platform may be subject to additional guidelines, rules, or policies posted on the Platform, which are incorporated by reference into these Terms.
 
 By accessing, browsing, downloading, installing, registering an account on, or otherwise using the Platform, or by clicking "I agree" (or a similar button or checkbox) when presented with that option, you agree to these Terms on behalf of yourself or the entity you represent, and you confirm that you have the authority to do so. You must be at least eighteen (18) years old to access or use the Platform. If you do not agree to these Terms, do not access, download, or use any part of the Platform.
 
@@ -25,7 +25,7 @@ You are responsible for safeguarding your login credentials and for all activiti
 ### 1.3 Self-Service Account & Data Deletion
 You retain complete ownership and control over your account. You can permanently delete your account and all associated personal records at any time:
 * **In-App:** Navigate to `Settings > Danger Zone > Delete Account`;
-* **Web Portal:** Submit a deletion request through our public portal at [https://annura.ay7.me/delete-account](https://annura.ay7.me/delete-account); or
+* **Web Portal:** Submit a deletion request through our public portal at [https://annura.life/delete-account](https://annura.life/delete-account); or
 * **Email:** Send a request to [play.ay11@gmail.com](mailto:play.ay11@gmail.com) with the subject line *"Account Deletion Request"*.
 
 ---
@@ -152,7 +152,7 @@ You maintain the absolute right to cancel your Subscription or Free Trial at any
 1. **How to Cancel Based on Purchase Channel**:
    * **Google Play Store (Android)**: Open the Google Play Store app > tap your profile icon (top right) > `Payments & subscriptions > Subscriptions > Annura AI > Cancel Subscription`. You may also access this directly within the App by navigating to `Settings > Subscription > Manage Subscription`.
    * **Apple App Store (iOS)**: Open your device `Settings > tap your Apple ID / Name > Subscriptions > Annura AI > Cancel Subscription`.
-   * **Web & Direct Purchases**: If subscribed via our website, log in to your account at [https://annura.ay7.me](https://annura.ay7.me), navigate to `Account Settings > Manage Membership`, and toggle auto-renewal to Off, or email support at [play.ay11@gmail.com](mailto:play.ay11@gmail.com).
+   * **Web & Direct Purchases**: If subscribed via our website, log in to your account at [https://annura.life](https://annura.life), navigate to `Account Settings > Manage Membership`, and toggle auto-renewal to Off, or email support at [play.ay11@gmail.com](mailto:play.ay11@gmail.com).
 2. **IMPORTANT: App Deletion Does NOT Constitute Cancellation**:
    > [!WARNING]
    > **UNINSTALLING, DELETING, OR REMOVING THE ANNURA AI APPLICATION FROM YOUR DEVICE DOES NOT CANCEL YOUR SUBSCRIPTION OR STOP AUTOMATIC RECURRING BILLING.** You must explicitly cancel your subscription through your app store account settings or web membership portal as described above.
@@ -194,17 +194,17 @@ If a recurring subscription charge fails due to an expired credit card, insuffic
 ## 7. Privacy & Data Protection
 
 ### 7.1 Incorporation of Privacy Policy
-Your use of the Platform is also governed by our Privacy Policy, available at [https://annura.ay7.me/legal/privacy-policy](https://annura.ay7.me/legal/privacy-policy), which is incorporated into these Terms by reference. The Privacy Policy describes how we collect, use, process, and protect your personal information and health data.
+Your use of the Platform is also governed by our Privacy Policy, available at [https://annura.life/legal/privacy-policy](https://annura.life/legal/privacy-policy), which is incorporated into these Terms by reference. The Privacy Policy describes how we collect, use, process, and protect your personal information and health data.
 
 ### 7.2 Processing of Personal Data
 By using the Platform, you acknowledge that you have read and understand our Privacy Policy and that Company will process your personal information in accordance with that policy. In the event of an irreconcilable conflict between these Terms and the Privacy Policy with respect to the collection, use, or processing of personal data, the Privacy Policy will control.
 
 ### 7.3 Telemetry & Privacy Standards
 * **Mobile Application:** The Annura AI mobile application contains **zero** third-party advertising cookies, marketing tracking pixels, or commercial telemetry SDKs.
-* **Informational Website:** When accessing our informational website ([https://annura.ay7.me](https://annura.ay7.me)), we utilize privacy-first, cookieless web analytics to monitor aggregated site telemetry without tracking individuals across sites.
+* **Informational Website:** When accessing our informational website ([https://annura.life](https://annura.life)), we utilize privacy-first, cookieless web analytics to monitor aggregated site telemetry without tracking individuals across sites.
 
 ### 7.4 Data Ownership & Deletion Rights
-You retain ownership of the data you input into the Platform. In accordance with applicable data protection laws (including GDPR and CCPA/CPRA), you have the right to delete your user account and all associated personal data at any time directly in the App (`Settings > Danger Zone > Delete Account`) or via our web portal at [https://annura.ay7.me/delete-account](https://annura.ay7.me/delete-account).
+You retain ownership of the data you input into the Platform. In accordance with applicable data protection laws (including GDPR and CCPA/CPRA), you have the right to delete your user account and all associated personal data at any time directly in the App (`Settings > Danger Zone > Delete Account`) or via our web portal at [https://annura.life/delete-account](https://annura.life/delete-account).
 
 ---
 
@@ -283,7 +283,7 @@ Under California Civil Code Section 1789.3, California users of the Platform are
 * **Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
 * **Consumer Complaint Unit:** You may report complaints or request assistance by contacting the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 N. Market Blvd., Suite N 112, Sacramento, CA 95834, or by telephone at (800) 952-5210 or (916) 445-1254.
 
-California residents also have specific privacy rights under the California Consumer Privacy Act of 2018 (CCPA) and California Privacy Rights Act of 2020 (CPRA). Details on exercising these rights are set forth in our Privacy Policy at [https://annura.ay7.me/legal/privacy-policy](https://annura.ay7.me/legal/privacy-policy).
+California residents also have specific privacy rights under the California Consumer Privacy Act of 2018 (CCPA) and California Privacy Rights Act of 2020 (CPRA). Details on exercising these rights are set forth in our Privacy Policy at [https://annura.life/legal/privacy-policy](https://annura.life/legal/privacy-policy).
 
 ### 13.2 Colorado
 If you are a Colorado resident, you may have rights under the Colorado Privacy Act (CPA), including the right to opt out of targeted advertising, the sale of personal data, and certain automated profiling. For details, please consult our Privacy Policy.
@@ -331,8 +331,8 @@ Copyright © 2026 Annura AI. All rights reserved. All trademarks, service marks,
 If you have questions, feedback, or concerns regarding these Terms, please contact us at:
 * **Entity:** Annura AI
 * **Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
-* **Website:** [https://annura.ay7.me](https://annura.ay7.me)
-* **Address:** Contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com) or [https://annura.ay7.me](https://annura.ay7.me)
+* **Website:** [https://annura.life](https://annura.life)
+* **Address:** Contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com) or [https://annura.life](https://annura.life)
 
 ---
 

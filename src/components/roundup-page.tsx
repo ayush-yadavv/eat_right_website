@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, Info, Check, Minus } from 'lucide-react';
+import { Info, Check, Minus } from 'lucide-react';
+import { SiteHeader } from '@/components/site-header';
 import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
-import { Link000 } from '@/components/skiper40';
 
 export interface Entry {
   name: string;
@@ -91,20 +91,8 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       )}
 
-      <main className="min-h-screen bg-background text-text-main py-12 px-4 sm:px-6 lg:px-8">
-        <header className="max-w-4xl mx-auto flex items-center justify-between mb-12 border-b border-border pb-6">
-          <Link href="/" className="font-heading font-bold text-xl tracking-tight" aria-label={`${siteConfig.name} Home`}>
-            {siteConfig.name.substring(0, 3)}
-            <span className="text-primary">{siteConfig.name.substring(3)}</span>
-          </Link>
-          <Link000
-            href="/"
-            className="inline-flex items-center gap-2 text-sm font-medium text-text-muted hover:text-primary transition-colors"
-          >
-            <ArrowLeft className="w-4 h-4 rtl:-scale-x-100" />
-            Back to home
-          </Link000>
-        </header>
+      <main className="min-h-[100dvh] bg-background text-text-main pt-28 pb-20 md:pt-36 md:pb-28 px-4 sm:px-6 lg:px-8">
+        <SiteHeader />
 
         <div className="max-w-4xl mx-auto space-y-10">
           <section className="space-y-4">
@@ -112,12 +100,12 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
               <Info className="w-3.5 h-3.5" />
               <span>Roundup</span>
             </div>
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-balance">{title}</h1>
-            <p className="text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">{intro}</p>
+            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-balance">{title}</h1>
+            <p className="text-base md:text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">{intro}</p>
           </section>
 
           <section className="bg-surface border border-primary/25 rounded-2xl p-6 md:p-8">
-            <h2 className="font-heading text-xl font-semibold mb-3">How this list was made</h2>
+            <h2 className="font-heading text-2xl font-normal mb-3">How this list was made</h2>
             <p className="text-sm text-text-muted leading-relaxed">{methodology}</p>
             <p className="text-xs text-text-muted mt-4 pt-4 border-t border-border/60">
               {siteConfig.name} is our own app and it appears in this list. That is disclosed on every entry rather than
@@ -135,7 +123,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
                   <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary/10 text-primary text-xs font-bold shrink-0">
                     {i + 1}
                   </span>
-                  <h2 className="font-heading text-xl font-semibold">{e.name}</h2>
+                  <h2 className="font-heading text-2xl font-normal">{e.name}</h2>
                   {e.self && (
                     <span className="px-2.5 py-1 rounded-pill bg-primary text-white text-[10px] font-bold uppercase tracking-wider">
                       Our app
@@ -181,7 +169,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
           </section>
 
           <section className="bg-background border border-border rounded-2xl p-6 md:p-8">
-            <h2 className="font-heading text-lg font-semibold mb-2">A note on photo accuracy</h2>
+            <h2 className="font-heading text-xl font-normal mb-2">A note on photo accuracy</h2>
             <p className="text-sm text-text-muted leading-relaxed">
               Every app on this list estimates calories from a photo, and every one of them can be wrong by hundreds of
               calories on a mixed plate; independent testing has found this repeatedly. Treat a photo estimate as a
@@ -193,7 +181,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
 
           {faqs && faqs.length > 0 && (
             <section className="space-y-4">
-              <h2 className="font-heading text-2xl font-semibold">Questions</h2>
+              <h2 className="font-heading text-2xl sm:text-3xl font-normal">Questions</h2>
               <div className="space-y-3">
                 {faqs.map((f) => (
                   <details key={f.q} className="bg-surface border border-border rounded-xl p-5 group">
@@ -209,7 +197,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
           )}
 
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 text-center">
-            <h2 className="font-heading text-xl font-semibold mb-2">Try {siteConfig.name}</h2>
+            <h2 className="font-heading text-2xl font-normal mb-2">Try {siteConfig.name}</h2>
             <p className="text-sm text-text-muted mb-5">
               Every new account gets 7 days of full access, free. After that it&apos;s a paid subscription, ad-free and funded
               entirely by subscribers. The exact price is shown on Google Play in your local currency.

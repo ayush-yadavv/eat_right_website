@@ -19,10 +19,10 @@ export default function NotFound() {
         <p className="text-sm font-semibold tracking-widest uppercase text-warning-text mb-4">
           404 Error
         </p>
-        <h1 className="font-heading text-5xl md:text-7xl font-bold tracking-tight mb-6">
+        <h1 className="font-heading text-5xl md:text-7xl font-normal tracking-normal mb-6">
           Lost your way?
         </h1>
-        <p className="text-xl text-text-muted mb-10 text-balance">
+        <p className="text-base md:text-lg text-text-muted mb-10 text-balance">
           The page you are looking for doesn&apos;t exist or has been moved. Let&apos;s get you back home.
         </p>
         <div className="flex flex-col sm:flex-row items-center gap-4">

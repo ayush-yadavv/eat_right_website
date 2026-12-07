@@ -71,7 +71,7 @@ export function ReferralClient({
         </div>
 
         <p className="section-kicker">Personal Invitation</p>
-        <h1 className="text-3xl font-bold tracking-tight text-[hsl(var(--text-main))] sm:text-4xl">
+        <h1 className="font-heading text-3xl font-normal tracking-normal text-[hsl(var(--text-main))] sm:text-4xl">
           You&apos;ve Been Gifted Annura AI
         </h1>
         <p className="section-intro mt-3 text-base text-[hsl(var(--text-muted))]">
@@ -84,7 +84,7 @@ export function ReferralClient({
             Your Invite Code
           </p>
           <div className="mt-3 flex items-center justify-center gap-3">
-            <span className="font-mono text-3xl font-extrabold tracking-widest text-[hsl(var(--text-main))]">
+            <span className="font-sans tabular-nums text-3xl font-bold tracking-widest text-[hsl(var(--text-main))]">
               {code}
             </span>
             <button

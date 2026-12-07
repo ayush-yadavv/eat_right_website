@@ -1,9 +1,9 @@
 # Annura AI: Privacy Policy
 
 **Version 1.0 (Last Revised: October 12, 2026)**
-**Public Web URL:** [https://annura.ay7.me/legal/privacy-policy](https://annura.ay7.me/legal/privacy-policy)
+**Public Web URL:** [https://annura.life/legal/privacy-policy](https://annura.life/legal/privacy-policy)
 
-**Annura AI** ("**Annura AI**," "**Company**," "**we**," "**us**," or "**our**") provides an intelligent health, diet, and nutrition management platform. This Privacy Policy describes how Annura AI processes personal information and health data collected through our digital properties and services that link to this Privacy Policy, including our website located at [https://annura.ay7.me](https://annura.ay7.me) (the "**Site**"), the **Annura AI** mobile application (the "**App**"), and all associated software, AI models, features, content, and services (collectively, the "**Service**" or "**Services**").
+**Annura AI** ("**Annura AI**," "**Company**," "**we**," "**us**," or "**our**") provides an intelligent health, diet, and nutrition management platform. This Privacy Policy describes how Annura AI processes personal information and health data collected through our digital properties and services that link to this Privacy Policy, including our website located at [https://annura.life](https://annura.life) (the "**Site**"), the **Annura AI** mobile application (the "**App**"), and all associated software, AI models, features, content, and services (collectively, the "**Service**" or "**Services**").
 
 Please read this Privacy Policy carefully before accessing or using the Services. By accessing or using the Site or App, creating an account, or interacting with our Services, you acknowledge that you have read and understood this Privacy Policy. If you do not agree to the data practices described herein, please do not use the Services.
 
@@ -14,7 +14,7 @@ Please read this Privacy Policy carefully before accessing or using the Services
 > **NOTICE TO EUROPEAN USERS (GDPR & UK GDPR):** If you are located in the European Economic Area (EEA) or the United Kingdom (UK), please see [Section 13 (Notice to European Users)](#13-notice-to-european-users-gdpr--uk-gdpr) for details on our statutory legal bases, special category health data handling, and your data protection rights.
 
 > [!WARNING]
-> **MEDICAL DISCLAIMER:** Annura AI is not a healthcare provider or medical device. All nutritional assessments, caloric calculations, and AI assistant responses are provided strictly for educational and informational tracking purposes. Please see [Section 10](#10-medical-disclaimer) and our [Terms of Use](https://annura.ay7.me/legal/terms-of-use).
+> **MEDICAL DISCLAIMER:** Annura AI is not a healthcare provider or medical device. All nutritional assessments, caloric calculations, and AI assistant responses are provided strictly for educational and informational tracking purposes. Please see [Section 10](#10-medical-disclaimer) and our [Terms of Use](https://annura.life/legal/terms-of-use).
 
 ---
 
@@ -36,7 +36,7 @@ When you access our Site or App, we and our service providers may automatically 
 * **Device Telemetry:** Operating system version, device model and manufacturer, device type (e.g., smartphone or tablet), system language, screen resolution, and time zone.
 * **App Performance & Crash Diagnostics:** Anonymous diagnostic crash reports, error stack traces, and app performance metrics collected via Firebase Crashlytics and Firebase Performance Monitoring to diagnose bugs and maintain platform reliability.
 * **Push Notification Tokens:** Firebase Cloud Messaging (FCM) registration tokens used solely to transmit requested meal, fasting, and hydration reminders.
-* **Cookieless Web Telemetry (Website Only):** When you browse our informational website ([https://annura.ay7.me](https://annura.ay7.me)), we use **Vercel Web Analytics** to collect aggregate, anonymous page performance data. This service operates completely without cookies, does not use persistent local storage, does not track visitors across websites, and masks IP addresses at the regional level.
+* **Cookieless Web Telemetry (Website Only):** When you browse our informational website ([https://annura.life](https://annura.life)), we use **Vercel Web Analytics** to collect aggregate, anonymous page performance data. This service operates completely without cookies, does not use persistent local storage, does not track visitors across websites, and masks IP addresses at the regional level.
 * **No Mobile Ad Tracking:** The Annura AI mobile application contains **zero** third-party advertising cookies, cross-app tracking identifiers (such as Google Advertising ID / AAID), or commercial marketing SDKs.
 
 ### 1.3 Third-Party Platform & Ecosystem Sources
@@ -73,7 +73,7 @@ Our integration with Google Health Connect adheres strictly to the [Google Play 
 
 ## 3. How We Use Your Personal Information
 
-We process personal information only for legitimate business purposes and to fulfill our commitments under our [Terms of Use](https://annura.ay7.me/legal/terms-of-use):
+We process personal information only for legitimate business purposes and to fulfill our commitments under our [Terms of Use](https://annura.life/legal/terms-of-use):
 
 ### 3.1 Service Delivery & Operations
 * Authenticate your identity and manage your user account;
@@ -92,7 +92,7 @@ We process personal information only for legitimate business purposes and to ful
 
 ### 3.4 Compliance, Safety & Fraud Prevention
 * Comply with applicable legal, statutory, and regulatory obligations;
-* Enforce our [Terms of Use](https://annura.ay7.me/legal/terms-of-use) and policies;
+* Enforce our [Terms of Use](https://annura.life/legal/terms-of-use) and policies;
 * Safeguard the security, integrity, and availability of our infrastructure; and
 * Prevent, detect, investigate, and remediate fraud, unauthorized access, cybersecurity incidents, or prompt injection attacks.
 
@@ -110,7 +110,7 @@ We rely on specialized third-party infrastructure providers that process data on
 * **Cloud Database & Authentication:** Firebase (Google Cloud Platform) for secure account authentication, cloud database storage (Cloud Firestore), and push messaging (Firebase Cloud Messaging).
 * **Generative AI Processing:** Gemini API (Google) for real-time, ephemeral in-memory meal photo recognition and conversational dietary suggestions.
 * **Crash Reporting & Diagnostic Telemetry:** Firebase Crashlytics and Firebase Performance Monitoring for anonymized diagnostic telemetry.
-* **Website Telemetry:** Vercel Inc. for cookieless, aggregated web traffic analytics on `annura.ay7.me`.
+* **Website Telemetry:** Vercel Inc. for cookieless, aggregated web traffic analytics on `annura.life`.
 * **Website Analytics (Consent-Based):** Google Analytics for aggregate website traffic and campaign reporting, loaded only after you accept analytics in the site banner and configured with advertising features and data sharing disabled.
 
 ### 4.2 Authorized App Store Billing
@@ -154,7 +154,7 @@ Upon confirmation, your profile credentials, authentication record, meal history
 
 ### 6.2 Public Web Deletion Request Portal
 If you have uninstalled the App or cannot access your mobile device, you can submit an account and data deletion request via our public web portal at:
-[https://annura.ay7.me/delete-account](https://annura.ay7.me/delete-account)
+[https://annura.life/delete-account](https://annura.life/delete-account)
 Alternatively, you may email **[play.ay11@gmail.com](mailto:play.ay11@gmail.com)** with the subject line *"Account Deletion Request"*. Web requests are verified and completed within 48 hours.
 
 ### 6.3 Granular In-App Controls & Permissions
@@ -243,7 +243,7 @@ California residents have the following enforceable rights under the CCPA/CPRA:
 ### 12.4 How to Exercise Your U.S. Privacy Rights
 To exercise any of the statutory rights described above:
 * **In-App:** Access **Settings > Danger Zone > Delete Account** or update profile information in **Settings > Profile**.
-* **Web Portal:** Submit a request through our public portal at [https://annura.ay7.me/delete-account](https://annura.ay7.me/delete-account).
+* **Web Portal:** Submit a request through our public portal at [https://annura.life/delete-account](https://annura.life/delete-account).
 * **Email:** Send a request to **[play.ay11@gmail.com](mailto:play.ay11@gmail.com)** with the subject line *"State Privacy Rights Request"*.
 
 **Verification & Authorized Agents:** We will verify your identity before fulfilling requests by matching information provided in your request against data in our records (such as your verified account email). You may designate an authorized agent to submit requests on your behalf; authorized agents must provide written proof of authorization and verify their own identity.
@@ -264,7 +264,7 @@ Under GDPR Article 6 and Article 9, we process your personal data exclusively un
 
 | Processing Purpose | Categories of Personal Data Involved | GDPR Legal Basis |
 | :--- | :--- | :--- |
-| **Account Creation & Service Delivery** | Contact Data, Account Identifiers, Profile Data, Meal Logs, User Content | **Contractual Necessity (Art. 6(1)(b)):** Processing is necessary to execute and perform our contract ([Terms of Use](https://annura.ay7.me/legal/terms-of-use)) with you. |
+| **Account Creation & Service Delivery** | Contact Data, Account Identifiers, Profile Data, Meal Logs, User Content | **Contractual Necessity (Art. 6(1)(b)):** Processing is necessary to execute and perform our contract ([Terms of Use](https://annura.life/legal/terms-of-use)) with you. |
 | **Processing Health & Dietary Data** | Nutritional targets, food allergies, dietary restrictions, body weight | **Explicit Consent (Art. 9(2)(a)):** Nutritional and physiological data constitutes Special Category Data; processed strictly with your explicit consent obtained during onboarding. |
 | **System Security & Crash Diagnostics** | Anonymous diagnostic crash reports, error stack traces, device specs | **Legitimate Interests (Art. 6(1)(f)):** Necessary for our legitimate interest in maintaining system uptime, preventing cybersecurity threats, and debugging errors. |
 | **Service Improvement & Analytics** | Aggregated, cookieless web performance data, de-identified metrics | **Legitimate Interests (Art. 6(1)(f)):** Necessary to optimize platform performance and ensure interface reliability without tracking individuals. |
@@ -307,5 +307,5 @@ If you believe our processing of your personal data infringes European data prot
 If you have questions, comments, or concerns regarding this Privacy Policy or our data protection practices, please contact us:
 * **Organization:** Annura AI
 * **Email:** [play.ay11@gmail.com](mailto:play.ay11@gmail.com)
-* **Website:** [https://annura.ay7.me](https://annura.ay7.me)
+* **Website:** [https://annura.life](https://annura.life)
 * **Mailing Address:** Annura AI, Attn: Privacy Compliance Team, contact via [play.ay11@gmail.com](mailto:play.ay11@gmail.com)

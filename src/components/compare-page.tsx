@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, Check, Minus, X, Info } from 'lucide-react';
+import { Check, Minus, X, Info } from 'lucide-react';
+import { SiteHeader } from '@/components/site-header';
 import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
-import { Link000 } from '@/components/skiper40';
 
 export type Cell = { v: 'yes' | 'no' | 'partial' | 'text'; t?: string };
 
@@ -108,20 +108,8 @@ export default function ComparePage(props: ComparePageProps) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       )}
 
-      <main className="min-h-screen bg-background text-text-main py-12 px-4 sm:px-6 lg:px-8">
-        <header className="max-w-4xl mx-auto flex items-center justify-between mb-12 border-b border-border pb-6">
-          <Link href="/" className="font-heading font-bold text-xl tracking-tight" aria-label={`${siteConfig.name} Home`}>
-            {siteConfig.name.substring(0, 3)}
-            <span className="text-primary">{siteConfig.name.substring(3)}</span>
-          </Link>
-          <Link000
-            href="/"
-            className="inline-flex items-center gap-2 text-sm font-medium text-text-muted hover:text-primary transition-colors"
-          >
-            <ArrowLeft className="w-4 h-4 rtl:-scale-x-100" />
-            Back to home
-          </Link000>
-        </header>
+      <main className="min-h-[100dvh] bg-background text-text-main pt-28 pb-20 md:pt-36 md:pb-28 px-4 sm:px-6 lg:px-8">
+        <SiteHeader />
 
         <div className="max-w-4xl mx-auto space-y-10">
           <section className="space-y-4">
@@ -129,22 +117,22 @@ export default function ComparePage(props: ComparePageProps) {
               <Info className="w-3.5 h-3.5" />
               <span>Comparison</span>
             </div>
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-balance">
+            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-balance">
               {title}
             </h1>
-            <p className="text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">{intro}</p>
+            <p className="text-base md:text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">{intro}</p>
           </section>
 
           {/* The differentiator, stated first and honestly */}
           <section className="bg-surface border border-primary/25 rounded-2xl p-6 md:p-8">
-            <h2 className="font-heading text-xl font-semibold mb-3">The main difference</h2>
+            <h2 className="font-heading text-2xl font-normal mb-3">The main difference</h2>
             <p className="text-text-main leading-relaxed">{headlineDifference}</p>
           </section>
 
           {/* Honest concession: this is what makes the rest credible */}
           {whereTheyWin && whereTheyWin.length > 0 && (
             <section className="bg-surface border border-border rounded-2xl p-6 md:p-8">
-              <h2 className="font-heading text-xl font-semibold mb-4">Where {competitor} is genuinely better</h2>
+              <h2 className="font-heading text-2xl font-normal mb-4">Where {competitor} is genuinely better</h2>
               <ul className="space-y-2.5">
                 {whereTheyWin.map((w) => (
                   <li key={w} className="flex items-start gap-2.5 text-sm text-text-muted">
@@ -166,11 +154,11 @@ export default function ComparePage(props: ComparePageProps) {
                 <caption className="sr-only">{title}</caption>
                 <thead>
                   <tr className="border-b border-border bg-background/60">
-                    <th scope="col" className="text-left p-4 font-heading font-semibold">Feature</th>
-                    <th scope="col" className="p-4 font-heading font-semibold text-primary text-center w-32">
+                    <th scope="col" className="text-left p-4 font-sans font-semibold">Feature</th>
+                    <th scope="col" className="p-4 font-sans font-semibold text-primary text-center w-32">
                       {siteConfig.name}
                     </th>
-                    <th scope="col" className="p-4 font-heading font-semibold text-text-muted text-center w-32">
+                    <th scope="col" className="p-4 font-sans font-semibold text-text-muted text-center w-32">
                       {competitor}
                     </th>
                   </tr>
@@ -193,7 +181,7 @@ export default function ComparePage(props: ComparePageProps) {
 
           {/* Accuracy caveat, applies to us too, always */}
           <section className="bg-background border border-border rounded-2xl p-6 md:p-8">
-            <h2 className="font-heading text-lg font-semibold mb-2">A note on photo accuracy</h2>
+            <h2 className="font-heading text-xl font-normal mb-2">A note on photo accuracy</h2>
             <p className="text-sm text-text-muted leading-relaxed">
               Photo-based nutrition estimates are estimates. Independent testing has found every app in this category can be
               off by hundreds of calories on a mixed plate. {siteConfig.name} shows every ingredient it detects, lets you
@@ -204,7 +192,7 @@ export default function ComparePage(props: ComparePageProps) {
 
           {faqs && faqs.length > 0 && (
             <section className="space-y-4">
-              <h2 className="font-heading text-2xl font-semibold">Questions</h2>
+              <h2 className="font-heading text-2xl sm:text-3xl font-normal">Questions</h2>
               <div className="space-y-3">
                 {faqs.map((f) => (
                   <details key={f.q} className="bg-surface border border-border rounded-xl p-5 group">
@@ -221,7 +209,7 @@ export default function ComparePage(props: ComparePageProps) {
 
           {/* CTA with no price, per site policy */}
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 text-center">
-            <h2 className="font-heading text-xl font-semibold mb-2">Try {siteConfig.name}</h2>
+            <h2 className="font-heading text-2xl font-normal mb-2">Try {siteConfig.name}</h2>
             <p className="text-sm text-text-muted mb-5">
               Every new account gets 7 days of full access, free. After that it&apos;s a paid subscription, ad-free and funded
               entirely by subscribers. The exact price is shown on Google Play in your local currency.

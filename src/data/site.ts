@@ -1,8 +1,8 @@
 const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
 const environment = process.env.APP_ENV?.trim().toLowerCase();
 const defaultSiteUrl = environment === 'stage' || environment === 'staging'
-  ? 'https://annura-stage.ay7.me'
-  : 'https://annura.ay7.me';
+  ? 'https://stage.annura.life'
+  : 'https://annura.life';
 const siteUrl = (configuredSiteUrl || defaultSiteUrl).replace(/\/+$/, '');
 
 export const siteConfig = {

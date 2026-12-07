@@ -2,6 +2,7 @@
 
 import { Link000 } from '@/components/skiper40'
 import { FormEvent, useState } from 'react'
+import { Send, Check } from 'lucide-react'
 import { AnnuraButton } from '@/components/annura-button'
 import { AnnuraTextField } from '@/components/annura-text-field'
 import { siteConfig } from '@/data/site'
@@ -62,8 +63,36 @@ export function WaitlistForm() {
           <input id="waitlist-address" name="address" type="text" tabIndex={-1} autoComplete="off" />
         </div>
       </div>
-      <AnnuraButton type="submit" isLoading={status === 'submitting'} className="w-full mt-4">
-        {status === 'submitting' ? 'Subscribing...' : 'Get Launch Updates'}
+      <AnnuraButton
+        type="submit"
+        isLoading={status === 'submitting'}
+        className="w-full mt-4 h-12 pl-5 pr-1.5 justify-between text-sm"
+      >
+        <span>
+          {status === 'submitting'
+            ? 'Sending update request...'
+            : status === 'success'
+              ? 'You are on the list'
+              : 'Get Launch Updates'}
+        </span>
+        <span className="relative w-9 h-9 rounded-full bg-primary-foreground/15 flex items-center justify-center overflow-hidden transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:scale-105">
+          <Send
+            strokeWidth={1.35}
+            className={`size-3.5 transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
+              status === 'submitting'
+                ? 'translate-x-5 -translate-y-5 opacity-0'
+                : status === 'success'
+                  ? 'scale-0 opacity-0'
+                  : 'group-hover:translate-x-0.5 group-hover:-translate-y-0.5'
+            }`}
+          />
+          <Check
+            strokeWidth={1.5}
+            className={`absolute size-4 transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
+              status === 'success' ? 'scale-100 opacity-100' : 'scale-50 opacity-0'
+            }`}
+          />
+        </span>
       </AnnuraButton>
       <p className="form-note">
         By joining, you agree to receive {siteConfig.name} updates. Read our{' '}

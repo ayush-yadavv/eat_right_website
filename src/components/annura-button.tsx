@@ -5,13 +5,13 @@ import { cn } from "@/lib/utils"
 import { cva, type VariantProps } from "class-variance-authority"
 
 const annuraButtonVariants = cva(
-  "rounded-pill px-6 py-6 font-semibold transition-all duration-200 active:scale-95",
+  "group rounded-full px-6 h-14 text-base font-medium transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] active:scale-[0.98]",
   {
     variants: {
       variant: {
-        default: "bg-gradient-matcha-cta text-white shadow-md hover:shadow-lg hover:-translate-y-0.5 hover:opacity-90",
-        secondary: "border-2 border-slate text-slate hover:bg-slate/10 bg-transparent hover:-translate-y-0.5",
-        danger: "bg-error text-white hover:opacity-90 active:scale-95",
+        default: "bg-primary text-primary-foreground hover:bg-primary/90",
+        secondary: "border border-border/80 bg-surface text-text-main hover:bg-surface-hi",
+        danger: "bg-error text-error-foreground hover:opacity-90",
       },
     },
     defaultVariants: {

@@ -143,8 +143,9 @@ export const ThemeToggleButton2 = ({
         <g clipPath="url(#skiper-btn-2)">
           <motion.circle
             r={8}
-            animate={{ r: isDark ? 10 : 8 }}
-            transition={{ ease: "easeInOut", duration: 0.35 }}
+            style={{ transformOrigin: "16px 16px" }}
+            animate={{ scale: isDark ? 1.25 : 1 }}
+            transition={{ ease: [0.32, 0.72, 0, 1], duration: 0.45 }}
             cx="16"
             cy="16"
           />
@@ -205,15 +206,16 @@ export const ThemeToggleButton3 = ({
         <clipPath id="skiper-btn-3">
           <motion.path
             animate={{ y: isDark ? 14 : 0, x: isDark ? -11 : 0 }}
-            transition={{ ease: "easeInOut", duration: 0.35 }}
+            transition={{ ease: [0.32, 0.72, 0, 1], duration: 0.45 }}
             d="M0-11h25a1 1 0 0017 13v30H0Z"
           />
         </clipPath>
         <g clipPath="url(#skiper-btn-3)">
           <motion.circle
             r={8}
-            animate={{ r: isDark ? 10 : 8 }}
-            transition={{ ease: "easeInOut", duration: 0.35 }}
+            style={{ transformOrigin: "16px 16px" }}
+            animate={{ scale: isDark ? 1.25 : 1 }}
+            transition={{ ease: [0.32, 0.72, 0, 1], duration: 0.45 }}
             cx="16"
             cy="16"
           />
@@ -222,7 +224,7 @@ export const ThemeToggleButton3 = ({
               scale: isDark ? 0.5 : 1,
               opacity: isDark ? 0 : 1,
             }}
-            transition={{ ease: "easeInOut", duration: 0.35 }}
+            transition={{ ease: [0.32, 0.72, 0, 1], duration: 0.45 }}
             stroke="currentColor"
             strokeWidth="1.5"
           >

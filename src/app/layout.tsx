@@ -1,19 +1,21 @@
 import type { Metadata } from 'next'
 import './globals.css'
 import { siteConfig } from '@/data/site'
-import { Plus_Jakarta_Sans, Inter } from "next/font/google";
+import { Instrument_Serif, Instrument_Sans } from "next/font/google";
 
-const jakarta = Plus_Jakarta_Sans({ 
-  subsets: ["latin"], 
-  variable: "--font-jakarta",
-  display: "swap"
-})
+const instrumentSerif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-instrument-serif",
+  display: "swap",
+});
 
-const inter = Inter({ 
-  subsets: ["latin"], 
-  variable: "--font-inter",
-  display: "swap"
-})
+const instrumentSans = Instrument_Sans({
+  subsets: ["latin"],
+  variable: "--font-instrument-sans",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -126,7 +128,7 @@ export default function RootLayout({
   }
 
   return (
-    <html lang="en" suppressHydrationWarning className={`${jakarta.variable} ${inter.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${instrumentSerif.variable} ${instrumentSans.variable}`}>
       <head>
         <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM Documentation" />
         <noscript>

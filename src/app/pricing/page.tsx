@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, Check, Minus, Info, X, ShieldCheck } from 'lucide-react';
+import { Check, Minus, Info, X } from 'lucide-react';
+import { SiteHeader } from '@/components/site-header';
+import { PlanComparisonPreview } from '@/components/plan-comparison-preview';
 import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
-import { Link000 } from '@/components/skiper40';
 
 const slug = 'pricing';
 
@@ -188,20 +189,8 @@ export default function PricingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <main className="min-h-screen bg-background text-text-main py-12 px-4 sm:px-6 lg:px-8">
-        <header className="max-w-4xl mx-auto flex items-center justify-between mb-12 border-b border-border pb-6">
-          <Link href="/" className="font-heading font-bold text-xl tracking-tight" aria-label={`${siteConfig.name} Home`}>
-            {siteConfig.name.substring(0, 3)}
-            <span className="text-primary">{siteConfig.name.substring(3)}</span>
-          </Link>
-          <Link000
-            href="/"
-            className="inline-flex items-center gap-2 text-sm font-medium text-text-muted hover:text-primary transition-colors"
-          >
-            <ArrowLeft className="w-4 h-4 rtl:-scale-x-100" />
-            Back to home
-          </Link000>
-        </header>
+      <main className="min-h-[100dvh] bg-background text-text-main pt-28 pb-20 md:pt-36 md:pb-28 px-4 sm:px-6 lg:px-8">
+        <SiteHeader />
 
         <div className="max-w-4xl mx-auto space-y-10">
           <section className="space-y-4">
@@ -209,101 +198,38 @@ export default function PricingPage() {
               <Info className="w-3.5 h-3.5" />
               <span>Plans &amp; Pricing</span>
             </div>
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-balance">
+            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-balance">
               Two plans. No ads, no data selling, no free tier.
             </h1>
-            <p className="text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
+            <p className="text-base md:text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
               Every new account starts with 7 days of full Pro access, free. After that it is a paid subscription, because
               servers and AI inference cost money and the alternative is advertising. This page tells you exactly what each
               plan includes and where the limits are, before you install anything.
             </p>
           </section>
 
-          {/* The two plans, deliberately without prices. Tier names/quotas mirror eat_right_backend/app/core/entitlement_config.py */}
-          <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-surface border border-primary/30 rounded-2xl p-6 md:p-8 flex flex-col">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-pill bg-primary/15 text-primary text-xs font-semibold uppercase tracking-wider self-start mb-4">
-                <ShieldCheck className="w-3.5 h-3.5" />
-                <span>Start here</span>
-              </div>
-              <h2 className="font-heading text-2xl font-bold mb-2">Mindful Pro</h2>
-              <p className="text-sm text-text-muted leading-relaxed mb-5">
-                The full experience: 10 photo scans a day, which comfortably covers three meals plus snacks with room to
-                re-scan a plate you corrected.
-              </p>
-              <ul className="space-y-2.5 text-sm text-text-main mb-6 flex-1">
-                <li className="flex items-start gap-2.5">
-                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" strokeWidth={3} />
-                  <span>10 AI photo scans per day</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" strokeWidth={3} />
-                  <span>Pantry recipe generation from what you already have</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" strokeWidth={3} />
-                  <span>Everything in Core</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" strokeWidth={3} />
-                  <span>7-day free trial on a new account</span>
-                </li>
-              </ul>
-              <p className="text-xs text-text-muted border-t border-border/60 pt-4">
-                Priced on Google Play in your local currency.
-              </p>
-            </div>
-
-            <div className="bg-surface border border-border rounded-2xl p-6 md:p-8 flex flex-col">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-pill bg-text-muted/10 text-text-muted text-xs font-semibold uppercase tracking-wider self-start mb-4">
-                <span>Lighter plan</span>
-              </div>
-              <h2 className="font-heading text-2xl font-bold mb-2">Mindful Core</h2>
-              <p className="text-sm text-text-muted leading-relaxed mb-5">
-                For people who mostly want the fasting timer, the additive scanner, and a manual food diary, with one
-                photo scan a day as a bonus rather than the main event.
-              </p>
-              <ul className="space-y-2.5 text-sm text-text-main mb-6 flex-1">
-                <li className="flex items-start gap-2.5">
-                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" strokeWidth={3} />
-                  <span>1 AI photo scan per day</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" strokeWidth={3} />
-                  <span>Barcode scanning, manual logging &amp; fasting timers (none of them use up your photo scans)</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" strokeWidth={3} />
-                  <span>Same 50 chat messages a day as Pro</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <Minus className="w-4 h-4 text-warning-text shrink-0 mt-0.5" strokeWidth={3} />
-                  <span className="text-text-muted">No pantry recipe generation</span>
-                </li>
-              </ul>
-              <p className="text-xs text-text-muted border-t border-border/60 pt-4">
-                Priced on Google Play in your local currency. No trial on this plan.
-              </p>
-            </div>
+          {/* Direction-Aware Plan Explorer (Pro, Core, Alumni) */}
+          <section aria-label="Plan Explorer">
+            <PlanComparisonPreview />
           </section>
 
           {/* Full matrix */}
-          <section className="bg-surface border border-border rounded-2xl overflow-hidden">
+          <section className="bg-surface border border-border rounded-xl overflow-hidden shadow-xs">
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
                 <caption className="sr-only">Feature comparison across Mindful Pro, Mindful Core, and read-only accounts</caption>
                 <thead>
                   <tr className="border-b border-border bg-background/60">
-                    <th scope="col" className="text-left p-4 font-heading font-semibold">
+                    <th scope="col" className="text-left p-4 font-sans font-semibold">
                       What you get
                     </th>
-                    <th scope="col" className="p-4 font-heading font-semibold text-primary text-center w-32">
+                    <th scope="col" className="p-4 font-sans font-semibold text-primary text-center w-32">
                       Pro
                     </th>
-                    <th scope="col" className="p-4 font-heading font-semibold text-text-main text-center w-32">
+                    <th scope="col" className="p-4 font-sans font-semibold text-text-main text-center w-32">
                       Core
                     </th>
-                    <th scope="col" className="p-4 font-heading font-semibold text-text-muted text-center w-32">
+                    <th scope="col" className="p-4 font-sans font-semibold text-text-muted text-center w-32">
                       Read-only
                     </th>
                   </tr>
@@ -333,7 +259,7 @@ export default function PricingPage() {
 
           {/* The trial, spelled out */}
           <section className="bg-surface border border-primary/25 rounded-2xl p-6 md:p-8">
-            <h2 className="font-heading text-xl font-semibold mb-3">The trial, in plain numbers</h2>
+            <h2 className="font-heading text-2xl font-normal mb-3">The trial, in plain numbers</h2>
             <ul className="space-y-2.5 text-sm text-text-main">
               <li className="flex items-start gap-2.5">
                 <span className="text-primary shrink-0 mt-0.5">•</span>
@@ -366,7 +292,7 @@ export default function PricingPage() {
 
           {/* After the trial */}
           <section className="bg-background border border-border rounded-2xl p-6 md:p-8">
-            <h2 className="font-heading text-lg font-semibold mb-2">If you decide not to subscribe</h2>
+            <h2 className="font-heading text-xl font-normal mb-2">If you decide not to subscribe</h2>
             <p className="text-sm text-text-muted leading-relaxed">
               Your account moves to read-only. Everything you logged stays visible (meals, photos, trends, health scores,
               fasting history), and you can request a complete copy of it at any time, for as long as the account exists.
@@ -378,7 +304,7 @@ export default function PricingPage() {
 
           {/* FAQ */}
           <section className="space-y-4">
-            <h2 className="font-heading text-2xl font-semibold">Questions</h2>
+            <h2 className="font-heading text-2xl sm:text-3xl font-normal">Questions</h2>
             <div className="space-y-3">
               {faqs.map((f) => (
                 <details key={f.q} className="bg-surface border border-border rounded-xl p-5 group">
@@ -393,7 +319,7 @@ export default function PricingPage() {
           </section>
 
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 text-center">
-            <h2 className="font-heading text-xl font-semibold mb-2">Start the trial</h2>
+            <h2 className="font-heading text-2xl font-normal mb-2">Start the trial</h2>
             <p className="text-sm text-text-muted mb-5">
               7 days of full Pro access, free. The exact price for your region is shown on Google Play before you subscribe.
             </p>

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Info, ShieldCheck, HeartPulse, Sparkles } from 'lucide-react';
+import { ArrowRight, Info, ShieldCheck, HeartPulse, Sparkles } from 'lucide-react';
+import { SiteHeader } from '@/components/site-header';
 import { siteConfig } from '@/data/site';
-import { Link000 } from '@/components/skiper40';
 
 export const metadata: Metadata = {
   title: 'About',
@@ -97,24 +97,8 @@ export default function AboutPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
       />
-      <main className="min-h-screen bg-background text-text-main py-12 px-4 sm:px-6 lg:px-8">
-        <header className="max-w-4xl mx-auto flex items-center justify-between mb-12 border-b border-border pb-6">
-          <Link
-            href="/"
-            className="font-heading font-bold text-xl tracking-tight"
-            aria-label={`${siteConfig.name} Home`}
-          >
-            {siteConfig.name.substring(0, 3)}
-            <span className="text-primary">{siteConfig.name.substring(3)}</span>
-          </Link>
-          <Link000
-            href="/"
-            className="inline-flex items-center gap-2 text-sm font-medium text-text-muted hover:text-primary transition-colors"
-          >
-            <ArrowLeft className="w-4 h-4 rtl:-scale-x-100" />
-            Back to home
-          </Link000>
-        </header>
+      <main className="min-h-[100dvh] bg-background text-text-main pt-28 pb-20 md:pt-36 md:pb-28 px-4 sm:px-6 lg:px-8">
+        <SiteHeader />
 
         <div className="max-w-4xl mx-auto space-y-8">
           <section className="space-y-4 text-left">
@@ -122,10 +106,10 @@ export default function AboutPage() {
               <HeartPulse className="w-3.5 h-3.5" />
               <span>What Annura is</span>
             </div>
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-text-main">
+            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-text-main">
               A food diary that tests itself
             </h1>
-            <p className="text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
+            <p className="text-base md:text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
               Most trackers stop at the calorie total. {siteConfig.name} keeps going: it records how
               you felt after each meal, then runs the statistics on your own history to find the
               ingredients that keep turning up on your bad days, and the ones that never do.
@@ -133,7 +117,7 @@ export default function AboutPage() {
           </section>
 
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 shadow-sm">
-            <h2 className="font-heading text-xl font-semibold text-text-main mb-2">
+            <h2 className="font-heading text-2xl font-normal text-text-main mb-2">
               The loop, in four steps
             </h2>
             <p className="text-sm text-text-muted mb-6">
@@ -144,7 +128,7 @@ export default function AboutPage() {
                 <li key={item.step} className="flex items-start gap-4">
                   <span
                     aria-hidden="true"
-                    className="font-heading font-bold text-sm text-primary bg-primary/10 rounded-lg w-9 h-9 flex items-center justify-center shrink-0"
+                    className="font-sans font-bold text-sm text-primary bg-primary/10 rounded-lg w-9 h-9 flex items-center justify-center shrink-0"
                   >
                     {item.step}
                   </span>
@@ -165,7 +149,7 @@ export default function AboutPage() {
                 <Sparkles className="w-6 h-6" />
               </div>
               <div>
-                <h2 className="font-heading text-xl font-semibold text-text-main">
+                <h2 className="font-heading text-2xl font-normal text-text-main">
                   What makes the finding honest
                 </h2>
                 <p className="text-sm text-text-muted mt-1">
@@ -213,7 +197,7 @@ export default function AboutPage() {
                 <Info className="w-6 h-6" />
               </div>
               <div>
-                <h2 className="font-heading text-xl font-semibold text-text-main">
+                <h2 className="font-heading text-2xl font-normal text-text-main">
                   Where the food data comes from
                 </h2>
                 <p className="text-sm text-text-muted mt-1">
@@ -243,7 +227,7 @@ export default function AboutPage() {
                 <ShieldCheck className="w-6 h-6" />
               </div>
               <div>
-                <h2 className="font-heading text-xl font-semibold text-text-main">
+                <h2 className="font-heading text-2xl font-normal text-text-main">
                   What it deliberately does not do
                 </h2>
                 <p className="text-sm text-text-muted mt-1">
@@ -288,7 +272,7 @@ export default function AboutPage() {
           </section>
 
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 shadow-sm">
-            <h2 className="font-heading text-xl font-semibold text-text-main mb-3">
+            <h2 className="font-heading text-2xl font-normal text-text-main mb-3">
               Why it is paid instead of ad-supported
             </h2>
             <div className="space-y-4 text-text-main text-sm sm:text-base leading-relaxed">
@@ -321,7 +305,7 @@ export default function AboutPage() {
           </section>
 
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 shadow-sm">
-            <h2 className="font-heading text-xl font-semibold text-text-main mb-3">Contact</h2>
+            <h2 className="font-heading text-2xl font-normal text-text-main mb-3">Contact</h2>
             <p className="text-sm sm:text-base text-text-muted leading-relaxed">
               Questions, corrections, or a food entry that looks wrong:{' '}
               <a
