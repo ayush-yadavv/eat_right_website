@@ -1,14 +1,28 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Check, Minus, Info, X } from 'lucide-react';
+import {
+  ArrowUpRight,
+  Camera,
+  Check,
+  ChefHat,
+  Info,
+  Leaf,
+  MessageCircle,
+  Minus,
+  ScanBarcode,
+  Sparkles,
+  X,
+} from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
-import { PlanComparisonPreview } from '@/components/plan-comparison-preview';
+import { AnnuraAuraCard } from '@/components/annura-aura-card';
+import { AnnuraButton } from '@/components/annura-button';
 import { TrialStepper } from '@/components/trial-stepper';
 import { FaqAccordion } from '@/components/faq-accordion';
 import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
 import {
   SUBSCRIPTION_PLANS,
+  SUBSCRIPTION_PLANS_LIST,
   TRIAL_POLICY,
   FEATURE_COMPARISON_ROWS,
   PRICING_FAQS,
@@ -28,6 +42,16 @@ export const metadata: Metadata = {
     type: 'website',
   },
 };
+
+function getHighlightIcon(text: string, included: boolean) {
+  if (!included) return <Minus className="size-3.5 text-warning-text" strokeWidth={1.5} />;
+  const lower = text.toLowerCase();
+  if (lower.includes('photo scan')) return <Camera className="size-3.5 text-primary" strokeWidth={1.35} />;
+  if (lower.includes('pantry')) return <ChefHat className="size-3.5 text-primary" strokeWidth={1.35} />;
+  if (lower.includes('chat')) return <MessageCircle className="size-3.5 text-primary" strokeWidth={1.35} />;
+  if (lower.includes('barcode')) return <ScanBarcode className="size-3.5 text-primary" strokeWidth={1.35} />;
+  return <Check className="size-3.5 text-primary" strokeWidth={1.5} />;
+}
 
 function CellMark({ cell }: { cell: ComparisonCell }) {
   if (cell.v === 'text') return <span className="text-sm text-text-main">{cell.t}</span>;
@@ -79,10 +103,10 @@ export default function PricingPage() {
       <main className="min-h-[100dvh] bg-background text-text-main pt-28 pb-20 md:pt-36 md:pb-28 px-4 sm:px-6 lg:px-8">
         <SiteHeader />
 
-        <div className="max-w-4xl mx-auto space-y-10">
+        <div className="max-w-4xl mx-auto space-y-12">
           <section className="space-y-4">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-pill bg-primary/10 text-primary text-xs font-semibold uppercase tracking-wider">
-              <Info className="w-3.5 h-3.5" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 text-primary text-[10px] font-medium uppercase tracking-[0.2em]">
+              <Info className="w-3.5 h-3.5" strokeWidth={1.35} />
               <span>Plans &amp; Pricing</span>
             </div>
             <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-balance">
@@ -96,9 +120,104 @@ export default function PricingPage() {
             </p>
           </section>
 
-          {/* Direction-Aware Plan Explorer */}
-          <section aria-label="Plan Explorer">
-            <PlanComparisonPreview />
+          {/* Pricing With Header & Icons (Data-Driven from subscriptions.ts) */}
+          <section aria-label="Subscription Plans" className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {SUBSCRIPTION_PLANS_LIST.map((plan) => {
+              const isPro = plan.id === 'pro';
+              return (
+                <AnnuraAuraCard
+                  key={plan.id}
+                  doubleBezel
+                  glowType={isPro ? 'sage' : 'none'}
+                  shellClassName="h-full"
+                  className="h-full p-0 overflow-hidden flex flex-col justify-between"
+                >
+                  <div>
+                    {/* Plan Header */}
+                    <div
+                      className={`p-6 sm:p-7 border-b border-border/60 ${
+                        isPro ? 'bg-primary/[0.06]' : 'bg-surface-hi/40'
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-3 mb-5">
+                        <div className="inline-flex items-center gap-2">
+                          <span
+                            className={`size-9 rounded-full flex items-center justify-center ring-1 ${
+                              isPro
+                                ? 'bg-primary/12 text-primary ring-primary/25'
+                                : 'bg-surface text-text-main ring-border/70'
+                            }`}
+                          >
+                            {isPro ? (
+                              <Sparkles className="size-4" strokeWidth={1.35} />
+                            ) : (
+                              <Leaf className="size-4" strokeWidth={1.35} />
+                            )}
+                          </span>
+                          <span
+                            className={`px-3 py-1 rounded-full text-[10px] font-medium uppercase tracking-[0.18em] ${
+                              isPro ? 'bg-primary/12 text-primary' : 'bg-surface-hi text-text-main/80'
+                            }`}
+                          >
+                            {plan.badge}
+                          </span>
+                        </div>
+                        <span className="text-[11px] font-medium text-text-muted">
+                          {plan.quotas.hasTrial ? `${TRIAL_POLICY.days}-day free trial` : 'No trial'}
+                        </span>
+                      </div>
+
+                      <h2 className="font-heading text-3xl font-normal tracking-normal text-text-main mb-2">
+                        {plan.name}
+                      </h2>
+                      <p className="text-sm text-text-muted leading-relaxed text-pretty">{plan.summary}</p>
+                    </div>
+
+                    {/* Icon-Backed Features */}
+                    <ul className="p-6 sm:p-7 space-y-3.5 text-sm">
+                      {plan.highlights.map((item) => (
+                        <li key={item.text} className="flex items-start gap-3">
+                          <span
+                            className={`size-6 rounded-full flex items-center justify-center shrink-0 mt-0.5 ${
+                              item.included ? 'bg-primary/10' : 'bg-surface-hi'
+                            }`}
+                          >
+                            {getHighlightIcon(item.text, item.included)}
+                          </span>
+                          <span className={item.included ? 'text-text-main' : 'text-text-muted'}>{item.text}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {/* Plan Footer & Action */}
+                  <div className="px-6 sm:px-7 pb-6 sm:pb-7 pt-4 border-t border-border/50 space-y-4">
+                    <AnnuraButton
+                      asChild
+                      variant={isPro ? 'default' : 'secondary'}
+                      className="w-full h-12 pl-5 pr-1.5 justify-between text-sm"
+                    >
+                      <a
+                        href={siteConfig.links.playStore}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-between w-full"
+                      >
+                        <span>{isPro ? `Start ${TRIAL_POLICY.days}-Day Free Trial` : 'Pre-Register on Google Play'}</span>
+                        <span
+                          className={`w-9 h-9 rounded-full flex items-center justify-center transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:scale-105 ${
+                            isPro ? 'bg-primary-foreground/15' : 'bg-foreground/[0.05] dark:bg-white/10'
+                          }`}
+                        >
+                          <ArrowUpRight className="size-4 shrink-0" strokeWidth={1.35} />
+                        </span>
+                      </a>
+                    </AnnuraButton>
+                    <p className="text-xs text-text-muted text-center">{plan.footnote}</p>
+                  </div>
+                </AnnuraAuraCard>
+              );
+            })}
           </section>
 
           {/* Full matrix */}

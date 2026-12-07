@@ -41,6 +41,7 @@ export const TRIAL_POLICY = {
   days: 7,
   dailyPhotoScans: 4,
   totalPhotoScansCap: 20,
+  reminderDays: [4, 6],
 } as const;
 
 export interface TrialStep {
@@ -55,20 +56,26 @@ export const TRIAL_STEPS: TrialStep[] = [
     step: '01',
     timeframe: 'Day 1',
     title: `Full ${'Mindful Pro'} access`,
-    detail: `Starts the moment you create an account: up to ${TRIAL_POLICY.dailyPhotoScans} AI photo scans per day (${TRIAL_POLICY.totalPhotoScansCap} total across the trial), plus unlimited barcode scans, manual logging, fasting timers, meal plans, and 50 AI chat messages a day.`,
+    detail: `Starts the moment you set up Google Play auto-pay upfront ($0 charged on Day 1): up to ${TRIAL_POLICY.dailyPhotoScans} AI photo scans per day (${TRIAL_POLICY.totalPhotoScansCap} total across the trial), plus unlimited barcode scans, manual logging, fasting timers, meal plans, and 50 AI chat messages a day.`,
   },
   {
     step: '02',
-    timeframe: `Days 2–${TRIAL_POLICY.days}`,
+    timeframe: `Days 2–${TRIAL_POLICY.days - 2}`,
     title: 'Test it in your real routine',
     detail: `No mid-week paywalls or feature teasers. The ${TRIAL_POLICY.totalPhotoScansCap}-scan cap exists solely as an honest AI inference cost guard while you decide if Annura fits your daily rhythm.`,
   },
   {
     step: '03',
+    timeframe: `Days ${TRIAL_POLICY.reminderDays.join(' & ')}`,
+    title: 'Reminders before any charge',
+    detail: `We send you an email and push notification on Day ${TRIAL_POLICY.reminderDays[0]} and Day ${TRIAL_POLICY.reminderDays[1]} before the trial ends so you never face an unexpected charge. You can cancel anytime from Google Play before renewal.`,
+  },
+  {
+    step: '04',
     timeframe: `Day ${TRIAL_POLICY.days}+`,
     title: 'Choose a plan or stay read-only',
     detail:
-      'Continue with Mindful Pro or Mindful Core at the exact local price shown on Google Play, or cancel anytime. If you do not subscribe, your history stays visible and you can export a PDF report + JSON archive within 48 hours.',
+      'Continue with Mindful Pro or Mindful Core at the exact local price shown on Google Play, or stay read-only—your history stays visible and you can export a PDF report + JSON archive within 48 hours.',
   },
 ];
 
@@ -85,7 +92,7 @@ export const SUBSCRIPTION_PLANS: Record<'pro' | 'core', SubscriptionPlan> = {
       { text: '50 AI companion chat messages per day', included: true },
       { text: `Barcode scanning, fasting timers & ${TRIAL_POLICY.days}-day free trial`, included: true },
     ],
-    footnote: 'Priced on Google Play in your local currency.',
+    footnote: 'Requires upfront Google Play auto-pay setup. Priced in your local currency.',
     quotas: {
       photoScansPerDay: 10,
       chatMessagesPerDay: 50,
@@ -105,7 +112,7 @@ export const SUBSCRIPTION_PLANS: Record<'pro' | 'core', SubscriptionPlan> = {
       { text: 'Same 50 AI companion chat messages per day as Mindful Pro', included: true },
       { text: 'No pantry recipe generation', included: false },
     ],
-    footnote: 'Priced on Google Play in your local currency. No trial on this plan.',
+    footnote: 'Requires upfront Google Play auto-pay setup. Priced in your local currency. No trial on this plan.',
     quotas: {
       photoScansPerDay: 1,
       chatMessagesPerDay: 50,
@@ -192,7 +199,7 @@ export const PRICING_FAQS: PricingFaqItem[] = [
   },
   {
     question: 'What does the free trial actually include?',
-    answer: `Every new account gets ${TRIAL_POLICY.days} days of full ${SUBSCRIPTION_PLANS.pro.name} access at no cost, up to ${TRIAL_POLICY.dailyPhotoScans} photo scans per day, with a hard ceiling of ${TRIAL_POLICY.totalPhotoScansCap} photo scans across the whole trial. Barcode scanning, manual logging, fasting timers, meal plans and chat all work normally during the trial. There is no card-free trick and no surprise: the trial ends on day ${TRIAL_POLICY.days}.`,
+    answer: `Every new account gets ${TRIAL_POLICY.days} days of full ${SUBSCRIPTION_PLANS.pro.name} access at no cost ($0 charged on Day 1), up to ${TRIAL_POLICY.dailyPhotoScans} photo scans per day, with a hard ceiling of ${TRIAL_POLICY.totalPhotoScansCap} photo scans across the whole trial. Starting the trial requires an upfront Google Play auto-pay setup, and we send you email and push reminders on Day ${TRIAL_POLICY.reminderDays[0]} and Day ${TRIAL_POLICY.reminderDays[1]} before renewal. Barcode scanning, manual logging, fasting timers, meal plans, and chat all work normally during the trial.`,
   },
   {
     question: 'Why is there a lifetime cap on trial scans?',

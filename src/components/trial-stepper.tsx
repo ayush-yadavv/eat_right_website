@@ -50,7 +50,6 @@ export function TrialStepper() {
   };
 
   const current = TRIAL_STEPS[activeStep];
-  const progressRatio = activeStep / (TRIAL_STEPS.length - 1);
 
   return (
     <AnnuraAuraCard doubleBezel className="p-6 sm:p-8 space-y-6">
@@ -60,7 +59,7 @@ export function TrialStepper() {
             How the {TRIAL_POLICY.days}-day trial works
           </span>
           <h2 className="font-heading text-2xl sm:text-3xl font-normal tracking-normal text-text-main">
-            Three clear steps, zero surprises.
+            Four clear steps, zero surprises.
           </h2>
         </div>
         <span className="text-xs text-text-muted tabular-nums">
@@ -68,24 +67,24 @@ export function TrialStepper() {
         </span>
       </div>
 
-      {/* Animated Progress Connector + Step Nodes */}
-      <div className="relative">
+      {/* Animated Progress Track */}
+      <div className="space-y-3">
         <div
           aria-hidden="true"
-          className="hidden sm:block absolute top-7 left-[16.67%] right-[16.67%] h-px bg-border/70 overflow-hidden"
+          className="relative h-1 w-full rounded-full bg-border/60 overflow-hidden"
         >
           <motion.div
-            animate={{ scaleX: progressRatio }}
+            animate={{ scaleX: (activeStep + 1) / TRIAL_STEPS.length }}
             transition={{ duration: 0.55, ease: FLUID_EASE }}
             style={{ originX: 0 }}
-            className="h-full w-full bg-primary"
+            className="h-full w-full rounded-full bg-primary"
           />
         </div>
 
         <div
           role="tablist"
           aria-label="Trial timeline steps"
-          className="relative grid grid-cols-1 sm:grid-cols-3 gap-2.5"
+          className="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5"
         >
           {TRIAL_STEPS.map((item, idx) => {
             const isActive = idx === activeStep;
