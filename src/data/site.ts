@@ -1,3 +1,5 @@
+import { SUBSCRIPTION_PLANS, TRIAL_POLICY } from '@/data/subscriptions';
+
 const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
 const environment = process.env.APP_ENV?.trim().toLowerCase();
 const defaultSiteUrl = environment === 'stage' || environment === 'staging'
@@ -52,7 +54,7 @@ export const faqs = [
   },
   {
     question: "How much does Annura AI cost?",
-    answer: "Annura AI is a paid app with a 7-day free trial. Every new account gets full Pro access free for 7 days; after that it renews as a paid subscription unless you cancel. There's also a lighter Core plan, and both are priced on Google Play, where you'll see the exact amount in your local currency before you subscribe. We're ad-free and funded entirely by subscriptions, which is why there's no permanent free tier. If you choose not to subscribe, your account becomes read-only: your history stays visible, and you can still request a full copy of your data. Exports are emailed to your registered address within 48 hours, as a PDF report plus a machine-readable JSON archive."
+    answer: `Annura AI is a paid app with a ${TRIAL_POLICY.days}-day free trial. Every new account gets full ${SUBSCRIPTION_PLANS.pro.name} access free for ${TRIAL_POLICY.days} days; after that it renews as a paid subscription unless you cancel. There's also a lighter ${SUBSCRIPTION_PLANS.core.name} plan, and both are priced on Google Play, where you'll see the exact amount in your local currency before you subscribe. We're ad-free and funded entirely by subscriptions, which is why there's no permanent free tier. If you choose not to subscribe, your account becomes read-only: your history stays visible, and you can still request a full copy of your data. Exports are emailed to your registered address within 48 hours, as a PDF report plus a machine-readable JSON archive.`
   },
   {
     question: "How does Annura AI use Google APIs, and does it generate images?",

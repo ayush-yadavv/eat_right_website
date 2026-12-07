@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useRef, useState } from 'react';
+import React, { useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { WaitlistForm } from '@/components/waitlist-form';
@@ -8,6 +8,7 @@ import { AnnuraAuraCard } from '@/components/annura-aura-card';
 import { GooglePlayBadge } from '@/components/google-play-badge';
 import { SiteHeader } from '@/components/site-header';
 import { SpotlightShader } from '@/components/spotlight-shader';
+import { FaqAccordion } from '@/components/faq-accordion';
 import {
   siteConfig,
   brandHighlights,
@@ -48,8 +49,6 @@ function ScrubText({ children }: { children: React.ReactNode }) {
 }
 
 export default function Home() {
-  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
-
   const heroVariants: Variants = {
     hidden: { opacity: 0, y: 40 },
     visible: {
@@ -334,56 +333,8 @@ export default function Home() {
                 {siteConfig.name} handles your data.
               </p>
             </div>
-            <div className="lg:col-span-7 flex flex-col">
-              {faqs.map((faq, index) => {
-                const isOpen = openFaqIndex === index;
-                const panelId = `faq-panel-${index}`;
-                return (
-                  <div
-                    key={index}
-                    className="border-b border-border/60 first:pt-0 last:border-0"
-                  >
-                    <h3 className="m-0">
-                      <button
-                        type="button"
-                        aria-expanded={isOpen}
-                        aria-controls={panelId}
-                        onClick={() => setOpenFaqIndex(isOpen ? null : index)}
-                        className={`w-full ${
-                          index === 0 ? 'pt-0 pb-6' : 'py-6'
-                        } flex items-center justify-between gap-6 text-left group cursor-pointer`}
-                      >
-                        <span className="text-base font-sans font-medium tracking-normal text-text-main group-hover:text-primary transition-colors duration-300 ease-[cubic-bezier(0.32,0.72,0,1)]">
-                          {faq.question}
-                        </span>
-                        <span
-                          aria-hidden="true"
-                          className="relative size-7 rounded-full ring-1 ring-border/70 flex items-center justify-center shrink-0 text-text-muted group-hover:text-primary group-hover:ring-primary/40 transition-colors duration-300 ease-[cubic-bezier(0.32,0.72,0,1)]"
-                        >
-                          <span className="absolute h-[1.25px] w-3 bg-current rounded-full" />
-                          <span
-                            className={`absolute h-3 w-[1.25px] bg-current rounded-full transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
-                              isOpen ? 'rotate-90 scale-y-0' : 'rotate-0 scale-y-100'
-                            }`}
-                          />
-                        </span>
-                      </button>
-                    </h3>
-                    <div
-                      id={panelId}
-                      className={`grid transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
-                        isOpen ? 'grid-rows-[1fr] opacity-100 pb-6' : 'grid-rows-[0fr] opacity-0'
-                      }`}
-                    >
-                      <div className="overflow-hidden">
-                        <p className="text-text-muted text-sm sm:text-base leading-relaxed text-pretty">
-                          {faq.answer}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
+            <div className="lg:col-span-7">
+              <FaqAccordion items={faqs} />
             </div>
           </div>
         </section>

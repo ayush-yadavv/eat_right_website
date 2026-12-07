@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Info, Check, Minus } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { FaqAccordion } from '@/components/faq-accordion';
 import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
 
@@ -180,19 +181,9 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
           </section>
 
           {faqs && faqs.length > 0 && (
-            <section className="space-y-4">
+            <section className="space-y-6">
               <h2 className="font-heading text-2xl sm:text-3xl font-normal">Questions</h2>
-              <div className="space-y-3">
-                {faqs.map((f) => (
-                  <details key={f.q} className="bg-surface border border-border rounded-xl p-5 group">
-                    <summary className="font-semibold cursor-pointer list-none flex items-center justify-between gap-4">
-                      <span>{f.q}</span>
-                      <span className="text-primary shrink-0 transition-transform group-open:rotate-90">›</span>
-                    </summary>
-                    <p className="text-sm text-text-muted mt-3 leading-relaxed">{f.a}</p>
-                  </details>
-                ))}
-              </div>
+              <FaqAccordion items={faqs.map((f) => ({ question: f.q, answer: f.a }))} idPrefix="roundup-faq" />
             </section>
           )}
 

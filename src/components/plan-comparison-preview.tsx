@@ -4,66 +4,9 @@ import React, { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Check, Minus, ShieldCheck } from 'lucide-react';
 import { AnnuraAuraCard } from '@/components/annura-aura-card';
+import { SUBSCRIPTION_PLANS_LIST } from '@/data/subscriptions';
 
 const FLUID_EASE = [0.32, 0.72, 0, 1] as const;
-
-interface PlanOption {
-  id: string;
-  tabLabel: string;
-  badge: string;
-  title: string;
-  summary: string;
-  highlights: { text: string; included: boolean }[];
-  footnote: string;
-}
-
-const PLANS: PlanOption[] = [
-  {
-    id: 'pro',
-    tabLabel: 'Mindful Pro',
-    badge: 'Start here',
-    title: 'Mindful Pro',
-    summary:
-      'The full experience: 10 photo scans a day, which comfortably covers three meals plus snacks with room to re-scan a plate you corrected.',
-    highlights: [
-      { text: '10 AI photo scans per day', included: true },
-      { text: 'Pantry recipe generation from what you already have', included: true },
-      { text: '50 AI companion chat messages per day', included: true },
-      { text: 'Barcode scanning, fasting timers & 7-day free trial', included: true },
-    ],
-    footnote: 'Priced on Google Play in your local currency.',
-  },
-  {
-    id: 'core',
-    tabLabel: 'Mindful Core',
-    badge: 'Lighter plan',
-    title: 'Mindful Core',
-    summary:
-      'For people who mostly want the fasting timer, the additive scanner, and a manual food diary, with one photo scan a day as a bonus.',
-    highlights: [
-      { text: '1 AI photo scan per day', included: true },
-      { text: 'Barcode scanning, manual logging & fasting timers', included: true },
-      { text: 'Same 50 AI companion chat messages per day as Pro', included: true },
-      { text: 'No pantry recipe generation', included: false },
-    ],
-    footnote: 'Priced on Google Play in your local currency.',
-  },
-  {
-    id: 'alumni',
-    tabLabel: 'Alumni (Read-Only)',
-    badge: 'If you cancel',
-    title: 'Alumni Read-Only Access',
-    summary:
-      'If you choose not to subscribe after your 7-day trial—or cancel later—your account is never locked out of your own records.',
-    highlights: [
-      { text: 'Full meal, macro & fasting history stays visible', included: true },
-      { text: 'Full data export emailed within 48 hours (PDF + JSON)', included: true },
-      { text: 'Zero ads and zero data selling, even without a plan', included: true },
-      { text: 'New AI scans, chat & new logs paused until resubscribing', included: false },
-    ],
-    footnote: 'No forced lock-in. Your personal health data stays yours.',
-  },
-];
 
 const slideVariants = {
   enter: (direction: number) => ({
@@ -95,14 +38,14 @@ export function PlanComparisonPreview() {
   const handleKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
     if (e.key === 'ArrowRight') {
       e.preventDefault();
-      selectTab((selectedIndex + 1) % PLANS.length);
+      selectTab((selectedIndex + 1) % SUBSCRIPTION_PLANS_LIST.length);
     } else if (e.key === 'ArrowLeft') {
       e.preventDefault();
-      selectTab((selectedIndex - 1 + PLANS.length) % PLANS.length);
+      selectTab((selectedIndex - 1 + SUBSCRIPTION_PLANS_LIST.length) % SUBSCRIPTION_PLANS_LIST.length);
     }
   };
 
-  const activePlan = PLANS[selectedIndex];
+  const activePlan = SUBSCRIPTION_PLANS_LIST[selectedIndex];
 
   return (
     <div className="space-y-5">
@@ -113,7 +56,7 @@ export function PlanComparisonPreview() {
         onKeyDown={handleKeyDown}
         className="inline-flex flex-wrap items-center gap-1 rounded-full bg-surface-hi p-1 ring-1 ring-border/60"
       >
-        {PLANS.map((plan, idx) => {
+        {SUBSCRIPTION_PLANS_LIST.map((plan, idx) => {
           const isSelected = idx === selectedIndex;
           return (
             <button
@@ -136,7 +79,7 @@ export function PlanComparisonPreview() {
                   className="absolute inset-0 rounded-full bg-surface ring-1 ring-border/70"
                 />
               )}
-              <span className="relative z-10">{plan.tabLabel}</span>
+              <span className="relative z-10">{plan.name}</span>
             </button>
           );
         })}
@@ -163,13 +106,13 @@ export function PlanComparisonPreview() {
                 <span>{activePlan.badge}</span>
               </div>
               <span className="text-xs text-text-muted tabular-nums">
-                0{selectedIndex + 1} / 0{PLANS.length}
+                0{selectedIndex + 1} / 0{SUBSCRIPTION_PLANS_LIST.length}
               </span>
             </div>
 
             <div>
               <h2 className="font-heading text-2xl sm:text-3xl font-normal tracking-normal text-text-main mb-2">
-                {activePlan.title}
+                {activePlan.name}
               </h2>
               <p className="text-sm sm:text-base text-text-muted leading-relaxed max-w-2xl text-pretty">
                 {activePlan.summary}
