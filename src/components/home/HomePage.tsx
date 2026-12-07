@@ -111,8 +111,8 @@ export default function Home() {
               More than a tracker, {siteConfig.name} is a mindful companion for your holistic health. We bridge ancient wisdom with gentle intelligence to help you align what you eat with how you feel.
             </motion.p>
 
-            <motion.div variants={heroVariants} className="flex flex-col sm:flex-row items-start sm:items-center gap-3.5">
-              <GooglePlayBadge variant="pre-register" className="-ml-3.5" />
+            <motion.div variants={heroVariants} className="flex flex-col sm:flex-row items-center gap-3.5">
+              <GooglePlayBadge variant="pre-register" className="sm:-ml-3.5" />
 
               <Link
                 href="#get-app"
@@ -131,7 +131,7 @@ export default function Home() {
             initial={false}
             animate={{ y: 0, opacity: 1, scale: 1 }}
             transition={{ duration: 1.1, ease: FLUID_EASE }}
-            className="relative w-full max-w-[21rem] sm:max-w-[23rem] lg:w-[34%] lg:translate-y-2"
+            className="relative w-full md:max-w-md lg:max-w-none lg:w-[34%] lg:translate-y-2"
           >
             <div className="rounded-[2.5rem] bg-foreground/[0.03] dark:bg-white/[0.04] p-2 ring-1 ring-border/45">
               <div className="relative aspect-[1446/1985] w-full rounded-[calc(2.5rem-0.5rem)] overflow-hidden border border-border/85 bg-surface shadow-[inset_0_1px_1px_rgba(255,255,255,0.65)] dark:shadow-[inset_0_1px_1px_rgba(255,255,255,0.08)]">

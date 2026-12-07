@@ -31,16 +31,16 @@ const StickyCard_001 = ({
   return (
     <div
       ref={container}
-      className="relative md:sticky md:top-0 flex md:min-h-[100dvh] w-full items-center justify-center px-4 sm:px-6 lg:px-8 py-4 md:py-0"
+      className="sticky top-0 flex min-h-[100dvh] w-full items-center justify-center px-4 sm:px-6 lg:px-8"
     >
       <motion.div
         style={{
           scale,
-          top: `calc(4vh + ${i * 22}px)`,
+          top: `calc(4vh + ${i * 18}px)`,
         }}
-        className="relative w-full max-w-6xl origin-top rounded-[2rem] bg-foreground/[0.03] dark:bg-white/[0.035] p-1.5 sm:p-2 ring-1 ring-border/45 max-md:!transform-none max-md:!top-0"
+        className="relative w-full max-w-6xl origin-top rounded-[2rem] bg-foreground/[0.03] dark:bg-white/[0.035] p-1.5 sm:p-2 ring-1 ring-border/45"
       >
-        <div className="relative flex min-h-[540px] md:min-h-[460px] md:h-[58vh] md:max-h-[640px] w-full flex-col overflow-hidden rounded-[calc(2rem-0.375rem)] sm:rounded-[calc(2rem-0.5rem)] border border-border/85 bg-surface shadow-[inset_0_1px_1px_rgba(255,255,255,0.65)] dark:shadow-[inset_0_1px_1px_rgba(255,255,255,0.08)] md:flex-row">
+        <div className="relative flex h-[72dvh] min-h-[480px] max-h-[680px] md:h-[58vh] md:min-h-[460px] md:max-h-[640px] w-full flex-col overflow-hidden rounded-[calc(2rem-0.375rem)] sm:rounded-[calc(2rem-0.5rem)] border border-border/85 bg-surface shadow-[inset_0_1px_1px_rgba(255,255,255,0.65)] dark:shadow-[inset_0_1px_1px_rgba(255,255,255,0.08)] md:flex-row">
           <div className="relative flex flex-1 flex-col justify-between p-6 sm:p-8 md:p-12 lg:p-14 z-10 bg-surface">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 mb-5 md:mb-6 rounded-full bg-primary/10 text-primary text-[10px] font-medium uppercase tracking-[0.2em]">
@@ -97,7 +97,7 @@ const Skiper16 = () => {
         </h2>
       </div>
 
-      <div className="w-full flex flex-col gap-6 md:gap-0">
+      <div className="w-full flex flex-col">
         {projects.map((project, i) => {
           const targetScale = Math.max(
             0.85,
