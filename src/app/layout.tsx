@@ -56,7 +56,8 @@ export const metadata: Metadata = {
 }
 
 import { ThemeProvider } from '@/components/theme-provider';
-import { Analytics } from '@vercel/analytics/react';
+import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { CampaignAttribution } from '@/components/campaign-attribution';
 import { ConsentBanner } from '@/components/consent-banner';
 
@@ -153,6 +154,7 @@ export default function RootLayout({
         </ThemeProvider>
         {/* Privacy-first, cookieless Vercel Analytics (GDPR/ePrivacy compliant without cookie banners) */}
         <Analytics />
+        <SpeedInsights />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
