@@ -5,15 +5,15 @@ import {
   Camera,
   Check,
   ChefHat,
-  Info,
   Leaf,
   MessageCircle,
   Minus,
   ScanBarcode,
-  Sparkles,
+  ShieldCheck,
   X,
 } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { PageHeader } from '@/components/page-header';
 import { AnnuraAuraCard } from '@/components/annura-aura-card';
 import { AnnuraButton } from '@/components/annura-button';
 import { TrialStepper } from '@/components/trial-stepper';
@@ -104,21 +104,17 @@ export default function PricingPage() {
         <SiteHeader />
 
         <div className="max-w-4xl mx-auto space-y-12">
-          <section className="space-y-4">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 text-primary text-[10px] font-medium uppercase tracking-[0.2em]">
-              <Info className="w-3.5 h-3.5" strokeWidth={1.35} />
-              <span>Plans &amp; Pricing</span>
-            </div>
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-balance">
-              Two plans. No ads, no data selling, no free tier.
-            </h1>
-            <p className="text-base md:text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
-              Every new account starts with {TRIAL_POLICY.days} days of full {SUBSCRIPTION_PLANS.pro.name} access, free.
-              After that it is a paid subscription, because servers and AI inference cost money and the alternative is
-              advertising. This page tells you exactly what each plan includes and where the limits are, before you
-              install anything.
-            </p>
-          </section>
+          <PageHeader
+            title="Two plans. No ads, no data selling, no free tier."
+            description={
+              <>
+                Every new account starts with {TRIAL_POLICY.days} days of full {SUBSCRIPTION_PLANS.pro.name} access,
+                free. After that it is a paid subscription, because servers and AI inference cost money and the
+                alternative is advertising. This page tells you exactly what each plan includes and where the limits
+                are, before you install anything.
+              </>
+            }
+          />
 
           {/* Pricing With Header & Icons (Data-Driven from subscriptions.ts) */}
           <section aria-label="Subscription Plans" className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -149,7 +145,7 @@ export default function PricingPage() {
                             }`}
                           >
                             {isPro ? (
-                              <Sparkles className="size-4" strokeWidth={1.35} />
+                              <ShieldCheck className="size-4" strokeWidth={1.35} />
                             ) : (
                               <Leaf className="size-4" strokeWidth={1.35} />
                             )}

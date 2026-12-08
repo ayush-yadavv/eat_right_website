@@ -75,7 +75,7 @@ export const TRIAL_STEPS: TrialStep[] = [
     timeframe: `Day ${TRIAL_POLICY.days}+`,
     title: 'Choose a plan or stay read-only',
     detail:
-      'Continue with Mindful Pro or Mindful Core at the exact local price shown on Google Play, or stay read-only—your history stays visible and you can export a PDF report + JSON archive within 48 hours.',
+      'Continue with Mindful Pro or Mindful Core at the exact local price shown on Google Play, or stay read-only. Your history stays visible and you can export a PDF report + JSON archive within 48 hours.',
   },
 ];
 
@@ -203,7 +203,7 @@ export const PRICING_FAQS: PricingFaqItem[] = [
   },
   {
     question: 'Why is there a lifetime cap on trial scans?',
-    answer: `Because every scan costs us real money to run. ${TRIAL_POLICY.totalPhotoScansCap} scans is enough to log your meals properly for the days the trial covers. It is a cost guard, not a tease; if you want more scans than that in a week, the plan you are looking for is ${SUBSCRIPTION_PLANS.pro.name}.`,
+    answer: `Because every scan costs us real money to run. ${TRIAL_POLICY.totalPhotoScansCap} scans is enough to log your meals properly for the days the trial covers. It is an honest AI inference cost guard; if you want up to ${SUBSCRIPTION_PLANS.pro.quotas.photoScansPerDay} scans a day, ${SUBSCRIPTION_PLANS.pro.name} is built for that.`,
   },
   {
     question: 'What happens when the trial ends and I do not subscribe?',

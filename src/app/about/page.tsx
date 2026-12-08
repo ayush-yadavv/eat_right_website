@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, Info, ShieldCheck, HeartPulse, Sparkles } from 'lucide-react';
+import { ArrowRight, Info, ShieldCheck, Scale } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { PageHeader } from '@/components/page-header';
 import { siteConfig } from '@/data/site';
 
 export const metadata: Metadata = {
@@ -101,20 +102,16 @@ export default function AboutPage() {
         <SiteHeader />
 
         <div className="max-w-4xl mx-auto space-y-8">
-          <section className="space-y-4 text-left">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-pill bg-primary/10 text-primary text-xs font-semibold uppercase tracking-wider">
-              <HeartPulse className="w-3.5 h-3.5" />
-              <span>What Annura is</span>
-            </div>
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-text-main">
-              A food diary that tests itself
-            </h1>
-            <p className="text-base md:text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
-              Most trackers stop at the calorie total. {siteConfig.name} keeps going: it records how
-              you felt after each meal, then runs the statistics on your own history to find the
-              ingredients that keep turning up on your bad days, and the ones that never do.
-            </p>
-          </section>
+          <PageHeader
+            title="A food diary that tests itself"
+            description={
+              <>
+                Most trackers stop at the calorie total. {siteConfig.name} keeps going: it records how you felt after
+                each meal, then runs the statistics on your own history to find the ingredients that keep turning up on
+                your bad days, and the ones that never do.
+              </>
+            }
+          />
 
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 shadow-sm">
             <h2 className="font-heading text-2xl font-normal text-text-main mb-2">
@@ -146,7 +143,7 @@ export default function AboutPage() {
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 shadow-sm">
             <div className="flex items-start gap-4 mb-5">
               <div className="p-3 rounded-xl bg-primary/10 text-primary">
-                <Sparkles className="w-6 h-6" />
+                <Scale className="w-6 h-6" strokeWidth={1.35} />
               </div>
               <div>
                 <h2 className="font-heading text-2xl font-normal text-text-main">

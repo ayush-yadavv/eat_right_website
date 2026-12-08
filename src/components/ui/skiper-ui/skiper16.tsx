@@ -86,12 +86,9 @@ const Skiper16 = () => {
   return (
     <div
       ref={container}
-      className="relative flex w-full flex-col items-center justify-center py-24 md:py-32"
+      className="relative flex w-full flex-col items-center justify-center pt-20 pb-24 md:pt-24 md:pb-32"
     >
-      <div className="mb-10 md:mb-14 text-center max-w-2xl px-4">
-        <div className="inline-flex items-center px-3 py-1 mb-4 rounded-full bg-primary/10 text-primary text-[10px] font-medium uppercase tracking-[0.2em]">
-          App Showcase
-        </div>
+      <div className="relative z-10 -mb-10 md:-mb-20 text-center max-w-2xl px-4">
         <h2 className="font-heading text-4xl md:text-5xl font-normal tracking-normal text-text-main">
           Designed for quiet clarity.
         </h2>

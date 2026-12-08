@@ -85,7 +85,7 @@ export async function POST(request: Request) {
           <h2 style="color: #ffffff; margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.025em;">${siteConfig.name}</h2>
         </div>
         <div style="padding: 40px 32px;">
-          <h3 style="color: #111827; font-size: 20px; font-weight: 600; margin: 0 0 20px 0;">Welcome to ${siteConfig.name}! 🎉</h3>
+          <h3 style="color: #111827; font-size: 20px; font-weight: 600; margin: 0 0 20px 0;">Welcome to ${siteConfig.name}.</h3>
           <p style="color: #4b5563; font-size: 16px; margin: 0 0 24px 0; line-height: 1.6;">
             Hi ${safeName || 'there'},<br><br>
             Thank you for your interest in ${siteConfig.name}!<br><br>
@@ -106,14 +106,14 @@ export async function POST(request: Request) {
       from,
       to: recipient,
       replyTo: email,
-      subject: `🚀 New Launch & Testing Signup: ${safeEmail}`,
+      subject: `New Launch & Testing Signup: ${safeEmail}`,
       html: adminHtmlContent,
       text: `New signup for ${siteConfig.name} updates & open testing from ${safeName || 'Not provided'} (${safeEmail}).`,
     }),
     resend.emails.send({
       from,
       to: email,
-      subject: `Welcome to ${siteConfig.name}: Pre-Registration & Open Testing Live! 🎉`,
+      subject: `Welcome to ${siteConfig.name}: Pre-Registration & Open Testing Live`,
       html: userHtmlContent,
       text: `Hi ${safeName || 'there'},\n\nThank you for your interest in ${siteConfig.name}! We have officially entered Pre-Registration and Open Testing on Google Play.\n\nYou can pre-register or join open testing directly: ${siteConfig.links.playStore}\n\nWe will also let you know when there is any iOS news.\n\nStay mindful,\nThe ${siteConfig.name} Team`,
     })

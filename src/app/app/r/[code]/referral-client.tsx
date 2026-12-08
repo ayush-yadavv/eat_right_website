@@ -2,6 +2,9 @@
 
 import { useState, useEffect, useSyncExternalStore } from 'react'
 import { Gift, Copy, Check, ExternalLink, QrCode } from 'lucide-react'
+import { SiteHeader } from '@/components/site-header'
+import { PageHeader } from '@/components/page-header'
+import { AnnuraAuraCard } from '@/components/annura-aura-card'
 import { AnnuraButton } from '@/components/annura-button'
 import { GooglePlayBadge } from '@/components/google-play-badge'
 import { Link001 } from '@/components/skiper40'
@@ -63,52 +66,53 @@ export function ReferralClient({
   )}&bgcolor=FFFFFF&color=2C3333&format=svg`
 
   return (
-    <main className="utility-page">
-      <div className="shell utility-page__shell max-w-xl text-center">
-        {/* Gift Icon Capsule */}
-        <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 text-primary border border-primary/20 shadow-sm">
-          <Gift className="h-8 w-8" />
-        </div>
+    <main className="min-h-[100dvh] bg-background text-text-main flex flex-col items-center justify-center px-4 sm:px-6 pt-28 pb-16">
+      <SiteHeader />
 
-        <p className="section-kicker">Personal Invitation</p>
-        <h1 className="font-heading text-3xl font-normal tracking-normal text-[hsl(var(--text-main))] sm:text-4xl">
-          You&apos;ve Been Gifted Annura AI
-        </h1>
-        <p className="section-intro mt-3 text-base text-[hsl(var(--text-muted))]">
-          A friend invited you to track your meals, macros, and intermittent fasting with personalized AI intelligence.
-        </p>
+      <div className="w-full max-w-xl mx-auto text-center">
+        <PageHeader
+          align="center"
+          icon={
+            <div className="mb-2 flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-primary ring-1 ring-primary/20">
+              <Gift className="h-6 w-6" strokeWidth={1.35} />
+            </div>
+          }
+          title="You've Been Gifted Annura AI"
+          description="A friend invited you to track your meals, macros, and intermittent fasting with personalized AI intelligence."
+        />
 
-        {/* Code Capsule Card */}
-        <div className="my-6 rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--surface))] p-6 shadow-sm">
-          <p className="text-xs font-semibold tracking-wider uppercase text-[hsl(var(--text-muted))]">
+        {/* Code Capsule Card (Double-Bezel) */}
+        <AnnuraAuraCard doubleBezel shellClassName="my-8 text-center" className="p-6 sm:p-8">
+          <p className="text-[11px] font-medium tracking-[0.18em] uppercase text-text-muted">
             Your Invite Code
           </p>
-          <div className="mt-3 flex items-center justify-center gap-3">
-            <span className="font-sans tabular-nums text-3xl font-bold tracking-widest text-[hsl(var(--text-main))]">
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-3">
+            <span className="font-sans tabular-nums text-2xl sm:text-3xl font-semibold tracking-widest text-text-main break-all">
               {code}
             </span>
             <button
+              type="button"
               onClick={handleCopy}
-              className="flex items-center gap-1.5 rounded-lg border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3 py-1.5 text-xs font-medium text-[hsl(var(--text-main))] hover:border-primary transition"
+              className="inline-flex items-center gap-1.5 rounded-full border border-border/80 bg-surface-hi/70 hover:bg-surface-hi px-3.5 py-1.5 text-xs font-medium text-text-main transition-colors duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] cursor-pointer"
               title="Copy invite code"
             >
               {copied ? (
                 <>
-                  <Check className="h-3.5 w-3.5 text-emerald-600" />
+                  <Check className="h-3.5 w-3.5 text-primary" strokeWidth={1.5} />
                   <span>Copied!</span>
                 </>
               ) : (
                 <>
-                  <Copy className="h-3.5 w-3.5" />
+                  <Copy className="h-3.5 w-3.5" strokeWidth={1.35} />
                   <span>Copy</span>
                 </>
               )}
             </button>
           </div>
 
-          {/* Desktop QR Code */}
-          <div className="mt-6 hidden sm:flex flex-col items-center border-t border-[hsl(var(--border))] pt-6">
-            <div className="rounded-xl border border-[hsl(var(--border))] bg-white p-3 shadow-inner">
+          {/* QR Code */}
+          <div className="mt-6 flex flex-col items-center border-t border-border/60 pt-6">
+            <div className="rounded-2xl border border-border/80 bg-white p-3">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={qrImageUrl}
@@ -118,21 +122,21 @@ export function ReferralClient({
                 className="h-40 w-40"
               />
             </div>
-            <p className="mt-2 flex items-center gap-1.5 text-xs text-[hsl(var(--text-muted))]">
-              <QrCode className="h-3.5 w-3.5" />
+            <p className="mt-3 flex items-center gap-1.5 text-xs text-text-muted">
+              <QrCode className="h-3.5 w-3.5" strokeWidth={1.35} />
               Scan with your phone camera to download
             </p>
           </div>
-        </div>
+        </AnnuraAuraCard>
 
         {/* CTA Actions */}
-        <div className="utility-page__actions flex flex-col sm:flex-row items-center justify-center gap-3">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5">
           {isAndroid && appIntentUrl ? (
             <>
-              <AnnuraButton asChild className="w-full sm:w-auto h-12 px-6">
-                <a href={appIntentUrl}>
+              <AnnuraButton asChild className="w-full sm:w-auto h-12 px-6 text-sm">
+                <a href={appIntentUrl} className="inline-flex items-center justify-center gap-2">
                   <span>Open in Annura AI</span>
-                  <ExternalLink className="ml-2 h-4 w-4" />
+                  <ExternalLink className="h-4 w-4" strokeWidth={1.35} />
                 </a>
               </AnnuraButton>
 

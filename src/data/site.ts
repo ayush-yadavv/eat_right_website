@@ -78,7 +78,7 @@ export const pillars = [
   {
     id: "pure-ingredients",
     title: "Uncompromising Purity",
-    description: "Know what is in the packet, not just what is on the label. Barcode scans surface the additives and processing level behind the marketing, so you can decide what to put back on the shelf.",
+    description: "Look past the front-of-pack claims. Barcode scans surface the additives and processing level inside every packet, so you can decide what belongs in your kitchen.",
     layout: "col-span-1 row-span-1",
     type: "text-only"
   },

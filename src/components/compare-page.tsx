@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Check, Minus, X, Info } from 'lucide-react';
+import { Check, Minus, X } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { PageHeader } from '@/components/page-header';
 import { FaqAccordion } from '@/components/faq-accordion';
 import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
@@ -113,16 +114,7 @@ export default function ComparePage(props: ComparePageProps) {
         <SiteHeader />
 
         <div className="max-w-4xl mx-auto space-y-10">
-          <section className="space-y-4">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-pill bg-primary/10 text-primary text-xs font-semibold uppercase tracking-wider">
-              <Info className="w-3.5 h-3.5" />
-              <span>Comparison</span>
-            </div>
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-balance">
-              {title}
-            </h1>
-            <p className="text-base md:text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">{intro}</p>
-          </section>
+          <PageHeader title={title} description={intro} />
 
           {/* The differentiator, stated first and honestly */}
           <section className="bg-surface border border-primary/25 rounded-2xl p-6 md:p-8">

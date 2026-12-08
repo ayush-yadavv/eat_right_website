@@ -20,7 +20,7 @@ import {
 } from '@/data/site';
 import { openConsentBanner } from '@/lib/consent';
 import { Link000 } from '@/components/skiper40';
-import { Sparkles, Check, Smartphone, Bell, ArrowUpRight } from 'lucide-react';
+import { Check, ArrowUpRight } from 'lucide-react';
 
 import { motion, useScroll, useTransform, type Variants } from 'framer-motion';
 import ReactLenis from 'lenis/react';
@@ -107,7 +107,7 @@ export default function Home() {
               variants={heroVariants}
               className="text-base md:text-lg text-text-muted max-w-xl leading-relaxed mb-8 text-pretty"
             >
-              More than a tracker, {siteConfig.name} is a mindful companion for your holistic health. We bridge ancient wisdom with gentle intelligence to help you align what you eat with how you feel.
+              A mindful nutrition companion that pairs ancient food wisdom with gentle intelligence, helping you align what you eat with how you feel.
             </motion.p>
 
             <motion.div variants={heroVariants} className="flex flex-col sm:flex-row items-center gap-3.5">
@@ -183,11 +183,8 @@ export default function Home() {
         <section
           id="philosophy"
           aria-label="Mindful Philosophy"
-          className="py-28 md:py-40 px-4 sm:px-6 max-w-5xl mx-auto flex flex-col items-center gap-24 md:gap-36"
+          className="py-32 md:py-44 px-4 sm:px-6 max-w-5xl mx-auto flex flex-col items-center gap-[7.3rem] md:gap-44"
         >
-          <div className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-medium uppercase tracking-[0.2em]">
-            Mindful Philosophy
-          </div>
           <h2 className="sr-only">Mindful Nutrition Philosophy &amp; Rituals</h2>
           {workflowSteps.map((step, idx) => (
             <ScrubText key={idx}>
@@ -212,11 +209,8 @@ export default function Home() {
         >
           <div className="max-w-7xl mx-auto">
             <div className="mb-16 max-w-3xl">
-              <div className="inline-flex items-center px-3 py-1 mb-5 rounded-full bg-primary/10 text-primary text-[10px] font-medium uppercase tracking-[0.2em]">
-                Guiding Pillars
-              </div>
               <h2 className="font-heading text-4xl md:text-5xl leading-[1.08] font-normal tracking-normal text-balance">
-                Designed for a life of balance, not a life of tracking.
+                Built for daily balance and quiet awareness.
               </h2>
             </div>
 
@@ -251,11 +245,8 @@ export default function Home() {
                 <AnnuraAuraCard
                   doubleBezel
                   shellClassName="h-full"
-                  className="h-full min-h-[24rem] group border-primary/20 bg-primary/[0.08] p-8 sm:p-10 flex flex-col justify-between overflow-hidden relative"
+                  className="h-full min-h-[24rem] group border-primary/20 bg-primary/[0.08] p-8 sm:p-10 flex flex-col justify-center overflow-hidden relative"
                 >
-                  <span className="inline-flex w-max items-center px-3 py-1 rounded-full bg-primary/15 text-primary text-[10px] font-medium uppercase tracking-[0.2em]">
-                    Open Food Facts
-                  </span>
                   <div className="relative z-10 transition-transform duration-700 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:-translate-y-1">
                     <h3 className="text-xl font-sans font-medium tracking-tight mb-3 text-text-main">
                       {features[1].title}
@@ -322,9 +313,6 @@ export default function Home() {
         <section id="faq" className="py-28 md:py-40 bg-surface-muted border-b border-border/60">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
             <div className="lg:col-span-5">
-              <div className="inline-flex items-center px-3 py-1 mb-5 rounded-full bg-primary/10 text-primary text-[10px] font-medium uppercase tracking-[0.2em]">
-                Questions &amp; Answers
-              </div>
               <h2 className="font-heading text-4xl md:text-5xl leading-[1.12] font-normal tracking-normal mb-5">
                 Frequently asked questions
               </h2>
@@ -344,18 +332,14 @@ export default function Home() {
           {/* Support anchor for previous invite links */}
           <span id="invite" className="absolute -top-24 pointer-events-none" aria-hidden="true" />
           <div className="absolute inset-0 bg-surface-hi/30 -z-10" />
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[150%] h-[150%] bg-[radial-gradient(ellipse_at_center,hsl(var(--sage)/0.12),transparent_70%)] -z-10 pointer-events-none" />
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[150%] h-[150%] bg-[radial-gradient(ellipse_at_center,oklch(var(--sage)/0.12),transparent_70%)] -z-10 pointer-events-none" />
 
           <div className="max-w-6xl w-full mx-auto flex flex-col items-center">
-            <div className="inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-primary/10 text-primary text-[10px] font-medium tracking-[0.2em] uppercase">
-              <Sparkles className="w-3.5 h-3.5" strokeWidth={1.25} />
-              <span>Now Live on Google Play</span>
-            </div>
             <h2 className="font-heading text-4xl md:text-5xl font-normal tracking-normal mb-5 leading-[1.08] text-balance text-center">
               Pre-Register on Google Play.
             </h2>
             <p className="text-base md:text-lg text-text-muted mb-16 text-balance max-w-2xl text-center leading-relaxed">
-              Pre-register to have {siteConfig.name} install automatically at launch—or opt in to Open Testing if you want early access to the Android build today.
+              Pre-register to have {siteConfig.name} install automatically at launch, or opt in to Open Testing if you want early access to the Android build today.
             </p>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 w-full max-w-5xl">
@@ -367,19 +351,14 @@ export default function Home() {
                   className="h-full p-8 sm:p-10 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="flex items-center justify-between mb-7 gap-3 flex-wrap">
-                      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-medium uppercase tracking-[0.18em]">
-                        <Smartphone className="w-3.5 h-3.5" strokeWidth={1.25} />
-                        <span>Android Pre-Registration</span>
-                      </div>
+                    <div className="flex items-center justify-between mb-6 gap-3 flex-wrap">
+                      <h3 className="font-sans text-xl font-medium tracking-tight text-text-main">
+                        Pre-Register on Google Play
+                      </h3>
                       <span className="text-[11px] font-medium text-text-muted uppercase tracking-[0.16em]">
                         7-Day Free Trial
                       </span>
                     </div>
-
-                    <h3 className="font-sans text-xl font-medium tracking-tight mb-3 text-text-main">
-                      Pre-Register on Google Play
-                    </h3>
                     <p className="text-text-muted text-base leading-relaxed mb-7">
                       Pre-register to have {siteConfig.name} automatically install upon official release. Want to try it early? Open testing is also available on Google Play.
                     </p>
@@ -439,11 +418,6 @@ export default function Home() {
                   className="h-full p-8 sm:p-10 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="inline-flex items-center gap-2 px-3 py-1 mb-7 rounded-full bg-surface-hi border border-border/60 text-text-main/80 text-[10px] font-medium uppercase tracking-[0.18em]">
-                      <Bell className="w-3.5 h-3.5 text-primary" strokeWidth={1.25} />
-                      <span>Stay In The Loop</span>
-                    </div>
-
                     <h3 className="font-sans text-xl font-medium tracking-tight mb-3 text-text-main">
                       iOS &amp; Launch Alerts
                     </h3>

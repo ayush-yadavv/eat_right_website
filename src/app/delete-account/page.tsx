@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Trash2, Smartphone, Mail, ShieldAlert, CheckCircle2, Clock, Info } from 'lucide-react';
+import { Smartphone, Mail, ShieldAlert, CheckCircle2, Clock, Info } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { PageHeader } from '@/components/page-header';
 import { siteConfig } from '@/data/site';
 import { DeleteAccountRequestActions } from '@/components/delete-account-request';
 
@@ -46,18 +47,16 @@ export default function DeleteAccountPage() {
 
       <div className="max-w-4xl mx-auto space-y-8">
         {/* Page Hero Title & Subtitle */}
-        <section className="space-y-4 text-left">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-pill bg-error/10 text-error text-xs font-semibold uppercase tracking-wider">
-            <Trash2 className="w-3.5 h-3.5" />
-            <span>Account & Data Privacy Control</span>
-          </div>
-          <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-normal text-text-main">
-            Request Account & Data Deletion
-          </h1>
-          <p className="text-base md:text-lg text-text-muted leading-relaxed text-pretty max-w-3xl">
-            At <strong>{siteConfig.name}</strong>, we strictly respect your privacy and data sovereignty. You have the right to permanently delete your account and request complete erasure of all associated personal data at any time.
-          </p>
-        </section>
+        <PageHeader
+          title="Request Account & Data Deletion"
+          description={
+            <>
+              At <strong>{siteConfig.name}</strong>, we strictly respect your privacy and data sovereignty. You have
+              the right to permanently delete your account and request complete erasure of all associated personal data
+              at any time.
+            </>
+          }
+        />
 
         {/* Chunked Card 1: Option 1 (In-App Deletion) */}
         <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 shadow-sm transition-all">

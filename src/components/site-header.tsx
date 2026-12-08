@@ -109,13 +109,6 @@ export function SiteHeader({ isHome = false }: SiteHeaderProps) {
         }`}
       >
         <div className="flex flex-col gap-5">
-          <span
-            className={`inline-flex w-max items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-medium uppercase tracking-[0.2em] transition-all duration-700 ease-[cubic-bezier(0.32,0.72,0,1)] ${
-              mobileMenuOpen ? 'translate-y-0 opacity-100 delay-75' : 'translate-y-8 opacity-0'
-            }`}
-          >
-            Navigation
-          </span>
           {navLinks.map((link, index) => (
             <Link
               key={link.label}

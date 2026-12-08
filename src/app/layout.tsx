@@ -131,6 +131,11 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning className={`${instrumentSerif.variable} ${instrumentSans.variable}`}>
       <head>
         <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM Documentation" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem('theme')||'dark';var r=t==='system'?(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):(t==='light'?'light':'dark');var d=document.documentElement;d.classList.remove('light','dark');d.classList.add(r);d.style.colorScheme=r;}catch(e){}})();`,
+          }}
+        />
         <noscript>
           <style>{`
             [style*="opacity:0"], [style*="opacity: 0"] {
