@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useRef } from 'react';
+import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { WaitlistForm } from '@/components/waitlist-form';
@@ -20,58 +20,23 @@ import {
 } from '@/data/site';
 import { openConsentBanner } from '@/lib/consent';
 import { Link000 } from '@/components/skiper40';
-import { Check, ArrowUpRight } from 'lucide-react';
+import { Check } from 'lucide-react';
 
-import { motion, useScroll, useTransform, type Variants } from 'framer-motion';
 import ReactLenis from 'lenis/react';
 import { Skiper16 } from '@/components/skiper16';
 
-const FLUID_EASE = [0.32, 0.72, 0, 1] as const;
-
-function ScrubText({ children }: { children: React.ReactNode }) {
-  const ref = useRef<HTMLQuoteElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ['start 85%', 'start 40%'],
-  });
-  const opacity = useTransform(scrollYProgress, [0, 1], [0.65, 1]);
-  const y = useTransform(scrollYProgress, [0, 1], [16, 0]);
-
+function PhilosophyQuote({ children }: { children: React.ReactNode }) {
   return (
-    <motion.blockquote
-      ref={ref}
-      style={{ opacity, y }}
-      className="font-sans text-3xl sm:text-4xl md:text-[2.75rem] lg:text-5xl font-medium tracking-tight text-center max-w-4xl mx-auto leading-[1.22] text-balance"
-    >
+    <blockquote className="font-sans text-3xl sm:text-4xl md:text-[2.75rem] lg:text-5xl font-medium tracking-tight text-center max-w-4xl mx-auto leading-[1.22] text-balance">
       {children}
-    </motion.blockquote>
+    </blockquote>
   );
 }
 
 export default function Home() {
-  const heroVariants: Variants = {
-    hidden: { opacity: 0, y: 40 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 1.0, ease: FLUID_EASE },
-    },
-  };
-
-  const staggerContainer: Variants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: { staggerChildren: 0.12 },
-    },
-  };
-
   return (
     <ReactLenis root>
       <main className="overflow-x-clip w-full max-w-full bg-background text-text-main selection:bg-primary/20">
-        {/* Fixed Tactile Editorial Grain Overlay */}
-        <div className="editorial-grain" aria-hidden="true" />
-
         {/* Navigation: Fluid Island Glass Pill */}
         <SiteHeader isHome />
 
@@ -79,59 +44,33 @@ export default function Home() {
         <section className="relative overflow-hidden min-h-[100dvh] flex items-center">
           <SpotlightShader />
           <div className="relative z-10 w-full pt-28 pb-16 md:pt-32 md:pb-20 px-4 sm:px-6 lg:px-12 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-14 max-w-7xl mx-auto">
-          <motion.div
-            variants={staggerContainer}
-            initial={false}
-            animate="visible"
-            className="flex-1 z-10 w-full lg:w-1/2"
-          >
-            <motion.div
-              variants={heroVariants}
-              className="inline-flex items-center gap-2.5 px-3 py-1 mb-6 rounded-full bg-primary/10 text-primary text-[10px] font-medium tracking-[0.2em] uppercase"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
-              </span>
-              Pre-Registration Live on Google Play
-            </motion.div>
+          <div className="flex-1 z-10 w-full lg:w-1/2">
+            <p className="text-sm font-medium text-primary mb-4">
+              Pre-registration live on Google Play
+            </p>
 
-            <motion.h1
-              variants={heroVariants}
-              className="font-heading text-5xl sm:text-6xl lg:text-[4.25rem] xl:text-[4.5rem] leading-[1.03] tracking-normal font-normal mb-6 max-w-2xl text-balance"
-            >
+            <h1 className="font-heading text-5xl sm:text-6xl lg:text-[4.25rem] xl:text-[4.5rem] leading-[1.03] tracking-normal font-normal mb-6 max-w-2xl text-balance">
               Timeless wisdom for the modern plate.
-            </motion.h1>
+            </h1>
 
-            <motion.p
-              variants={heroVariants}
-              className="text-base md:text-lg text-text-muted max-w-xl leading-relaxed mb-8 text-pretty"
-            >
+            <p className="text-base md:text-lg text-text-muted max-w-xl leading-relaxed mb-8 text-pretty">
               A mindful nutrition companion that pairs ancient food wisdom with gentle intelligence, helping you align what you eat with how you feel.
-            </motion.p>
+            </p>
 
-            <motion.div variants={heroVariants} className="flex flex-col sm:flex-row items-center gap-3.5">
+            <div className="flex flex-col sm:flex-row items-center gap-3.5">
               <GooglePlayBadge variant="pre-register" className="sm:-ml-3.5" />
 
               <Link
                 href="#get-app"
-                className="group inline-flex items-center gap-2.5 rounded-full border border-border/70 bg-transparent hover:bg-surface-hi/60 text-text-muted hover:text-text-main h-12 pl-4 pr-1.5 text-sm font-medium transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] active:scale-[0.98]"
+                className="inline-flex items-center justify-center rounded-full border border-border/70 bg-transparent hover:bg-surface-hi/60 text-text-muted hover:text-text-main h-12 px-5 text-sm font-medium transition-colors duration-300 active:scale-[0.98]"
               >
-                <span>Open Testing &amp; Details</span>
-                <span className="w-8 h-8 rounded-full bg-foreground/[0.04] dark:bg-white/[0.08] flex items-center justify-center transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:scale-105">
-                  <ArrowUpRight className="size-3.5 text-current" strokeWidth={1.35} />
-                </span>
+                Open Testing &amp; Details
               </Link>
-            </motion.div>
-          </motion.div>
+            </div>
+          </div>
 
-          {/* Double-Bezel Hardware Frame for App Screen */}
-          <motion.div
-            initial={false}
-            animate={{ y: 0, opacity: 1, scale: 1 }}
-            transition={{ duration: 1.1, ease: FLUID_EASE }}
-            className="relative w-full md:max-w-md lg:max-w-none lg:w-[34%] lg:translate-y-2"
-          >
+          {/* Hardware Frame for App Screen */}
+          <div className="relative w-full md:max-w-md lg:max-w-none lg:w-[34%] lg:translate-y-2">
             <div className="rounded-[2.5rem] bg-foreground/[0.03] dark:bg-white/[0.04] p-2 ring-1 ring-border/45">
               <div className="relative aspect-[1446/1985] w-full rounded-[calc(2.5rem-0.5rem)] overflow-hidden border border-border/85 bg-surface shadow-[inset_0_1px_1px_rgba(255,255,255,0.65)] dark:shadow-[inset_0_1px_1px_rgba(255,255,255,0.08)]">
                 <Image
@@ -144,11 +83,7 @@ export default function Home() {
                 />
               </div>
             </div>
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[115%] h-[115%] bg-primary/10 blur-[110px] -z-10 rounded-full"
-            />
-          </motion.div>
+          </div>
           </div>
         </section>
 
@@ -166,11 +101,8 @@ export default function Home() {
                       key={`${index}-${i}`}
                       className="flex items-center gap-3 px-5 py-2.5 rounded-full bg-surface/95 ring-1 ring-border/70"
                     >
-                      <div className="w-1.5 h-1.5 rounded-full bg-primary" />
                       <span className="font-sans font-medium text-text-main text-sm">{item.label}</span>
-                      <span className="text-[10px] uppercase font-medium tracking-[0.18em] text-primary bg-primary/10 px-2.5 py-0.5 rounded-full">
-                        {item.tag}
-                      </span>
+                      <span className="text-xs text-text-muted">{item.tag}</span>
                     </div>
                   ))}
                 </React.Fragment>
@@ -187,12 +119,12 @@ export default function Home() {
         >
           <h2 className="sr-only">Mindful Nutrition Philosophy &amp; Rituals</h2>
           {workflowSteps.map((step, idx) => (
-            <ScrubText key={idx}>
+            <PhilosophyQuote key={idx}>
               {step.prefix}{' '}
               <span className={idx === 0 ? 'text-primary' : idx === 1 ? 'text-warning-text' : 'text-slate'}>
                 {step.highlight}
               </span>
-            </ScrubText>
+            </PhilosophyQuote>
           ))}
         </section>
 
@@ -210,15 +142,14 @@ export default function Home() {
           <div className="max-w-7xl mx-auto">
             <div className="mb-16 max-w-3xl">
               <h2 className="font-heading text-4xl md:text-5xl leading-[1.08] font-normal tracking-normal text-balance">
-                Built for daily balance and quiet awareness.
+                Built for daily balance without the spreadsheet.
               </h2>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-12 auto-rows-[minmax(24rem,auto)] gap-6">
               {/* Pillar 1: Span 7 */}
-              <div className="pillar-reveal col-span-1 md:col-span-7">
+              <div className="col-span-1 md:col-span-7">
                 <AnnuraAuraCard
-                  doubleBezel
                   shellClassName="h-full"
                   className="h-full min-h-[24rem] group p-8 sm:p-10 flex flex-col justify-between overflow-hidden relative"
                 >
@@ -241,9 +172,8 @@ export default function Home() {
               </div>
 
               {/* Pillar 2: Span 5 */}
-              <div className="pillar-reveal col-span-1 md:col-span-5">
+              <div className="col-span-1 md:col-span-5">
                 <AnnuraAuraCard
-                  doubleBezel
                   shellClassName="h-full"
                   className="h-full min-h-[24rem] group border-primary/20 bg-primary/[0.08] p-8 sm:p-10 flex flex-col justify-center overflow-hidden relative"
                 >
@@ -259,9 +189,8 @@ export default function Home() {
               </div>
 
               {/* Pillar 3: Span 5 */}
-              <div className="pillar-reveal col-span-1 md:col-span-5">
+              <div className="col-span-1 md:col-span-5">
                 <AnnuraAuraCard
-                  doubleBezel
                   shellClassName="h-full"
                   className="h-full min-h-[24rem] group p-0 overflow-hidden relative"
                 >
@@ -282,9 +211,8 @@ export default function Home() {
               </div>
 
               {/* Pillar 4: Span 7 */}
-              <div className="pillar-reveal col-span-1 md:col-span-7">
+              <div className="col-span-1 md:col-span-7">
                 <AnnuraAuraCard
-                  doubleBezel
                   shellClassName="h-full"
                   className="h-full min-h-[24rem] group p-8 sm:p-10 flex flex-col md:flex-row items-center gap-8 overflow-hidden relative"
                 >
@@ -332,7 +260,6 @@ export default function Home() {
           {/* Support anchor for previous invite links */}
           <span id="invite" className="absolute -top-24 pointer-events-none" aria-hidden="true" />
           <div className="absolute inset-0 bg-surface-hi/30 -z-10" />
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[150%] h-[150%] bg-[radial-gradient(ellipse_at_center,oklch(var(--sage)/0.12),transparent_70%)] -z-10 pointer-events-none" />
 
           <div className="max-w-6xl w-full mx-auto flex flex-col items-center">
             <h2 className="font-heading text-4xl md:text-5xl font-normal tracking-normal mb-5 leading-[1.08] text-balance text-center">
@@ -343,10 +270,9 @@ export default function Home() {
             </p>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 w-full max-w-5xl">
-              {/* Card 1: Google Play Direct Access (Double-Bezel) */}
+              {/* Card 1: Google Play Direct Access */}
               <div className="lg:col-span-7">
                 <AnnuraAuraCard
-                  doubleBezel
                   shellClassName="h-full"
                   className="h-full p-8 sm:p-10 flex flex-col justify-between"
                 >
@@ -355,8 +281,8 @@ export default function Home() {
                       <h3 className="font-sans text-xl font-medium tracking-tight text-text-main">
                         Pre-Register on Google Play
                       </h3>
-                      <span className="text-[11px] font-medium text-text-muted uppercase tracking-[0.16em]">
-                        7-Day Free Trial
+                      <span className="text-xs font-medium text-text-muted">
+                        7-day free trial
                       </span>
                     </div>
                     <p className="text-text-muted text-base leading-relaxed mb-7">
@@ -398,22 +324,18 @@ export default function Home() {
                         href={siteConfig.links.openTestingOptIn}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group inline-flex items-center gap-2.5 rounded-full border border-border/80 bg-surface-hi/60 hover:bg-surface-hi pl-4 pr-1.5 py-1.5 text-xs font-medium text-text-main transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] sm:ml-auto active:scale-[0.98]"
+                        className="inline-flex items-center justify-center rounded-full border border-border/80 bg-surface-hi/60 hover:bg-surface-hi px-4 py-2 text-xs font-medium text-text-main transition-colors duration-300 sm:ml-auto active:scale-[0.98]"
                       >
-                        <span>Web Testing Opt-In</span>
-                        <span className="w-6 h-6 rounded-full bg-foreground/[0.06] dark:bg-white/10 flex items-center justify-center transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:scale-105">
-                          <ArrowUpRight className="w-3 h-3" strokeWidth={1.35} />
-                        </span>
+                        Web Testing Opt-In
                       </a>
                     )}
                   </div>
                 </AnnuraAuraCard>
               </div>
 
-              {/* Card 2: iOS Waitlist & Release Alerts (Double-Bezel) */}
+              {/* Card 2: iOS Waitlist & Release Alerts */}
               <div className="lg:col-span-5">
                 <AnnuraAuraCard
-                  doubleBezel
                   shellClassName="h-full"
                   className="h-full p-8 sm:p-10 flex flex-col justify-between"
                 >

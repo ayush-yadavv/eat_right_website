@@ -69,7 +69,7 @@ export const pillars = [
   {
     id: "ai-vision",
     title: "The Art of Presence",
-    description: "Pause. Breathe. Nourish. We've replaced the anxiety of data-entry with a gentle, visual way to remain present and grateful for every meal.",
+    description: "We replaced tedious data entry with a visual way to log meals and stay mindful of what you eat.",
     image: "/images/app/featured-graphic.webp",
     imageAlt: "Mindful meal nutritional breakdown and macro analysis with Annura AI",
     layout: "col-span-1 md:col-span-2 row-span-1",
@@ -85,7 +85,7 @@ export const pillars = [
   {
     id: "ai-coach",
     title: "Empathetic Guidance",
-    description: "Never walk alone. Experience personalized, deeply intuitive support that adapts to your body, your routines, and your wellness journey.",
+    description: "Get personalized, practical guidance that adapts to your body, your schedule, and your goals.",
     image: "/images/app/sync-guidance.webp",
     imageAlt: "Mindful wellness companion and empathetic lifestyle guidance",
     layout: "col-span-1 row-span-1",
