@@ -181,14 +181,18 @@ describe('/about page', () => {
 })
 
 describe('sitemap and footer wiring', () => {
-  it('includes /about in the footer links', async () => {
+  it('includes /about and /help in the footer links', async () => {
     const { footerLinks } = await import('@/data/site')
     expect(footerLinks.some((l) => l.href === '/about')).toBe(true)
+    expect(footerLinks.some((l) => l.href === '/help')).toBe(true)
   })
 
-  it('includes /about in the sitemap', () => {
-    const source = fs.readFileSync(path.join(process.cwd(), 'src', 'app', 'sitemap.ts'), 'utf8')
-    expect(source).toMatch(/\/about/)
+  it('includes /about and /help in the sitemap', async () => {
+    const { default: sitemap } = await import('@/app/sitemap')
+    const { siteConfig } = await import('@/data/site')
+    const urls = sitemap().map((entry) => entry.url)
+    expect(urls).toContain(`${siteConfig.url}/about`)
+    expect(urls).toContain(`${siteConfig.url}/help`)
   })
 })
 
@@ -260,11 +264,5 @@ describe('Google APIs co-branding compliance', () => {
     expect(
       fs.existsSync(path.join(publicDir, 'images', 'badges', 'get-it-on-google-play.svg'))
     ).toBe(true)
-  })
-
-  it('redirects /help to the homepage FAQ for Customer Center support links', () => {
-    const nextConfigSource = fs.readFileSync(path.join(process.cwd(), 'next.config.ts'), 'utf8')
-    expect(nextConfigSource).toMatch(/source:\s*['"]\/help['"]/)
-    expect(nextConfigSource).toMatch(/destination:\s*['"]\/#faq['"]/)
   })
 })

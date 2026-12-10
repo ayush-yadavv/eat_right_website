@@ -7,8 +7,14 @@ export interface FaqItem {
   answer: string;
 }
 
+export type FaqInputItem = FaqItem | { q: string; a: string };
+
+export function normalizeFaqItem(item: FaqInputItem): FaqItem {
+  return 'question' in item ? item : { question: item.q, answer: item.a };
+}
+
 interface FaqAccordionProps {
-  items: FaqItem[];
+  items: FaqInputItem[];
   defaultOpenIndex?: number | null;
   idPrefix?: string;
 }
@@ -19,10 +25,11 @@ export function FaqAccordion({
   idPrefix = 'faq-panel',
 }: FaqAccordionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(defaultOpenIndex);
+  const normalizedItems = items.map(normalizeFaqItem);
 
   return (
     <div className="flex flex-col">
-      {items.map((faq, index) => {
+      {normalizedItems.map((faq, index) => {
         const isOpen = openIndex === index;
         const panelId = `${idPrefix}-${index}`;
         return (

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { Smartphone, Mail, ShieldAlert, CheckCircle2, Clock, Info } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { SiteFooter } from '@/components/site-footer';
 import { PageHeader } from '@/components/page-header';
 import { siteConfig } from '@/data/site';
 import { DeleteAccountRequestActions } from '@/components/delete-account-request';
@@ -184,13 +184,7 @@ export default function DeleteAccountPage() {
         </section>
 
         {/* Footer */}
-        <footer className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-text-muted">
-          <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-          <div className="flex items-center gap-6">
-            <Link href="/legal/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link>
-            <Link href="/legal/terms-of-use" className="hover:text-primary transition-colors">Terms of Use</Link>
-          </div>
-        </footer>
+        <SiteFooter compact />
       </div>
     </main>
     </>

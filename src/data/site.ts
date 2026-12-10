@@ -150,6 +150,7 @@ export const navLinks = [
 export const footerLinks = [
   { label: "About", href: "/about" },
   { label: "Pricing", href: "/pricing" },
+  { label: "Help", href: "/help" },
   { label: "Privacy", href: "/legal/privacy-policy" },
   { label: "Terms of Use", href: "/legal/terms-of-use" },
   { label: "Delete Account", href: "/delete-account" },

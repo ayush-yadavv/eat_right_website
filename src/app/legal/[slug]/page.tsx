@@ -7,6 +7,7 @@ import remarkGfm from 'remark-gfm';
 import { siteConfig } from '@/data/site';
 import { ShieldCheck, FileText, Trash2 } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { SiteFooter } from '@/components/site-footer';
 import { notFound } from 'next/navigation';
 
 interface LegalDocInfo {
@@ -161,14 +162,7 @@ export default async function LegalPage({
         </article>
 
         {/* Legal Footer */}
-        <footer className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-text-muted">
-          <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-          <div className="flex items-center gap-6">
-            <Link href="/legal/privacy-policy" className="hover:text-primary transition-colors">Privacy</Link>
-            <Link href="/legal/terms-of-use" className="hover:text-primary transition-colors">Terms of Use</Link>
-            <Link href="/delete-account" className="hover:text-primary transition-colors">Delete Account</Link>
-          </div>
-        </footer>
+        <SiteFooter compact />
       </div>
     </main>
     </>

@@ -44,6 +44,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.9,
     },
+    {
+      url: `${baseUrl}/help`,
+      lastModified: getFileDate('src/app/help/page.tsx'),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    },
     // Competitor and roundup pages. Static, hand-written; no dynamic route segments.
     ...[
       { slug: 'vs/myfitnesspal', priority: 0.9 },

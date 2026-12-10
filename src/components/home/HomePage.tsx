@@ -6,20 +6,17 @@ import Link from 'next/link';
 import { WaitlistForm } from '@/components/waitlist-form';
 import { AnnuraAuraCard } from '@/components/annura-aura-card';
 import { GooglePlayBadge } from '@/components/google-play-badge';
+import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
 import { SpotlightShader } from '@/components/spotlight-shader';
-import { FaqAccordion } from '@/components/faq-accordion';
+import { FaqSection } from '@/components/faq-section';
 import {
   siteConfig,
   brandHighlights,
   faqs,
   features,
-  footerLinks,
   workflowSteps,
-  googleApiNotice,
 } from '@/data/site';
-import { openConsentBanner } from '@/lib/consent';
-import { Link000 } from '@/components/skiper40';
 import { Check } from 'lucide-react';
 
 import ReactLenis from 'lenis/react';
@@ -238,22 +235,18 @@ export default function Home() {
         </section>
 
         {/* Side-by-Side FAQ Section */}
-        <section id="faq" className="py-28 md:py-40 bg-surface-muted border-b border-border/60">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-            <div className="lg:col-span-5">
-              <h2 className="font-heading text-4xl md:text-5xl leading-[1.12] font-normal tracking-normal mb-5">
-                Frequently asked questions
-              </h2>
-              <p className="text-text-muted text-base text-balance leading-relaxed">
-                Everything you need to know about the pre-registration &amp; open testing phase and how{' '}
-                {siteConfig.name} handles your data.
-              </p>
-            </div>
-            <div className="lg:col-span-7">
-              <FaqAccordion items={faqs} />
-            </div>
-          </div>
-        </section>
+        <FaqSection
+          id="faq"
+          variant="split"
+          title="Frequently asked questions"
+          description={
+            <>
+              Everything you need to know about the pre-registration &amp; open testing phase and how{' '}
+              {siteConfig.name} handles your data.
+            </>
+          }
+          items={faqs}
+        />
 
         {/* Action / Pre-Registration & Open Testing */}
         <section id="get-app" className="py-28 md:py-40 px-4 sm:px-6 relative overflow-hidden flex flex-col items-center">
@@ -357,39 +350,7 @@ export default function Home() {
         </section>
 
         {/* Footer */}
-        <footer className="py-16 border-t border-border px-4 sm:px-6">
-          <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-            <div className="flex flex-col items-center md:items-start gap-2">
-              <Link href="/" className="font-sans font-medium tracking-tight text-lg">
-                {siteConfig.name.substring(0, 3)}
-                <span className="text-primary">{siteConfig.name.substring(3)}</span>
-              </Link>
-              <p className="text-sm font-medium text-text-muted">{siteConfig.tagLine}</p>
-            </div>
-            <div className="flex flex-wrap justify-center items-center gap-8 text-sm font-medium text-text-muted">
-              {footerLinks.map((link) => (
-                <Link000
-                  key={link.label}
-                  href={link.href}
-                  className="hover:text-primary transition-colors duration-300 ease-[cubic-bezier(0.32,0.72,0,1)]"
-                >
-                  {link.label}
-                </Link000>
-              ))}
-              <button
-                type="button"
-                onClick={openConsentBanner}
-                className="hover:text-primary transition-colors duration-300 ease-[cubic-bezier(0.32,0.72,0,1)]"
-              >
-                Cookie settings
-              </button>
-            </div>
-            <p className="text-sm text-text-muted">© {new Date().getFullYear()} {siteConfig.name}</p>
-          </div>
-          <p className="max-w-7xl mx-auto mt-8 pt-6 border-t border-border/50 text-xs text-text-muted leading-relaxed text-center md:text-left">
-            {googleApiNotice}
-          </p>
-        </footer>
+        <SiteFooter showGoogleApiNotice />
       </main>
     </ReactLenis>
   );

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Info, ShieldCheck, Scale } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { SiteFooter } from '@/components/site-footer';
 import { PageHeader } from '@/components/page-header';
 import { siteConfig } from '@/data/site';
 
@@ -315,22 +316,7 @@ export default function AboutPage() {
             </p>
           </section>
 
-          <footer className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-text-muted">
-            <p>
-              © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
-            </p>
-            <div className="flex items-center gap-6">
-              <Link href="/pricing" className="hover:text-primary transition-colors">
-                Pricing
-              </Link>
-              <Link href="/legal/privacy-policy" className="hover:text-primary transition-colors">
-                Privacy
-              </Link>
-              <Link href="/legal/terms-of-use" className="hover:text-primary transition-colors">
-                Terms of Use
-              </Link>
-            </div>
-          </footer>
+          <SiteFooter compact />
         </div>
       </main>
     </>

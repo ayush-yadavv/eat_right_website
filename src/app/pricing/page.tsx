@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import {
   ArrowUpRight,
   Camera,
@@ -13,11 +12,12 @@ import {
   X,
 } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { SiteFooter } from '@/components/site-footer';
 import { PageHeader } from '@/components/page-header';
 import { AnnuraAuraCard } from '@/components/annura-aura-card';
 import { AnnuraButton } from '@/components/annura-button';
 import { TrialStepper } from '@/components/trial-stepper';
-import { FaqAccordion } from '@/components/faq-accordion';
+import { FaqSection } from '@/components/faq-section';
 import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
 import {
@@ -262,10 +262,7 @@ export default function PricingPage() {
           </section>
 
           {/* FAQ */}
-          <section className="space-y-6">
-            <h2 className="font-heading text-2xl sm:text-3xl font-normal">Questions</h2>
-            <FaqAccordion items={PRICING_FAQS} idPrefix="pricing-faq" />
-          </section>
+          <FaqSection title="Questions" items={PRICING_FAQS} idPrefix="pricing-faq" />
 
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 text-center">
             <h2 className="font-heading text-2xl font-normal mb-2">Start the trial</h2>
@@ -276,29 +273,7 @@ export default function PricingPage() {
             <GooglePlayBadge variant="get-it-on" />
           </section>
 
-          <footer className="border-t border-border pt-6 text-xs text-text-muted flex flex-wrap justify-between gap-4">
-            <div className="flex flex-wrap gap-5">
-              <Link href="/" className="hover:text-primary transition-colors">
-                Home
-              </Link>
-              <Link href="/about" className="hover:text-primary transition-colors">
-                About
-              </Link>
-              <Link href="/vs/cal-ai" className="hover:text-primary transition-colors">
-                Annura vs Cal AI
-              </Link>
-              <Link href="/vs/myfitnesspal" className="hover:text-primary transition-colors">
-                Annura vs MyFitnessPal
-              </Link>
-              <Link href="/legal/privacy-policy" className="hover:text-primary transition-colors">
-                Privacy
-              </Link>
-              <Link href="/legal/terms-of-use" className="hover:text-primary transition-colors">
-                Terms
-              </Link>
-            </div>
-            <p>© {new Date().getFullYear()} {siteConfig.name}</p>
-          </footer>
+          <SiteFooter compact />
         </div>
       </main>
     </>

@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { Check, Minus } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { SiteFooter } from '@/components/site-footer';
 import { PageHeader } from '@/components/page-header';
-import { FaqAccordion } from '@/components/faq-accordion';
+import { FaqSection } from '@/components/faq-section';
 import { GooglePlayBadge } from '@/components/google-play-badge';
 import { siteConfig } from '@/data/site';
 
@@ -174,12 +174,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
             </p>
           </section>
 
-          {faqs && faqs.length > 0 && (
-            <section className="space-y-6">
-              <h2 className="font-heading text-2xl sm:text-3xl font-normal">Questions</h2>
-              <FaqAccordion items={faqs.map((f) => ({ question: f.q, answer: f.a }))} idPrefix="roundup-faq" />
-            </section>
-          )}
+          <FaqSection title="Questions" items={faqs} idPrefix="roundup-faq" />
 
           <section className="bg-surface border border-border rounded-2xl p-6 md:p-8 text-center">
             <h2 className="font-heading text-2xl font-normal mb-2">Try {siteConfig.name}</h2>
@@ -190,14 +185,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
             <GooglePlayBadge variant="get-it-on" />
           </section>
 
-          <footer className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-text-muted">
-            <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-            <div className="flex items-center gap-6">
-              <Link href="/" className="hover:text-primary transition-colors">Home</Link>
-              <Link href="/legal/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link>
-              <Link href="/legal/terms-of-use" className="hover:text-primary transition-colors">Terms of Use</Link>
-            </div>
-          </footer>
+          <SiteFooter compact />
         </div>
       </main>
     </>
