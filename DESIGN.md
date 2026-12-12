@@ -432,7 +432,7 @@ Typography does the expressive work. **Instrument Sans** (`400`–`700`) runs th
 - **Deep Matcha** (`{colors.primary}` — `#3E5D49` light / `#8EBB9F` dark): primary fill on `"Pre-Register"`, `"Get Pro"`, primary CTAs, and active domain tabs.
 - **On Matcha** (`{colors.on-primary}` — `#FFFFFF` light / `#121616` dark): labels and icons on primary fills.
 - **Matcha Soft** (`{colors.primary-soft}` — `#558066` light / `#9ECEAF` dark): gradient partner for `.bg-gradient-matcha-cta`.
-- **Matcha Sage (Fill-Only)** (`{colors.accent-bright}` — `#7A9D8C` light / `#8EBB9F` dark): aura glows and fill accents. *Never use for text (`2.99:1` fails WCAG AA).*
+- **Matcha Sage (Fill-Only)** (`{colors.accent-bright}` — `#7A9D8C` light / `#8EBB9F` dark): subtle fill accents. *Never use for text (`2.99:1` fails WCAG AA).*
 - **Slate Clarity** (`{colors.slate}` — `#4B6B8A` light / `#769CBE` dark): secondary outline button border/text and informational highlights.
 - **Matcha Tint** (`{colors.accent-tint}` — `hsl(var(--primary) / 0.1)`): pill badge fills behind `"Pre-Registration & Open Testing Live"` and `"Start here"`.
 
@@ -453,9 +453,6 @@ Typography does the expressive work. **Instrument Sans** (`400`–`700`) runs th
 - **Positive Matcha** (`{colors.positive}` — `#3E5D49` / `#8EBB9F`): positive indicators and included features.
 - **Warm Amber** (`{colors.warning}` fill `#E2B97B`, `{colors.warning-text}` text-safe `#7A5A22` light / `#ECC894` dark): caution notes and trials. *Never use `text-warning` in light mode (`1.77:1`).*
 - **Warm Terracotta** (`{colors.negative}` — `#9C4530` light / `#E39478` dark): error states, destructive actions, and missing features.
-
-### Brand Aura Tint
-Featured cards and hero backgrounds may carry a faint radial sage glow (`hsl(var(--sage) / 0.12)`). It reads as an ambient tint, never a loud gradient.
 
 ## Typography
 
@@ -525,7 +522,7 @@ Generous empty canvas around a single focal statement. Separate stories and FAQ 
 |---|---|---|
 | 0 | Flat on `{colors.canvas}` | Editorial sections, FAQ rows, footer |
 | 1 | 1px `{colors.hairline-soft}` outline, `0 1px 2px rgba(0,0,0,0.05)` | Standard cards, comparison tables, widgets |
-| 2 | 1px `{colors.hairline}` ring + soft shadow / `--shadow` aura | Featured cards, mobile nav drawer, sign-in panels |
+| 2 | 1px `{colors.hairline}` ring + soft neutral shadow | Featured cards, mobile nav drawer, sign-in panels |
 | 3 | `0 10px 15px -3px rgba(0,0,0,0.1)` | Sticky showcase frames, phone mockups |
 
 ## Shapes
@@ -558,8 +555,8 @@ App screenshots and editorial photos sit inside `rounded-xl` / `rounded-2xl` (`1
 - **`button-header-pill`:** `40px` tall `{rounded.full}` pill in the floating glass navbar.
 
 ### Cards & Containers
-- **`AnnuraAuraCard` / `pricing-tier`:** `{colors.surface}` fill, `1px` `{colors.hairline}` border, `{rounded.xl}` (`16px`–`24px`), `24px` padding (`p-6`). Flatten cards in long lists (level 1 border only, no aura glow).
-- **`pricing-tier-featured`:** `{colors.canvas}` fill with faint sage radial tint and `1px` `{colors.primary}`/`{colors.accent-bright}` outline.
+- **`AnnuraAuraCard` / `pricing-tier`:** `{colors.surface}` fill, `1px` `{colors.hairline}` border, `{rounded.xl}` (`16px`–`24px`), `24px` padding (`p-6`). Flatten cards in long lists (level 1 border only, no colored glow shadows).
+- **`pricing-tier-featured`:** `{colors.canvas}` fill with `1px` `{colors.primary}`/`{colors.accent-bright}` outline.
 - **`faq-row`:** `{colors.canvas}`, square corners, `20px 0` padding, `1px` `{colors.hairline-soft}` divider.
 - **`badge-new` / `badge-popular`:** `{colors.accent-tint}` fill, `{colors.accent}` text in `{typography.micro}` / `{typography.caption-strong}`, `{rounded.full}` or `{rounded.sm}`.
 

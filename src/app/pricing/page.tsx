@@ -124,7 +124,6 @@ export default function PricingPage() {
                 <AnnuraAuraCard
                   key={plan.id}
                   doubleBezel
-                  glowType={isPro ? 'sage' : 'none'}
                   shellClassName="h-full"
                   className="h-full p-0 overflow-hidden flex flex-col justify-between"
                 >

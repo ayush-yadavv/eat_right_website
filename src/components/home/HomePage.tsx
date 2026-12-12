@@ -68,8 +68,8 @@ export default function Home() {
 
           {/* Hardware Frame for App Screen */}
           <div className="relative w-full md:max-w-md lg:max-w-none lg:w-[34%] lg:translate-y-2">
-            <div className="rounded-[2.5rem] bg-foreground/[0.03] dark:bg-white/[0.04] p-2 ring-1 ring-border/45">
-              <div className="relative aspect-[1446/1985] w-full rounded-[calc(2.5rem-0.5rem)] overflow-hidden border border-border/85 bg-surface shadow-[inset_0_1px_1px_rgba(255,255,255,0.65)] dark:shadow-[inset_0_1px_1px_rgba(255,255,255,0.08)]">
+            <div className="rounded-[calc(2.5rem*var(--squircle-scale,1))] bg-foreground/[0.03] dark:bg-white/[0.04] p-2 ring-1 ring-border/45">
+              <div className="relative aspect-[1446/1985] w-full rounded-[calc((2.5rem-0.5rem)*var(--squircle-scale,1))] overflow-hidden border border-border/85 bg-surface shadow-[inset_0_1px_1px_rgba(255,255,255,0.65)] dark:shadow-[inset_0_1px_1px_rgba(255,255,255,0.08)]">
                 <Image
                   src="/images/app/home-screen.webp"
                   alt="Annura AI mindful meal tracking app interface displaying daily health score and meal log"
