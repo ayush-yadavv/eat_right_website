@@ -482,7 +482,7 @@
   @supports (corner-shape: squircle) {
     .rounded-2xl {
       corner-shape: squircle;
-      border-radius: 1.6rem;
+      border-radius: 1.85rem;
     }
   }
 }
@@ -496,12 +496,12 @@
   }
 
   .hero__image-frame {
-    border-radius: 3.5rem;
+    border-radius: 4.35rem;
   }
 
   .routine-section__image-wrap::before,
   .content-image,
   .feature-panel {
-    border-radius: 1.6rem;
+    border-radius: 1.85rem;
   }
 }
