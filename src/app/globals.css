@@ -323,14 +323,6 @@
   * {
     @apply border-border outline-ring/50;
   }
-  [class*="rounded-"]:not([class*="rounded-full"]):not([class*="rounded-pill"]),
-  .button,
-  .hero__image-frame,
-  .routine-section__image-wrap::before,
-  .content-image,
-  .feature-panel {
-    corner-shape: squircle;
-  }
   body {
     @apply bg-background text-foreground;
   }
@@ -485,5 +477,31 @@
     font-family: var(--font-instrument-serif), serif;
     font-weight: 400;
     letter-spacing: normal;
+  }
+
+  @supports (corner-shape: squircle) {
+    .rounded-2xl {
+      corner-shape: squircle;
+      border-radius: 1.6rem;
+    }
+  }
+}
+
+@supports (corner-shape: squircle) {
+  .hero__image-frame,
+  .routine-section__image-wrap::before,
+  .content-image,
+  .feature-panel {
+    corner-shape: squircle;
+  }
+
+  .hero__image-frame {
+    border-radius: 3.5rem;
+  }
+
+  .routine-section__image-wrap::before,
+  .content-image,
+  .feature-panel {
+    border-radius: 1.6rem;
   }
 }
