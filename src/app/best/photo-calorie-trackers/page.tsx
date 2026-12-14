@@ -2,7 +2,7 @@ import RoundupPage, { buildRoundupMetadata, type Entry } from '@/components/roun
 
 const slug = 'best/photo-calorie-trackers';
 
-const title = 'Best Photo Calorie Trackers in 2026, Tested and Ranked';
+const title = 'Best Photo Calorie Trackers in 2027, Tested and Ranked';
 const description =
   'Five apps that estimate calories from a meal photo, ranked by logging speed, correction quality, and what happens after the estimate. Includes the limits of photo accuracy.';
 

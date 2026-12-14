@@ -2,7 +2,7 @@ import ComparePage, { buildCompareMetadata } from '@/components/compare-page';
 
 const slug = 'vs/myfitnesspal';
 
-const title = 'Annura AI vs MyFitnessPal (2026)';
+const title = 'Annura AI vs MyFitnessPal (2027)';
 const description =
   'An honest comparison of Annura AI and MyFitnessPal: photo logging vs manual entry, ad-supported vs subscriber-funded, and where MyFitnessPal is still the better choice.';
 

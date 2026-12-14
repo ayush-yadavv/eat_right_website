@@ -5,6 +5,8 @@ import { SiteFooter } from '@/components/site-footer';
 import { PageHeader } from '@/components/page-header';
 import { FaqSection } from '@/components/faq-section';
 import { GooglePlayBadge } from '@/components/google-play-badge';
+import { RelatedComparisons } from '@/components/related-comparisons';
+import { formatVerifiedMonthYear, getProgrammaticPageMeta } from '@/data/comparisons';
 import { siteConfig } from '@/data/site';
 
 export type Cell = { v: 'yes' | 'no' | 'partial' | 'text'; t?: string };
@@ -81,13 +83,15 @@ export function buildCompareMetadata(p: Pick<ComparePageProps, 'slug' | 'title' 
 
 export default function ComparePage(props: ComparePageProps) {
   const { slug, competitor, title, intro, headlineDifference, rows, whereTheyWin, faqs } = props;
+  const pageMeta = getProgrammaticPageMeta(slug);
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: siteConfig.url },
-      { '@type': 'ListItem', position: 2, name: title, item: `${siteConfig.url}/${slug}` },
+      { '@type': 'ListItem', position: 2, name: 'Compare', item: `${siteConfig.url}/vs` },
+      { '@type': 'ListItem', position: 3, name: title, item: `${siteConfig.url}/${slug}` },
     ],
   };
 
@@ -115,6 +119,11 @@ export default function ComparePage(props: ComparePageProps) {
 
         <div className="max-w-4xl mx-auto space-y-10">
           <PageHeader title={title} description={intro} />
+          {pageMeta && (
+            <p className="text-xs text-text-muted -mt-6">
+              Last verified: <time dateTime={pageMeta.lastVerified}>{formatVerifiedMonthYear(pageMeta.lastVerified)}</time>
+            </p>
+          )}
 
           {/* The differentiator, stated first and honestly */}
           <section className="bg-surface border border-primary/25 rounded-2xl p-6 md:p-8">
@@ -194,6 +203,8 @@ export default function ComparePage(props: ComparePageProps) {
             </p>
             <GooglePlayBadge variant="get-it-on" />
           </section>
+
+          <RelatedComparisons currentSlug={slug} />
 
           <SiteFooter compact />
         </div>

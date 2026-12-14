@@ -2,7 +2,7 @@ import RoundupPage, { buildRoundupMetadata, type Entry } from '@/components/roun
 
 const slug = 'alternatives/calorie-trackers';
 
-const title = 'Calorie Tracker Alternatives in 2026: Six Apps Compared';
+const title = 'Calorie Tracker Alternatives in 2027: Six Apps Compared';
 const description =
   'Six calorie trackers compared on logging speed, ad load, fasting support, and whether the app closes the loop between meals and symptoms. Includes where each one beats Annura AI.';
 

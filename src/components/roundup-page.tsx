@@ -5,6 +5,8 @@ import { SiteFooter } from '@/components/site-footer';
 import { PageHeader } from '@/components/page-header';
 import { FaqSection } from '@/components/faq-section';
 import { GooglePlayBadge } from '@/components/google-play-badge';
+import { RelatedComparisons } from '@/components/related-comparisons';
+import { formatVerifiedMonthYear, getProgrammaticPageMeta } from '@/data/comparisons';
 import { siteConfig } from '@/data/site';
 
 export interface Entry {
@@ -53,6 +55,7 @@ export function buildRoundupMetadata(p: Pick<RoundupPageProps, 'slug' | 'title' 
 }
 
 export default function RoundupPage({ slug, title, intro, methodology, entries, faqs }: RoundupPageProps) {
+  const pageMeta = getProgrammaticPageMeta(slug);
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -98,6 +101,11 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
 
         <div className="max-w-4xl mx-auto space-y-10">
           <PageHeader title={title} description={intro} />
+          {pageMeta && (
+            <p className="text-xs text-text-muted -mt-6">
+              Last verified: <time dateTime={pageMeta.lastVerified}>{formatVerifiedMonthYear(pageMeta.lastVerified)}</time>
+            </p>
+          )}
 
           <section className="bg-surface border border-primary/25 rounded-2xl p-6 md:p-8">
             <h2 className="font-heading text-2xl font-normal mb-3">How this list was made</h2>
@@ -118,7 +126,7 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
                   <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary/10 text-primary text-xs font-bold shrink-0">
                     {i + 1}
                   </span>
-                  <h2 className="font-heading text-2xl font-normal">{e.name}</h2>
+                  <h2 className="font-heading text-2xl font-normal mb-0 leading-none">{e.name}</h2>
                   {e.self && (
                     <span className="px-2.5 py-1 rounded-pill bg-primary text-white text-[10px] font-bold uppercase tracking-wider">
                       Our app
@@ -184,6 +192,8 @@ export default function RoundupPage({ slug, title, intro, methodology, entries, 
             </p>
             <GooglePlayBadge variant="get-it-on" />
           </section>
+
+          <RelatedComparisons currentSlug={slug} />
 
           <SiteFooter compact />
         </div>

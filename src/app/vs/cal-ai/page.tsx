@@ -2,7 +2,7 @@ import ComparePage, { buildCompareMetadata } from '@/components/compare-page';
 
 const slug = 'vs/cal-ai';
 
-const title = 'Annura AI vs Cal AI (2026)';
+const title = 'Annura AI vs Cal AI (2027)';
 const description =
   'Both apps read a meal from a photo. The difference is what happens after: Cal AI stops at a calorie number, Annura AI closes the loop from meal to symptom to trigger ingredient.';
 

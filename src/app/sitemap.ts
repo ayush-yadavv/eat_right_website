@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next'
 import fs from 'fs'
 import path from 'path'
 import { siteConfig } from '@/data/site'
+import { programmaticPages } from '@/data/comparisons'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url
@@ -50,13 +51,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     },
-    // Competitor and roundup pages. Static, hand-written; no dynamic route segments.
-    ...[
-      { slug: 'vs/myfitnesspal', priority: 0.9 },
-      { slug: 'vs/cal-ai', priority: 0.8 },
-      { slug: 'alternatives/calorie-trackers', priority: 0.8 },
-      { slug: 'best/photo-calorie-trackers', priority: 0.8 },
-    ].map(({ slug, priority }) => ({
+    {
+      url: `${baseUrl}/vs`,
+      lastModified: getFileDate('src/app/vs/page.tsx'),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    },
+    // Competitor and roundup pages driven by the central comparisons registry.
+    ...programmaticPages.map(({ slug, priority }) => ({
       url: `${baseUrl}/${slug}`,
       lastModified: getFileDate(`src/app/${slug}/page.tsx`),
       changeFrequency: 'monthly' as const,
