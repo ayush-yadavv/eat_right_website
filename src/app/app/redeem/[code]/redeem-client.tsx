@@ -2,6 +2,7 @@
 
 import { useEffect, useSyncExternalStore } from 'react'
 import { Sparkles, ExternalLink, QrCode, AlertCircle } from 'lucide-react'
+import { QRCodeSVG } from 'qrcode.react'
 import { SiteHeader } from '@/components/site-header'
 import { PageHeader } from '@/components/page-header'
 import { AnnuraAuraCard } from '@/components/annura-aura-card'
@@ -77,10 +78,6 @@ export function RedeemClient({
     }
   }, [isAndroid, isKnownInvalid, appIntentUrl])
 
-  const qrImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(
-    shareUrl
-  )}&bgcolor=FFFFFF&color=2C3333&format=svg`
-
   const invalidCopy = isKnownInvalid
     ? STATUS_MESSAGES[preview.status] || STATUS_MESSAGES.not_found
     : null
@@ -121,16 +118,18 @@ export function RedeemClient({
               Bound to your invited Annura AI account · No payment method required
             </p>
 
-            {/* QR Code for desktop-to-phone handoff */}
+            {/* QR Code for desktop-to-phone handoff (generated locally, zero external calls) */}
             <div className="mt-6 flex flex-col items-center border-t border-border/60 pt-6">
-              <div className="rounded-2xl border border-border/80 bg-white p-3">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={qrImageUrl}
-                  alt={`QR code for Mindful gift ${token}`}
-                  width={160}
-                  height={160}
-                  className="h-40 w-40"
+              <div
+                className="rounded-2xl border border-border/80 bg-white p-3"
+                aria-label={`QR code for Mindful gift ${token}`}
+              >
+                <QRCodeSVG
+                  value={shareUrl}
+                  size={160}
+                  bgColor="#FFFFFF"
+                  fgColor="#2C3333"
+                  level="M"
                 />
               </div>
               <p className="mt-3 flex items-center gap-1.5 text-xs text-text-muted">
