@@ -128,7 +128,7 @@ In accordance with developer safety guidelines, Annura AI provides built-in repo
 ## 6. Subscriptions, In-App Purchases, Billing & Refund Policy
 
 ### 6.1 Scope of Paid Subscriptions & Membership Tiers
-Certain premium features of the Platform (including multimodal artificial intelligence food photograph analysis, circadian intermittent fasting tracking, the 24/7 contextual AI companion, AI leftover pantry recipe generation, and household family sharing) require an active, paid digital subscription ("**Subscription**") or participation in an introductory evaluation period ("**Free Trial**"). 
+Certain premium features of the Platform (including multimodal artificial intelligence food photograph analysis, circadian intermittent fasting tracking, the 24/7 contextual AI companion, AI Pantry Chef recipe generation, and household family sharing) require an active, paid digital subscription ("**Subscription**") or participation in an introductory evaluation period ("**Free Trial**"). 
 1. **Tier Descriptions**: We offer different subscription tiers (such as **Annura Mindful Core**, **Annura Mindful Pro**, and **Annura Duo / Family**). The specific features, daily artificial intelligence camera allowances, chat limits, and pricing applicable to each tier are presented on our in-app paywall screens and website prior to enrollment.
 2. **Authorized Platforms & Payment Gateways**: Subscriptions and in-app digital purchases may be processed through:
    * **Mobile Application Marketplaces**: Google Play In-App Billing (Google LLC) on Android, or Apple In-App Purchase / StoreKit (Apple Inc.) on iOS; or
