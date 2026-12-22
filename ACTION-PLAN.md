@@ -1,6 +1,6 @@
 # SEO Action Plan: Annura AI (`eat_right_website`)
 
-**Target:** [https://annura.ay7.me](https://annura.ay7.me)  
+**Target:** [https://annura.life](https://annura.life)  
 **Codebase:** `/mnt/Projects/eat_right/eat_right_website`  
 **Last updated:** 22 Nov 2026 — every claim below was re-checked against the code, the built HTML in `.next/server/app/`, and the live Play listing on this date.
 

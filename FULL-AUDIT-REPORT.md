@@ -1,6 +1,6 @@
 # Comprehensive SEO Audit Report: Annura AI (`eat_right_website`)
 
-**Target URL:** [https://annura.ay7.me](https://annura.ay7.me)  
+**Target URL:** [https://annura.life](https://annura.life)  
 **Codebase:** `/mnt/Projects/eat_right/eat_right_website`  
 **Framework:** Next.js 16.2.12 (App Router), React 19.2.4, Tailwind CSS v4, Vercel Edge  
 **Audit Date:** October 14, 2026  
@@ -26,7 +26,7 @@
 ### Business Type Detected
 - **Industry Vertical:** Health & Wellness / Mobile Health Tech (mHealth)
 - **Business Model:** Consumer Mobile Application (B2C Mobile SaaS, Google Play Closed Testing / Waitlist)
-- **Primary Domain:** `https://annura.ay7.me` (Vercel Edge CDN)
+- **Primary Domain:** `https://annura.life` (Vercel Edge CDN)
 - **Associated App:** Android Application package `com.annura.ai` on Google Play Store
 
 ---
@@ -34,7 +34,7 @@
 ### Top 5 Critical Issues (Immediate Fix Required)
 
 1. **Root Canonical Tag Leak across Subpages (`src/app/layout.tsx` Line 22)**  
-   The root layout hardcodes `alternates: { canonical: '/' }`. Because Next.js App Router inherits metadata down the component tree, any subpage without an explicit `alternates.canonical` (such as `/delete-account`, `/thank-you`, `/app/*`) renders `<link rel="canonical" href="https://annura.ay7.me"/>`. This explicitly instructs Googlebot and Bingbot to discard subpages and treat them as duplicate copies of the homepage.
+   The root layout hardcodes `alternates: { canonical: '/' }`. Because Next.js App Router inherits metadata down the component tree, any subpage without an explicit `alternates.canonical` (such as `/delete-account`, `/thank-you`, `/app/*`) renders `<link rel="canonical" href="https://annura.life"/>`. This explicitly instructs Googlebot and Bingbot to discard subpages and treat them as duplicate copies of the homepage.
 2. **Hidden SEO Text Block / Cloaking Risk (`src/app/page.tsx` Lines 25–34)**  
    The homepage contains `<div className="sr-only" aria-hidden="true">` with a 130-word keyword block. Using both `sr-only` (invisible to visual users) and `aria-hidden="true"` (removed from accessibility trees) means this text exists solely for search crawlers. This triggers Google's Spam Policies on deceptive hidden text / cloaking.
 3. **Fictitious / Dummy Contact Information in Schema & Terms (`src/data/site.ts` Lines 10–17)**  
@@ -67,13 +67,13 @@
 
 | Route | Live HTTP Status | Robots Directive | Canonical Target | In Sitemap? | Issue Status |
 |:---|:---:|:---:|:---:|:---:|:---|
-| `/` | **200 OK** | `index, follow` | `https://annura.ay7.me` | Yes (1.0) | Clean |
-| `/delete-account` | **200 OK** | `index, follow` | ⚠️ `https://annura.ay7.me` (Wrong!) | Yes (0.8) | **Critical: Points to homepage** |
-| `/legal/privacy-policy` | **200 OK** | `index, follow` | `https://annura.ay7.me/legal/privacy-policy` | Yes (0.5) | Clean |
-| `/legal/terms-of-use` | **200 OK** | `index, follow` | `https://annura.ay7.me/legal/terms-of-use` | Yes (0.5) | Clean |
-| `/thank-you` | **200 OK** | ⚠️ None (`index`) | ⚠️ `https://annura.ay7.me` (Wrong!) | No | **High: Indexable thin conversion page** |
-| `/app/r/[code]` | **200 OK** | ⚠️ None (`index`) | ⚠️ `https://annura.ay7.me` (Wrong!) | No | **High: Infinite thin URL generator** |
-| `/app/[...slug]` | **200 OK** | ⚠️ None (`index`) | ⚠️ `https://annura.ay7.me` (Wrong!) | No | **Medium: Thin fallback utility page** |
+| `/` | **200 OK** | `index, follow` | `https://annura.life` | Yes (1.0) | Clean |
+| `/delete-account` | **200 OK** | `index, follow` | ⚠️ `https://annura.life` (Wrong!) | Yes (0.8) | **Critical: Points to homepage** |
+| `/legal/privacy-policy` | **200 OK** | `index, follow` | `https://annura.life/legal/privacy-policy` | Yes (0.5) | Clean |
+| `/legal/terms-of-use` | **200 OK** | `index, follow` | `https://annura.life/legal/terms-of-use` | Yes (0.5) | Clean |
+| `/thank-you` | **200 OK** | ⚠️ None (`index`) | ⚠️ `https://annura.life` (Wrong!) | No | **High: Indexable thin conversion page** |
+| `/app/r/[code]` | **200 OK** | ⚠️ None (`index`) | ⚠️ `https://annura.life` (Wrong!) | No | **High: Infinite thin URL generator** |
+| `/app/[...slug]` | **200 OK** | ⚠️ None (`index`) | ⚠️ `https://annura.life` (Wrong!) | No | **Medium: Thin fallback utility page** |
 | `/robots.txt` | **200 OK** | N/A | N/A | N/A | Missing bot rules & LLM pointers |
 | `/sitemap.xml` | **200 OK** | N/A | N/A | N/A | Dynamic `new Date()` timestamp |
 | `/llms.txt` | **200 OK** | N/A | N/A | N/A | Not referenced in robots.txt |
@@ -87,7 +87,7 @@ User-Agent: *
 Allow: /
 Disallow: /private/
 
-Sitemap: https://annura.ay7.me/sitemap.xml
+Sitemap: https://annura.life/sitemap.xml
 ```
 **Findings:**
 1. `/private/` is a ghost path (does not exist in the Next.js routes).
@@ -204,7 +204,7 @@ H1: Timeless wisdom for the modern plate.
 2. **`Organization`** (Rendered in `page.tsx` lines 40–59):
    - `telephone`: `"+1-234-567-890"` (⚠️ Fictitious dummy number)
    - `address`: `"123 Health Way, San Francisco, CA 94105"` (⚠️ Fictitious dummy address)
-   - `logo`: `"https://annura.ay7.me/og-image.webp"` (⚠️ 1200x630 banner used as logo)
+   - `logo`: `"https://annura.life/og-image.webp"` (⚠️ 1200x630 banner used as logo)
 3. **`Person`** (Founder in `page.tsx` lines 60–69):
    - Correctly references Ayush Yadav (`https://ay7.me`).
 4. **`FAQPage`** (Rendered in `page.tsx` lines 10–21):
