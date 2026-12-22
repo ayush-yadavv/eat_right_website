@@ -1,11 +1,19 @@
 import { NextResponse } from 'next/server';
 import { siteConfig } from '@/data/site';
+import { isProductionEnv } from '@/lib/env';
 
 const INDEXNOW_KEY = '24c82b4a37f54c25a1e2f75988e0db96';
 const KEY_LOCATION = `${siteConfig.url}/${INDEXNOW_KEY}.txt`;
 
 export async function POST(request: Request) {
   try {
+    if (!isProductionEnv()) {
+      return NextResponse.json(
+        { error: 'IndexNow submissions are disabled in non-production environments.' },
+        { status: 403 }
+      );
+    }
+
     const authHeader = request.headers.get('authorization');
     const secret = process.env.INDEXNOW_SECRET;
 

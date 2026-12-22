@@ -1,7 +1,19 @@
 import { MetadataRoute } from 'next';
 import { siteConfig } from '@/data/site';
+import { isProductionEnv } from '@/lib/env';
 
 export default function robots(): MetadataRoute.Robots {
+  if (!isProductionEnv()) {
+    return {
+      rules: [
+        {
+          userAgent: '*',
+          disallow: '/',
+        },
+      ],
+    };
+  }
+
   const aiSearchBots = [
     // OpenAI / SearchGPT / ChatGPT Search
     'OAI-SearchBot',

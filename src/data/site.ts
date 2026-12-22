@@ -1,11 +1,7 @@
 import { SUBSCRIPTION_PLANS, TRIAL_POLICY } from '@/data/subscriptions';
+import { resolveSiteUrl } from '@/lib/env';
 
-const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-const environment = process.env.APP_ENV?.trim().toLowerCase();
-const defaultSiteUrl = environment === 'stage' || environment === 'staging'
-  ? 'https://stage.annura.life'
-  : 'https://annura.life';
-const siteUrl = (configuredSiteUrl || defaultSiteUrl).replace(/\/+$/, '');
+const siteUrl = resolveSiteUrl();
 
 export const siteConfig = {
   name: 'Annura AI',

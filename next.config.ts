@@ -3,7 +3,8 @@ import type { NextConfig } from 'next'
 const isDev = process.env.NODE_ENV !== 'production'
 
 const nextConfig: NextConfig = {
-  output: 'standalone',
+  // Vercel manages its own Next.js output; keep standalone for Docker builds.
+  ...(process.env.VERCEL ? {} : { output: 'standalone' as const }),
   turbopack: {
     root: __dirname,
   },

@@ -86,7 +86,8 @@ function validateConfig(buildTime = false, buildEnv = null) {
     const warnings = [];
 
     // Determine the environment
-    const appEnv = buildEnv || process.env.APP_ENV || 'prod';
+    const inferredVercelEnv = process.env.VERCEL_ENV === 'preview' ? 'stage' : null;
+    const appEnv = buildEnv || process.env.APP_ENV || inferredVercelEnv || 'prod';
     const effectiveEnv = buildTime ? (buildEnv || appEnv) : appEnv;
 
     // Critical variables - required for the app to function
@@ -164,7 +165,8 @@ function main() {
     const mode = buildTime ? 'BUILD-TIME' : 'RUNTIME';
     console.log(`${mode} Configuration Validation`);
     console.log('='.repeat(60));
-    const env = buildEnv || process.env.APP_ENV || 'prod';
+    const inferredVercelEnv = process.env.VERCEL_ENV === 'preview' ? 'stage' : null;
+    const env = buildEnv || process.env.APP_ENV || inferredVercelEnv || 'prod';
     console.log(`APP_ENV: ${env}`);
     console.log('');
 
