@@ -41,7 +41,7 @@ const STATUS_MESSAGES: Record<string, { title: string; subtitle: string }> = {
   },
   not_found: {
     title: 'Invalid Gift Link',
-    subtitle: 'We could not find a Mindful gift matching this link.',
+    subtitle: 'No Mindful gift matches this link.',
   },
 }
 
