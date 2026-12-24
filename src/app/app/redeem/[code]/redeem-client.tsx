@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useSyncExternalStore } from 'react'
-import { Sparkles, ExternalLink, QrCode, AlertCircle } from 'lucide-react'
+import { Gift, ExternalLink, QrCode, AlertCircle } from 'lucide-react'
 import { QRCodeSVG } from 'qrcode.react'
 import { SiteHeader } from '@/components/site-header'
 import { PageHeader } from '@/components/page-header'
@@ -94,7 +94,7 @@ export function RedeemClient({
               {isKnownInvalid ? (
                 <AlertCircle className="h-6 w-6" strokeWidth={1.35} />
               ) : (
-                <Sparkles className="h-6 w-6" strokeWidth={1.35} />
+                <Gift className="h-6 w-6" strokeWidth={1.35} />
               )}
             </div>
           }
