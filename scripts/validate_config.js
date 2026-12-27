@@ -103,7 +103,18 @@ function validateConfig(buildTime = false, buildEnv = null) {
         { name: 'NEXT_PUBLIC_APP_STORE_PROVIDER_TOKEN', required: false },
     ];
 
-    const isRemoteCI = Boolean(process.env.VERCEL || process.env.CI);
+    const hasProcessEnvConfig = Boolean(
+        process.env.RESEND_API_KEY ||
+        process.env.RESEND_FROM_EMAIL ||
+        process.env.WAITLIST_RECIPIENT_EMAIL
+    );
+    const isRemoteCI = Boolean(
+        process.env.VERCEL ||
+        process.env.CI ||
+        process.env.AMPLIFY_APP_NAME ||
+        process.env.AWS_EXECUTION_ENV ||
+        hasProcessEnvConfig
+    );
     let envVars = {};
 
     if (buildTime) {

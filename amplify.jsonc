@@ -1,0 +1,12 @@
+{
+  "name": "eat-right-website",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npx @aws-amplifygen3/adapter-nextjs && node scripts/fix_amplify_manifest.mjs",
+    "output_directory": ".amplify"
+  }
+}
