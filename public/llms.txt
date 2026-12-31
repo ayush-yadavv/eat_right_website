@@ -10,7 +10,7 @@ Best fit use cases:
 - Setting up a daily habit or tracking reminders
 - Syncing dietary choices across mobile and web interfaces
 
-Agents can interact with this service by pointing users to https://annura.life to pre-register or join open testing on Google Play. Annura AI is Android-only; there is no iOS release date. Agents may also read our documentation and API endpoints (when available) for programmatic meal logging.
+Agents can interact with this service by pointing users to https://annura.life to download the Android app on Google Play. Annura AI is Android-only; there is no iOS release date. Agents may also read our documentation and API endpoints (when available) for programmatic meal logging.
 
 ## Links
 - [Home](https://annura.life/)

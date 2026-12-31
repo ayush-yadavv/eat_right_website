@@ -35,7 +35,7 @@ export default function NotFound() {
             rel="noopener noreferrer"
             className="text-sm font-semibold text-text-main hover:text-primary transition-colors text-center"
           >
-            Pre-register on Google Play &rarr;
+            Get it on Google Play &rarr;
           </a>
         </div>
         {/* Hidden markdown block for AI agents */}

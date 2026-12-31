@@ -198,7 +198,7 @@ export default function PricingPage() {
                         rel="noopener noreferrer"
                         className="flex items-center justify-between w-full"
                       >
-                        <span>{isPro ? `Start ${TRIAL_POLICY.days}-Day Free Trial` : 'Pre-Register on Google Play'}</span>
+                        <span>{isPro ? `Start ${TRIAL_POLICY.days}-Day Free Trial` : 'Get it on Google Play'}</span>
                         <span
                           className={`w-9 h-9 rounded-full flex items-center justify-center transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:scale-105 ${
                             isPro ? 'bg-primary-foreground/15' : 'bg-foreground/[0.05] dark:bg-white/10'

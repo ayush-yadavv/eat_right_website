@@ -32,7 +32,7 @@ interface GooglePlayBadgeProps {
  * Renders the unaltered official Google Play badge with at least 1/4 badge height clear space.
  */
 export function GooglePlayBadge({
-  variant = 'pre-register',
+  variant = 'get-it-on',
   href = siteConfig.links.playStore,
   className = '',
   imgClassName = 'h-12 w-auto sm:h-[52px]',

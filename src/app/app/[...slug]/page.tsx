@@ -22,7 +22,7 @@ export default function AppFallbackPage() {
         <PageHeader
           align="center"
           title={`This link opens in the ${siteConfig.name} app.`}
-          description={`${siteConfig.name} is currently live in Pre-Registration and Open Testing on Google Play.`}
+          description={`Get ${siteConfig.name} on Google Play to open this link on your Android device.`}
         />
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <GooglePlayBadge variant="get-it-on" />

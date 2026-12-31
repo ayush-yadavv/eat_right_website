@@ -21,10 +21,10 @@ export default function ThankYouPage() {
         <PageHeader
           align="center"
           title="Thanks. We will be in touch."
-          description="Your information has been received. If you signed up for updates, we will keep you posted on our latest open testing releases and official launch."
+          description="If you signed up for updates, we’ll email you about major releases and iOS availability."
         />
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <GooglePlayBadge variant="pre-register" />
+          <GooglePlayBadge />
           <Link001 href="/" className="text-primary font-medium text-sm">
             Back to home
           </Link001>

@@ -43,7 +43,7 @@ export default function Home() {
           <div className="relative z-10 w-full pt-28 pb-16 md:pt-32 md:pb-20 px-4 sm:px-6 lg:px-12 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-14 max-w-7xl mx-auto">
           <div className="flex-1 z-10 w-full lg:w-1/2">
             <p className="text-sm font-medium text-primary mb-4">
-              Pre-registration live on Google Play
+              Available on Android
             </p>
 
             <h1 className="font-heading text-5xl sm:text-6xl lg:text-[4.25rem] xl:text-[4.5rem] leading-[1.03] tracking-normal font-normal mb-6 max-w-2xl text-balance">
@@ -55,13 +55,13 @@ export default function Home() {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-3.5">
-              <GooglePlayBadge variant="pre-register" className="sm:-ml-3.5" />
+              <GooglePlayBadge className="sm:-ml-3.5" />
 
               <Link
                 href="#get-app"
                 className="inline-flex items-center justify-center rounded-full border border-border/70 bg-transparent hover:bg-surface-hi/60 text-text-muted hover:text-text-main h-12 px-5 text-sm font-medium transition-colors duration-300 active:scale-[0.98]"
               >
-                Open Testing &amp; Details
+                App and release updates
               </Link>
             </div>
           </div>
@@ -241,14 +241,13 @@ export default function Home() {
           title="Frequently asked questions"
           description={
             <>
-              Everything you need to know about the pre-registration &amp; open testing phase and how{' '}
-              {siteConfig.name} handles your data.
+              Find out how to get {siteConfig.name}, what it costs, and how it handles your data.
             </>
           }
           items={faqs}
         />
 
-        {/* Action / Pre-Registration & Open Testing */}
+        {/* App download and release updates */}
         <section id="get-app" className="py-28 md:py-40 px-4 sm:px-6 relative overflow-hidden flex flex-col items-center">
           {/* Support anchor for previous invite links */}
           <span id="invite" className="absolute -top-24 pointer-events-none" aria-hidden="true" />
@@ -256,10 +255,10 @@ export default function Home() {
 
           <div className="max-w-6xl w-full mx-auto flex flex-col items-center">
             <h2 className="font-heading text-4xl md:text-5xl font-normal tracking-normal mb-5 leading-[1.08] text-balance text-center">
-              Pre-Register on Google Play.
+              Get Annura AI
             </h2>
             <p className="text-base md:text-lg text-text-muted mb-16 text-balance max-w-2xl text-center leading-relaxed">
-              Pre-register to have {siteConfig.name} install automatically at launch, or opt in to Open Testing if you want early access to the Android build today.
+              Download the Android app or sign up for release updates.
             </p>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 w-full max-w-5xl">
@@ -272,14 +271,14 @@ export default function Home() {
                   <div>
                     <div className="flex items-center justify-between mb-6 gap-3 flex-wrap">
                       <h3 className="font-sans text-xl font-medium tracking-tight text-text-main">
-                        Pre-Register on Google Play
+                        Google Play for Android
                       </h3>
                       <span className="text-xs font-medium text-text-muted">
                         7-day free trial
                       </span>
                     </div>
                     <p className="text-text-muted text-base leading-relaxed mb-7">
-                      Pre-register to have {siteConfig.name} automatically install upon official release. Want to try it early? Open testing is also available on Google Play.
+                      Log meals, track your nutrition and hydration, and review your habits in a weekly wellness report.
                     </p>
 
                     <ul className="space-y-3.5 mb-8 text-sm text-text-main">
@@ -311,17 +310,7 @@ export default function Home() {
                   </div>
 
                   <div className="flex flex-col sm:flex-row items-center gap-3 pt-6 border-t border-border/60">
-                    <GooglePlayBadge variant="pre-register" className="-ml-3.5 sm:ml-0" />
-                    {siteConfig.links.openTestingOptIn && (
-                      <a
-                        href={siteConfig.links.openTestingOptIn}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center rounded-full border border-border/80 bg-surface-hi/60 hover:bg-surface-hi px-4 py-2 text-xs font-medium text-text-main transition-colors duration-300 sm:ml-auto active:scale-[0.98]"
-                      >
-                        Web Testing Opt-In
-                      </a>
-                    )}
+                    <GooglePlayBadge className="-ml-3.5 sm:ml-0" />
                   </div>
                 </AnnuraAuraCard>
               </div>
@@ -334,7 +323,7 @@ export default function Home() {
                 >
                   <div>
                     <h3 className="font-sans text-xl font-medium tracking-tight mb-3 text-text-main">
-                      iOS &amp; Launch Alerts
+                      iOS and release updates
                     </h3>
                     <p className="text-text-muted text-sm leading-relaxed mb-6">
                       Waiting for an iOS version, or want major announcements and feature updates sent straight to your

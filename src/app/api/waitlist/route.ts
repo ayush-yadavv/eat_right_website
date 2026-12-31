@@ -24,7 +24,7 @@ export async function POST(request: Request) {
 
   // Honeypot Check: if a bot filled out the hidden 'address' field, silently succeed.
   if (typeof payload.address === 'string' && payload.address.length > 0) {
-    return Response.json({ message: 'Beta request received. We will be in touch.' })
+    return Response.json({ message: 'Thank you! You are subscribed to release updates.' })
   }
 
   const email = typeof payload.email === 'string' ? payload.email.trim().toLowerCase() : ''
@@ -44,7 +44,7 @@ export async function POST(request: Request) {
 
   if (!resend || !from || !recipient) {
     return Response.json(
-      { error: 'Email subscriptions are temporarily unavailable. Please pre-register directly on Google Play!' },
+      { error: 'Email subscriptions are temporarily unavailable. You can get Annura AI on Google Play.' },
       { status: 503 },
     )
   }
@@ -54,10 +54,10 @@ export async function POST(request: Request) {
       <div style="border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);">
         <div style="background-color: #111827; padding: 24px; text-align: center;">
           <h2 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 600;">${siteConfig.name}</h2>
-          <p style="color: #9ca3af; margin: 8px 0 0 0; font-size: 14px;">New Open Testing & Launch Updates Signup</p>
+          <p style="color: #9ca3af; margin: 8px 0 0 0; font-size: 14px;">New release updates signup</p>
         </div>
         <div style="padding: 32px 24px;">
-          <p style="color: #374151; font-size: 16px; margin: 0 0 24px 0;">A new user has requested launch alerts and updates.</p>
+          <p style="color: #374151; font-size: 16px; margin: 0 0 24px 0;">A new user has signed up for release updates.</p>
           <div style="background-color: #f3f4f6; border-radius: 8px; padding: 20px;">
             <table style="width: 100%; border-collapse: collapse;">
               <tr>
@@ -89,10 +89,9 @@ export async function POST(request: Request) {
           <p style="color: #4b5563; font-size: 16px; margin: 0 0 24px 0; line-height: 1.6;">
             Hi ${safeName || 'there'},<br><br>
             Thank you for your interest in ${siteConfig.name}!<br><br>
-            We are excited to share that we have officially entered <strong>Pre-Registration and Open Testing</strong> on the Google Play Store.<br><br>
-            If you are an Android user, you can pre-register or join the open testing track right away on Google Play:<br>
-            <a href="${siteConfig.links.playStore}" style="display: inline-block; background-color: #15803d; color: #ffffff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 16px 0;">Pre-Register on Google Play &rarr;</a><br><br>
-            If you're waiting for an iOS version or future feature rollouts, we will make sure you are the first to know when there is news.<br><br>
+            You can download <strong>${siteConfig.name}</strong> for Android on Google Play.<br>
+            <a href="${siteConfig.links.playStore}" style="display: inline-block; background-color: #15803d; color: #ffffff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 16px 0;">Get it on Google Play</a><br><br>
+            We’ll share major releases and iOS availability by email.<br><br>
             Stay mindful,<br>
             <strong>The ${siteConfig.name} Team</strong>
           </p>
@@ -106,16 +105,16 @@ export async function POST(request: Request) {
       from,
       to: recipient,
       replyTo: email,
-      subject: `New Launch & Testing Signup: ${safeEmail}`,
+      subject: `New release updates signup: ${safeEmail}`,
       html: adminHtmlContent,
-      text: `New signup for ${siteConfig.name} updates & open testing from ${safeName || 'Not provided'} (${safeEmail}).`,
+      text: `New signup for ${siteConfig.name} release updates from ${safeName || 'Not provided'} (${safeEmail}).`,
     }),
     resend.emails.send({
       from,
       to: email,
-      subject: `Welcome to ${siteConfig.name}: Pre-Registration & Open Testing Live`,
+      subject: `Welcome to ${siteConfig.name}`,
       html: userHtmlContent,
-      text: `Hi ${safeName || 'there'},\n\nThank you for your interest in ${siteConfig.name}! We have officially entered Pre-Registration and Open Testing on Google Play.\n\nYou can pre-register or join open testing directly: ${siteConfig.links.playStore}\n\nWe will also let you know when there is any iOS news.\n\nStay mindful,\nThe ${siteConfig.name} Team`,
+      text: `Hi ${safeName || 'there'},\n\nThank you for your interest in ${siteConfig.name}! You can download the Android app on Google Play: ${siteConfig.links.playStore}\n\nWe’ll share major releases and iOS availability by email.\n\nStay mindful,\nThe ${siteConfig.name} Team`,
     })
   ])
 
@@ -123,5 +122,5 @@ export async function POST(request: Request) {
     return Response.json({ error: 'We could not process your request. Please try again.' }, { status: 502 })
   }
 
-  return Response.json({ message: 'Thank you! You are subscribed to launch updates.' })
+  return Response.json({ message: 'Thank you! You are subscribed to release updates.' })
 }

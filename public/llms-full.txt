@@ -20,7 +20,7 @@ Annura AI is a modern nutrition and dietary tracking application designed to eli
 ## 2. Web Routes & API Specifications
 
 - `GET /` - Home landing page with feature showcase, FAQs, and waitlist registration.
-- `POST /api/waitlist` - Accepts JSON payload `{ "name": string, "email": string, "address": string }`. Performs honeypot spam protection (`address` must be empty) and registers user for beta access.
+- `POST /api/waitlist` - Accepts JSON payload `{ "name": string, "email": string, "address": string }`. Performs honeypot spam protection (`address` must be empty) and signs users up for release updates.
 - `GET /delete-account` - Account & Data Deletion portal detailing self-service in-app deletion steps and web email request CTAs.
 - `GET /legal/privacy-policy` - Official Privacy Policy.
 - `GET /legal/terms-of-use` - Official Terms of Use.

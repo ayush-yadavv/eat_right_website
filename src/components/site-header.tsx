@@ -72,7 +72,7 @@ export function SiteHeader({ isHome = false }: SiteHeaderProps) {
               rel="noopener noreferrer"
               className="flex items-center gap-2.5"
             >
-              <span>Pre-Register</span>
+              <span>Get the app</span>
               <span className="w-7 h-7 rounded-full bg-primary-foreground/15 flex items-center justify-center transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:scale-105">
                 <ArrowUpRight className="size-3.5 shrink-0" strokeWidth={1.35} />
               </span>
@@ -138,7 +138,7 @@ export function SiteHeader({ isHome = false }: SiteHeaderProps) {
               onClick={() => setMobileMenuOpen(false)}
               className="flex items-center justify-between w-full"
             >
-              <span>Pre-Register on Google Play</span>
+              <span>Get it on Google Play</span>
               <span className="w-10 h-10 rounded-full bg-primary-foreground/15 flex items-center justify-center transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:scale-105">
                 <ArrowUpRight className="size-4 shrink-0" strokeWidth={1.35} />
               </span>

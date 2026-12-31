@@ -19,7 +19,6 @@ export const siteConfig = {
   },
   links: {
     playStore: 'https://play.google.com/store/apps/details?id=com.annura.ai',
-    openTestingOptIn: 'https://play.google.com/apps/testing/com.annura.ai',
   },
 }
 
@@ -37,12 +36,12 @@ export const brandHighlights = [
 
 export const faqs = [
   {
-    question: "How do I pre-register or join Open Testing?",
-    answer: "Annura AI has entered Google Play Pre-Registration and Open Testing! You can pre-register or opt in directly via the Google Play Store to install and experience the app early on your Android device."
+    question: "Where can I download Annura AI?",
+    answer: "Download Annura AI from Google Play on your Android device."
   },
   {
     question: "Is the app available on iOS?",
-    answer: "Not yet. Annura AI is Android-only today, available through Google Play Pre-Registration and Open Testing. An iOS version is planned but has no release date yet; add your email below and we will tell you when there is one."
+    answer: "Annura AI is available on Android through Google Play. An iOS version is planned and has no release date yet. Sign up for release updates to hear when iOS becomes available."
   },
   {
     question: "Is my health data private?",
