@@ -2,7 +2,6 @@
 
 import React from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
 import { WaitlistForm } from '@/components/waitlist-form';
 import { AnnuraAuraCard } from '@/components/annura-aura-card';
 import { GooglePlayBadge } from '@/components/google-play-badge';
@@ -19,7 +18,7 @@ import {
 } from '@/data/site';
 import { Check } from 'lucide-react';
 
-import ReactLenis from 'lenis/react';
+import ReactLenis, { useLenis } from 'lenis/react';
 import { Skiper16 } from '@/components/skiper16';
 
 function PhilosophyQuote({ children }: { children: React.ReactNode }) {
@@ -31,6 +30,22 @@ function PhilosophyQuote({ children }: { children: React.ReactNode }) {
 }
 
 export default function Home() {
+  const lenis = useLenis();
+
+  function scrollToAppUpdates(event: React.MouseEvent<HTMLAnchorElement>) {
+    if (!lenis || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const hash = event.currentTarget.hash;
+    const section = document.getElementById(hash.slice(1));
+    if (!section) return;
+
+    event.preventDefault();
+    if (window.location.hash !== hash) window.history.pushState(null, '', hash);
+    section.focus({ preventScroll: true });
+    lenis.scrollTo(section);
+  }
+
   return (
     <ReactLenis root>
       <main className="overflow-x-clip w-full max-w-full bg-background text-text-main selection:bg-primary/20">
@@ -57,12 +72,13 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row items-center gap-3.5">
               <GooglePlayBadge className="sm:-ml-3.5" />
 
-              <Link
+              <a
                 href="#get-app"
+                onClick={scrollToAppUpdates}
                 className="inline-flex items-center justify-center rounded-full border border-border/70 bg-transparent hover:bg-surface-hi/60 text-text-muted hover:text-text-main h-12 px-5 text-sm font-medium transition-colors duration-300 active:scale-[0.98]"
               >
                 App and release updates
-              </Link>
+              </a>
             </div>
           </div>
 
@@ -248,7 +264,7 @@ export default function Home() {
         />
 
         {/* App download and release updates */}
-        <section id="get-app" className="py-28 md:py-40 px-4 sm:px-6 relative overflow-hidden flex flex-col items-center">
+        <section id="get-app" tabIndex={-1} className="py-28 md:py-40 px-4 sm:px-6 relative overflow-hidden flex flex-col items-center">
           {/* Support anchor for previous invite links */}
           <span id="invite" className="absolute -top-24 pointer-events-none" aria-hidden="true" />
           <div className="absolute inset-0 bg-surface-hi/30 -z-10" />
