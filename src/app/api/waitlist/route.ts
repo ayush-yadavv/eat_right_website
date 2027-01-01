@@ -1,8 +1,45 @@
 import { getResendClient } from '@/lib/resend'
+import { resolveSiteUrl } from '@/lib/env'
+import { turnstileSiteKey, waitlistTurnstileAction } from '@/lib/turnstile'
 import { siteConfig } from '@/data/site'
 export const runtime = 'nodejs'
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const placeholderDomains = /(?:^|\.)(?:example\.(?:com|net|org)|example|invalid|test|localhost|local)$/
+const signupSuccess = { message: 'Thank you! You are subscribed to release updates.' }
+
+async function checkTurnstile(token: unknown) {
+  const secret = process.env.TURNSTILE_SECRET_KEY?.trim()
+  if (!secret && !turnstileSiteKey) return
+
+  const unavailable = { error: 'Verification is temporarily unavailable. Please try again.' }
+  if (!secret || !turnstileSiteKey) return Response.json(unavailable, { status: 503 })
+
+  const verificationRequired = { error: 'Complete the verification and try again.' }
+  if (typeof token !== 'string' || !token.trim() || token.length > 2048) {
+    return Response.json(verificationRequired, { status: 400 })
+  }
+
+  try {
+    const response = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+      method: 'POST',
+      body: new URLSearchParams({ secret, response: token }),
+      signal: AbortSignal.timeout(5000),
+    })
+    if (!response.ok) return Response.json(unavailable, { status: 503 })
+
+    const result = await response.json()
+    if (
+      result?.success !== true ||
+      result.action !== waitlistTurnstileAction ||
+      result.hostname !== new URL(resolveSiteUrl()).hostname
+    ) {
+      return Response.json(verificationRequired, { status: 400 })
+    }
+  } catch {
+    return Response.json(unavailable, { status: 503 })
+  }
+}
 
 function escapeHtml(unsafe: string) {
   return unsafe
@@ -14,11 +51,15 @@ function escapeHtml(unsafe: string) {
 }
 
 export async function POST(request: Request) {
-  let payload: { name?: unknown; email?: unknown; address?: unknown }
+  let payload: { name?: unknown; email?: unknown; address?: unknown; turnstileToken?: unknown } | null
 
   try {
     payload = await request.json()
   } catch {
+    return Response.json({ error: 'Please submit a valid form.' }, { status: 400 })
+  }
+
+  if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
     return Response.json({ error: 'Please submit a valid form.' }, { status: 400 })
   }
 
@@ -28,13 +69,18 @@ export async function POST(request: Request) {
   }
 
   const email = typeof payload.email === 'string' ? payload.email.trim().toLowerCase() : ''
-  const name = typeof payload.name === 'string' ? payload.name.trim().slice(0, 120) : ''
-
   if (!emailPattern.test(email)) {
     return Response.json({ error: 'Enter a valid email address.' }, { status: 400 })
   }
 
+  const domain = email.slice(email.lastIndexOf('@') + 1).replace(/\.$/, '')
+  if (placeholderDomains.test(domain)) return Response.json(signupSuccess)
+
+  const verificationError = await checkTurnstile(payload.turnstileToken)
+  if (verificationError) return verificationError
+
   // Escape input for HTML injection protection
+  const name = typeof payload.name === 'string' ? payload.name.trim().slice(0, 120) : ''
   const safeName = escapeHtml(name)
   const safeEmail = escapeHtml(email)
 
@@ -122,5 +168,5 @@ export async function POST(request: Request) {
     return Response.json({ error: 'We could not process your request. Please try again.' }, { status: 502 })
   }
 
-  return Response.json({ message: 'Thank you! You are subscribed to release updates.' })
+  return Response.json(signupSuccess)
 }

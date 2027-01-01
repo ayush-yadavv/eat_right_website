@@ -1,17 +1,55 @@
 'use client'
 
 import { Link000 } from '@/components/skiper40'
-import { FormEvent, useState } from 'react'
+import { FormEvent, useEffect, useRef, useState } from 'react'
+import Script from 'next/script'
 import { Send, Check } from 'lucide-react'
 import { AnnuraButton } from '@/components/annura-button'
 import { AnnuraTextField } from '@/components/annura-text-field'
 import { siteConfig } from '@/data/site'
+import { turnstileSiteKey, waitlistTurnstileAction } from '@/lib/turnstile'
 
 type FormStatus = 'idle' | 'submitting' | 'success' | 'error'
+
+declare global {
+  interface Window {
+    turnstile?: {
+      render: (element: HTMLElement, options: {
+        sitekey: string
+        action: string
+        appearance: 'interaction-only'
+        size: 'flexible'
+      }) => string | undefined
+      reset: (widgetId: string) => void
+      remove: (widgetId: string) => void
+    }
+  }
+}
 
 export function WaitlistForm() {
   const [status, setStatus] = useState<FormStatus>('idle')
   const [message, setMessage] = useState('')
+  const [turnstileReady, setTurnstileReady] = useState(false)
+  const widgetContainer = useRef<HTMLDivElement>(null)
+  const widgetId = useRef<string | undefined>(undefined)
+
+  useEffect(() => {
+    const turnstile = window.turnstile
+    if (!turnstileReady || !turnstileSiteKey || !turnstile || !widgetContainer.current) return
+
+    const id = turnstile.render(widgetContainer.current, {
+      sitekey: turnstileSiteKey,
+      action: waitlistTurnstileAction,
+      appearance: 'interaction-only',
+      size: 'flexible',
+    })
+    widgetId.current = id
+
+    return () => {
+      if (id) turnstile.remove(id)
+      widgetId.current = undefined
+    }
+  }, [turnstileReady])
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -20,6 +58,13 @@ export function WaitlistForm() {
     const email = String(formData.get('email') ?? '').trim()
     const name = String(formData.get('name') ?? '').trim()
     const address = String(formData.get('address') ?? '').trim()
+    const turnstileToken = formData.get('cf-turnstile-response')
+
+    if (turnstileSiteKey && !turnstileToken) {
+      setStatus('error')
+      setMessage('Wait for verification to finish, then try again. If it does not load, refresh the page.')
+      return
+    }
 
     setStatus('submitting')
     setMessage('')
@@ -28,7 +73,7 @@ export function WaitlistForm() {
       const response = await fetch('/api/waitlist', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, address }),
+        body: JSON.stringify({ name, email, address, turnstileToken }),
       })
       const body = (await response.json()) as { error?: string; message?: string }
 
@@ -42,6 +87,8 @@ export function WaitlistForm() {
     } catch (error) {
       setStatus('error')
       setMessage(error instanceof Error ? error.message : 'We could not process your request. Please try again.')
+    } finally {
+      if (widgetId.current) window.turnstile?.reset(widgetId.current)
     }
   }
 
@@ -63,6 +110,19 @@ export function WaitlistForm() {
           <input id="waitlist-address" name="address" type="text" tabIndex={-1} autoComplete="off" />
         </div>
       </div>
+      {turnstileSiteKey && (
+        <>
+          <Script
+            src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+            onReady={() => setTurnstileReady(true)}
+            onError={() => {
+              setStatus('error')
+              setMessage('Verification could not load. Refresh the page and try again.')
+            }}
+          />
+          <div ref={widgetContainer} />
+        </>
+      )}
       <AnnuraButton
         type="submit"
         isLoading={status === 'submitting'}
