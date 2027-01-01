@@ -83,7 +83,7 @@ export default function HelpPage() {
                   Email the team
                 </h2>
                 <p className="text-sm text-text-muted leading-relaxed">
-                  Questions about your account, bug reports, refund requests, or Google Play testing? Write to{' '}
+                  Questions about your account, bug reports, refund requests, or the Annura AI beta? Write to{' '}
                   <a
                     href={`mailto:${siteConfig.contact.email}`}
                     className="text-primary underline underline-offset-4 hover:opacity-80"
