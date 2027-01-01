@@ -20,6 +20,14 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Protect launch signups with Turnstile
+
+1. Create a [Cloudflare Turnstile](https://dash.cloudflare.com/?to=/:account/turnstile) widget in Managed mode and allow the deployment's public hostname.
+2. Set `NEXT_PUBLIC_TURNSTILE_SITE_KEY` in the hosting environment before building the site. Set `TURNSTILE_SECRET_KEY` as a server-only secret available to the waitlist route at runtime.
+3. For a deployment on a custom hostname, set `NEXT_PUBLIC_SITE_URL` to its public URL. The server checks Cloudflare's verified hostname against the site's configured hostname.
+
+With both keys set, the waitlist requires a verified challenge before sending emails. Leave both keys unset for local development without Turnstile.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
